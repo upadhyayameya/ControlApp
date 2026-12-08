@@ -37,6 +37,7 @@ export function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-muted">
             <li><Link href="/check" className="hover:text-fg">Energy &amp; Carbon Check</Link></li>
             <li><Link href="/tracker" className="hover:text-fg">Regulation Tracker</Link></li>
+            <li><Link href="/cdp" className="hover:text-fg">ASHRAE CDP Exam Prep</Link></li>
             <li><Link href="/news" className="hover:text-fg">News</Link></li>
             <li><Link href="/about" className="hover:text-fg">About</Link></li>
             <li><Link href="/contact" className="hover:text-fg">Contact</Link></li>

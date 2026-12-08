@@ -6,6 +6,7 @@ The public site for **wattonearth.in**: an India-focused energy and carbon advis
 - **Energy & Carbon Check** (`/check`): a free tool that runs entirely in the browser. It gives EPI or SEC against a benchmark band, flags unusual months, estimates a savings range in ₹, calculates Scope 1 & 2 emissions, and shows which of CCTS, CBAM, BRSR and ECBC are likely to apply. The branded PDF report unlocks after a lead form submitted to Formspree.
 - **News** (`/news`): MDX posts with tag and sector filters in the URL, search, pagination, highlighted weekly roundups, RSS, Open Graph images and JSON-LD.
 - **Regulation Tracker** (`/tracker`): timeline and table views of CCTS/CBAM/BRSR/ECBC milestones, each linked to its official source.
+- **ASHRAE CDP Exam Prep** (`/cdp`): a study portal for the Certified Decarbonization Professional exam. It has the official blueprint (8 domains, 32 subdomains, task statements), a study-notes page per domain, an 8-week plan, and a practice test (`/cdp/practice`) with a timed 100-question mock drawn to the blueprint weights, quick quizzes, domain drills and a missed-question review. Progress is kept only in the browser's localStorage.
 - **Weekly news drafting**: a GitHub Action fetches RSS feeds, drafts summaries with Claude and opens a PR. Every post it creates is a draft.
 
 > ⚠️ **Placeholders.** The Check's emission factors and building benchmarks were verified on 2026-11-18 (see below). Regulatory dates, news feeds, contact details and the three savings-method values are still placeholders. See [Placeholders to replace before launch](#placeholders-to-replace-before-launch). `npm run assumptions` prints the current list, and a banner appears on every page during development until the list is empty.
@@ -136,6 +137,12 @@ Edit `data/regulations.json`. Each entry has these fields:
 | `lastVerified` | Date you last checked it, or `null` |
 
 The **home page countdown** shows the next upcoming milestone with `regime: "CCTS"` and `dateStatus: "confirmed"`. While none exists it says dates are being confirmed. Past milestones grey out automatically (the page revalidates daily). The build rejects entries with a bad regime, status or date.
+
+## How to update the CDP portal
+
+- **Blueprint**: `data/cdp/blueprint.ts`. Domains, weights and task statements are transcribed word for word from ASHRAE's CDP Exam Blueprint. If ASHRAE revises it, update the file and `blueprintSource.lastChecked`. Tests check that the weights still add to 100.
+- **Questions**: `data/cdp/questions.ts`. These are original questions, never copied ASHRAE items. Write the correct answer **first**; options are shuffled per attempt. Append new questions to the end of a subdomain's list, because ids are positional and stored in learners' browsers. Each subdomain needs at least as many questions as its blueprint weight, and `npm test` enforces this.
+- **Engine**: `lib/cdp/exam.ts` (pure, tested) builds exams with weighted allocation, first across domains and then across subdomains. It also handles scoring and history. `lib/cdp/storage.ts` handles localStorage.
 
 ## How to verify assumptions
 
