@@ -8,6 +8,8 @@ The public site for **wattonearth.in**: an India-focused energy and carbon advis
 - **Regulation Tracker** (`/tracker`): timeline and table views of CCTS/CBAM/BRSR/ECBC milestones, each linked to its official source.
 - **Weekly news drafting**: a GitHub Action fetches RSS feeds, drafts summaries with Claude and opens a PR. Every post it creates is a draft.
 
+- **CEM Exam Prep** (`/cem`): free prep for the AEE Certified Energy Manager exam. It has study notes for the 14 Body of Knowledge sections, a question bank with explanations, timed mock exams weighted by the official section percentages, worked problems and a printable formula sheet. Progress is saved in the browser's localStorage, with no account. See [CEM exam prep](#cem-exam-prep).
+
 > ⚠️ **Placeholders.** The Check's emission factors and building benchmarks were verified on 2026-11-18 (see below). Regulatory dates, news feeds, contact details and the three savings-method values are still placeholders. See [Placeholders to replace before launch](#placeholders-to-replace-before-launch). `npm run assumptions` prints the current list, and a banner appears on every page during development until the list is empty.
 
 ---
@@ -76,6 +78,21 @@ tests/                unit tests + RSS fixture
 ```
 
 Colours are CSS variables in `app/globals.css` (`:root` for light, `.dark` for dark), mapped to Tailwind names (`bg-bg`, `text-fg`, `text-muted`, `bg-accent` and so on). Change the palette there only. The good/typical/poor status colours were checked for colour-vision separation and contrast, and are always shown with a text label.
+
+## CEM exam prep
+
+Content lives in `data/cem/`. The pages are under `app/cem/` and the components under `components/cem/`. The quiz and progress logic is in `lib/cem/` and is tested in `tests/cem.test.ts`.
+
+| File | What it holds |
+|---|---|
+| `data/cem/exam.ts` | Exam facts and their source (AEE CEM Candidate Handbook v2.15). Re-check them when AEE publishes a new handbook |
+| `data/cem/domains.ts` | The 14 sections with their published weights, key points and formulas |
+| `data/cem/questions.ts` | Multiple-choice bank. **Ids are permanent**, because learner progress is keyed on them, so never reuse one |
+| `data/cem/numericals.ts` | Worked problems with step-by-step solutions |
+
+To add a question, append `{ id, domain, q, options: [4], answer: 0–3, explanation }` to `questions.ts`. Write the correct option anywhere, because option order is shuffled at display time. `npm test` checks every entry's structure and spot-checks the arithmetic behind the explanations. Mock exams draw questions per section in proportion to the midpoint of each published weight range, capped by how many questions each section has.
+
+All questions are original practice material, not AEE items. CEM® is a registered mark of AEE, and the hub page says Watt on Earth is not affiliated with AEE.
 
 ## How to add a news post
 

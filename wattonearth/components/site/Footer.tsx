@@ -7,7 +7,7 @@ import { disclaimer, site } from "@/lib/site";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-24 border-t border-line">
+    <footer className="mt-24 border-t border-line print:hidden">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.3fr_1fr_1fr]">
         <div>
           <Logo size={40} withWordmark />
@@ -38,6 +38,7 @@ export function Footer() {
             <li><Link href="/check" className="hover:text-fg">Energy &amp; Carbon Check</Link></li>
             <li><Link href="/tracker" className="hover:text-fg">Regulation Tracker</Link></li>
             <li><Link href="/news" className="hover:text-fg">News</Link></li>
+            <li><Link href="/cem" className="hover:text-fg">CEM Exam Prep</Link></li>
             <li><Link href="/about" className="hover:text-fg">About</Link></li>
             <li><Link href="/contact" className="hover:text-fg">Contact</Link></li>
             <li><Link href="/privacy" className="hover:text-fg">Privacy</Link></li>

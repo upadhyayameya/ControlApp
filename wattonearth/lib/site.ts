@@ -15,6 +15,7 @@ export const site = {
     { href: "/check", label: "Energy & Carbon Check" },
     { href: "/tracker", label: "Regulation Tracker" },
     { href: "/news", label: "News" },
+    { href: "/cem", label: "CEM Prep" },
     { href: "/about", label: "About" },
   ],
 } as const;
