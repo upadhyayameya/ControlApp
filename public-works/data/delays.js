@@ -936,5 +936,117 @@ window.PUBLIC_WORKS_DELAYS = {
   },
   "notes": "Not among the 261 stations Railways listed as completed in its Lok Sabha replies of 29.07.2026, nor among the 17 Maharashtra stations listed completed on 27.03.2026. Sanctioned cost Rs 35 cr; scope: Façade, entry/exit gates, approach roads, circulating area, platform surfacing, toilets, drainage, roof repairs, lighting, Divyangjan facilities and parking (per FPJ 2024-02-21; tenders for all eight WR stations already awarded then; target December 2024). Source: https://www.freepressjournal.in/mumbai/mumbai-news-8-suburban-stations-of-wr-to-be-upgraded-by-december-2024-check-proposed-pictures. No 2025-26 station-specific progress report was found. No station-wise spend is published (Plan Head-53 is kept zone-wise). Per the same Lok Sabha reply, the four zones covering Maharashtra were allocated Rs 3,543 cr for 2026-27, with Rs 1,671 cr spent up to June 2026 (state-level, not station-level).",
   "verified": "2026-11-20"
+ },
+ "BMCS-10": {
+  "id": "BMCS-10",
+  "spentCr": null,
+  "spentAsOf": null,
+  "spentSource": null,
+  "blocker": null,
+  "pendingWith": "BMC",
+  "delayCost": [],
+  "latest": {
+   "date": "2026-05-29",
+   "what": "FPJ listed the new 360-bed Bhandup Multispeciality Hospital at Nahur among hospital projects the BMC is fast-tracking, expected to be completed between 2026 and 2028. No separate date was given for this hospital.",
+   "source": {
+    "url": "https://www.freepressjournal.in/mumbai/bmc-plans-massive-hospital-expansion-to-add-over-4500-beds-across-mumbai-suburbs",
+    "title": "BMC Plans Massive Hospital Expansion To Add Over 4,500 Beds Across Mumbai Suburbs",
+    "date": "2026-05-29"
+   }
+  },
+  "notes": "No opened approved source gives a reason for the slip past the May 2026 target, so blocker is null. FPJ (2026-02-25, https://www.freepressjournal.in/mumbai/mumbai-healthcare-boost-bmc-proposes-22-per-cent-health-budget-hike-to-7456-crore-with-hospital-expansion-and-ppp-push) lists a 2026-27 budget allocation of Rs 160 crore for the 'Multi-Specialty BMC Hospital at Bhandup (S Ward)'. That is an allocation, not money spent, so spentCr is null. The official 2026-27 budget speech PDF could not be retrieved from mcgm.gov.in.",
+  "verified": "2026-12-09"
+ },
+ "MORE-01": {
+  "id": "MORE-01",
+  "spentCr": null,
+  "spentAsOf": null,
+  "spentSource": null,
+  "blocker": "Residents oppose the BMC's 52-million-litre alternate tank on the plot behind Hanging Garden. IIT-Roorkee had said an additional tank is needed so the reservoir can be repaired in phases. FPJ (Nov 2026) reports that residents object to the felling of 84 trees and question why another site was not chosen. FPJ (Apr 2026) reported that the alternate tank needs approval from the state Urban Development Department because the site falls within the 'funnel of vision', and that residents had indicated plans to approach the court.",
+  "pendingWith": "BMC (alternate tank and tree removal); state Urban Development Department (approval of the alternate tank, per FPJ Apr 2026); IIT-Roorkee (independent design review, approved by the Standing Committee on 23 Sept 2026)",
+  "delayCost": [],
+  "latest": {
+   "date": "2026-11-09",
+   "what": "Civic officials told FPJ that preliminary work on the alternate tank had begun and that trees within the construction footprint would have to be removed; staff quarters on the plot are to be demolished. Residents objected to the felling of 84 trees.",
+   "source": {
+    "url": "https://www.freepressjournal.in/mumbai/mumbai-bmcs-malabar-hill-reservoir-project-faces-fresh-opposition-over-proposed-felling-of-84-trees-near-hanging-garden-mumbai-news",
+    "title": "Mumbai: BMC's Malabar Hill Reservoir Project Faces Fresh Opposition Over Proposed Felling Of 84 Trees Near Hanging Garden",
+    "date": "2026-11-09"
+   }
+  },
+  "notes": "Status check: the project summary says 'Repair work has not started'. That still holds for the reservoir repair, but FPJ (2026-11-09) quotes civic officials saying preliminary work on the alternate tank has begun, and the summary should mention this. Tree counts differ across FPJ reports: under 100 (Apr 2026, https://www.freepressjournal.in/mumbai/mumbai-bmc-reduces-tree-felling-for-malabar-hill-reservoir-project-plans-alternate-tank-near-hanging-gardens), 82 (Sept 2026, BMC figure) and 84 (Nov 2026, residents' figure). No spend figure has been published.",
+  "verified": "2026-12-09"
+ },
+ "MORE-14": {
+  "id": "MORE-14",
+  "spentCr": null,
+  "spentAsOf": null,
+  "spentSource": null,
+  "blocker": null,
+  "pendingWith": "Directorate of Archaeology & Museums, Maharashtra",
+  "delayCost": [],
+  "latest": null,
+  "notes": "No 2025-2026 report on the conservation work was found in any approved source. The only source (Mumbai Live, undated) says the state archaeology department launched the work, gives a February 2025 target and about 30% progress, and names no delay cause, contractor or spending. 2026 news about the Gateway concerns the separate Colaba passenger jetty, not this conservation. Status 'Delayed' rests on the missed February 2025 target and cannot otherwise be confirmed or refuted from approved sources. Recommend a direct query to the Directorate.",
+  "verified": "2026-12-09"
+ },
+ "MORE-15": {
+  "id": "MORE-15",
+  "spentCr": null,
+  "spentAsOf": null,
+  "spentSource": null,
+  "blocker": "Fish traders have not moved into the new building. The fish traders' association AMMKS (Akhil Maharashtra Machhimar Kriti Samiti) wrote to the Chief Minister and the BMC Commissioner citing incomplete construction, inadequate trading space, poor basement ventilation, non-functional goods lifts, insufficient ice-storage and fish-handling facilities, restricted entry and exit, inadequate parking and unresolved fire-safety concerns (FPJ, Dec 2026). A Bombay High Court order of 5 December 2026 directed a BMC officer to inspect the site with the association's members within 8 weeks. Earlier (Sept 2025) the completed blocks had waited a year for an Occupation Certificate.",
+  "pendingWith": "BMC Markets Department (relocation of traders); the BMC officer directed by the Bombay High Court to inspect the site",
+  "delayCost": [],
+  "latest": {
+   "date": "2026-12-08",
+   "what": "BMC Markets Department chairman Hetal Gala told FPJ that the Crawford Market building is ready and has a partial occupation certificate, and that the fish traders have sought time till 15 January to relocate. The fish traders' association AMMKS warned of a city-wide agitation if the BMC issues allotment letters or forcibly relocates traders without following the High Court's directions.",
+   "source": {
+    "url": "https://www.freepressjournal.in/mumbai/mumbai-fish-traders-threaten-city-wide-agitation-over-bmcs-crawford-market-relocation-plan",
+    "title": "Mumbai: Fish Traders Threaten City-Wide Agitation Over BMC's Crawford Market Relocation Plan",
+    "date": "2026-12-08"
+   }
+  },
+  "notes": "Status check: the summary says Block 3 'still had no Occupation Certificate' (Jan 2026). FPJ 2026-12-08 quotes the Markets chairman saying the building now has a partial OC; the summary and delayReason should be updated. FPJ (2025-08-05, https://www.freepressjournal.in/mumbai/mumbai-news-bmc-to-shift-chhatrapati-shivaji-fish-market-vendors-to-mra-marg-sheds-amid-ongoing-encroachment-concerns) quoted AMC (Markets) Manish Valanju saying around two more years were needed to complete the redevelopment. 'Delayed' remains correct. No spend figure published.",
+  "verified": "2026-12-09"
+ },
+ "MORE-16": {
+  "id": "MORE-16",
+  "spentCr": null,
+  "spentAsOf": null,
+  "spentSource": null,
+  "blocker": "Per FPJ (Sept 2024), the BMC terminated the original contract after the contractor damaged the heritage steps with an excavator on 24 June 2024, and progress slowed after that incident. The remaining work was retendered in three segments: desilting, heritage work and illumination. FPJ (Nov 2024) reported a local resident's allegation, based on an activist's video, that broken bricks were being used to restore the steps. FPJ (June 2025) reported that BMC's D Ward was seeking approval from the civic administration and the Archaeology Department to repair a wall section that collapsed on 25 May 2025.",
+  "pendingWith": "BMC (D Ward / civic administration); State Archaeology Department (approval of heritage repair works); GSB Temple Trust (co-executing the phased restoration with the BMC)",
+  "delayCost": [],
+  "latest": {
+   "date": "2025-06-13",
+   "what": "FPJ reported that BMC's D Ward had sought approval from the civic administration and the Archaeology Department for urgent repairs to the collapsed compound wall, separate from the ongoing phased heritage restoration begun in 2024 by the BMC and the GSB Temple Trust.",
+   "source": {
+    "url": "https://www.freepressjournal.in/mumbai/mumbai-news-bmc-plans-urgent-repairs-after-banganga-tank-wall-collapse-at-heritage-site",
+    "title": "Mumbai News: BMC Plans Urgent Repairs After Banganga Tank Wall Collapse At Heritage Site",
+    "date": "2025-06-13"
+   }
+  },
+  "notes": "No later report on the restoration's progress was found. October 2026 coverage (FPJ, 2026-10-06, https://www.freepressjournal.in/mumbai/mumbai-bmc-to-set-up-10-artificial-ponds-increase-oxygenation-pumps-at-banganga-after-fish-deaths-mumbai-news) is about fish deaths and artificial ponds and says nothing about the restoration status. Poor-quality allegation: FPJ 2024-11-21 (https://www.freepressjournal.in/mumbai/mumbai-bmc-workers-negligence-once-again-threatens-banganga-lake-restoration-amid-concerns-over-poor-quality-and-delays). No spend figure published.",
+  "verified": "2026-12-09"
+ },
+ "MORE-27": {
+  "id": "MORE-27",
+  "spentCr": null,
+  "spentAsOf": null,
+  "spentSource": null,
+  "blocker": "FPJ (May 2026): civic sources said the delays were due to underground utilities (high-tension power cables, a gas pipeline, a storm drain and a water main) and that these hurdles had been cleared; escalator work at both ends was still pending.",
+  "pendingWith": "BMC (escalator installation and commissioning; formal opening)",
+  "delayCost": [],
+  "latest": {
+   "date": "2026-05-30",
+   "what": "FPJ reported the skywalk had entered its final stage and was expected to open for public use in the first week of June 2026, with escalator work still pending.",
+   "source": {
+    "url": "https://www.freepressjournal.in/mumbai/mumbai-after-5-year-delay-kurlabkc-skywalk-nears-completion-set-to-open-in-june",
+    "title": "Mumbai: After 5-Year Delay, Kurla–BKC Skywalk Nears Completion, Set To Open In June",
+    "date": "2026-05-30"
+   }
+  },
+  "notes": "FPJ (2026-05-30) is the latest approved-source report and said opening was expected in the first week of June 2026. A search of FPJ, Mumbai Live, Lokmat/Lokmat Times, BMC (mcgm.gov.in) and general web results on 2026-12-09 found no approved-source confirmation that the skywalk opened. A non-approved outlet reported an inauguration in late June 2026, but it describes the structure as crossing the Mithi river, so it may not be this skywalk. Status should be held until an approved source confirms. No spend figure has been published.",
+  "verified": "2026-12-09"
  }
 };
