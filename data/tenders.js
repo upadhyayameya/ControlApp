@@ -3,7 +3,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "source": "BMC tender notices (portal.mcgm.gov.in); earlier entries from Mahatenders (mahatenders.gov.in)",
 "sourceUrl": "https://portal.mcgm.gov.in/irj/portal/anonymous/qletenders_new",
 "searchUrl": "https://mahatenders.gov.in/nicgep/app",
-"fetchedAt": "2026-12-09T20:09Z",
+"fetchedAt": "2026-12-09T22:51Z",
 "items": [
 {
 "id": "GEM/2026/B/8325184",
