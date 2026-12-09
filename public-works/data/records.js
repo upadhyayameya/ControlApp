@@ -3763,7 +3763,7 @@ window.PUBLIC_WORKS_RECORDS = {
     {
      "date": "2026-04-20",
      "category": "Controversy",
-     "what": "Was one of six Andheri West BJP corporators allotted Rs 6 crore each in additional ward-development funds; BJP Mumbai president Ameet Satam wrote to the Standing Committee chairman calling the extra allocations disproportionate and seeking their withdrawal, and opposition corporators criticised them.",
+     "what": "Was one of six Andheri West BJP corporators given additional ward-development funds (Rs 39 crore in all; she received Rs 6 crore); BJP Mumbai president Ameet Satam wrote to the Standing Committee chairman calling the extra allocations disproportionate and seeking their withdrawal, and opposition corporators criticised them.",
      "source": {
       "url": "https://www.freepressjournal.in/mumbai/mumbai-bjps-ameet-satam-flags-unequal-bmc-fund-allocation-seeks-rollback-of-excess-allotment",
       "title": "Mumbai: BJP's Ameet Satam Flags Unequal BMC Fund Allocation, Seeks Rollback Of Excess Allotment",
@@ -3849,7 +3849,7 @@ window.PUBLIC_WORKS_RECORDS = {
     {
      "date": "2026-04-20",
      "category": "Controversy",
-     "what": "Was one of six Andheri West BJP corporators allotted Rs 6 crore each in additional ward-development funds; BJP Mumbai president Ameet Satam wrote to the Standing Committee chairman calling the extra allocations disproportionate and seeking their withdrawal, and opposition corporators criticised them.",
+     "what": "Was one of six Andheri West BJP corporators given additional ward-development funds (Rs 39 crore in all; she received Rs 6 crore); BJP Mumbai president Ameet Satam wrote to the Standing Committee chairman calling the extra allocations disproportionate and seeking their withdrawal, and opposition corporators criticised them.",
      "source": {
       "url": "https://www.freepressjournal.in/mumbai/mumbai-bjps-ameet-satam-flags-unequal-bmc-fund-allocation-seeks-rollback-of-excess-allotment",
       "title": "Mumbai: BJP's Ameet Satam Flags Unequal BMC Fund Allocation, Seeks Rollback Of Excess Allotment",
@@ -3913,7 +3913,7 @@ window.PUBLIC_WORKS_RECORDS = {
     {
      "date": "2026-04-20",
      "category": "Controversy",
-     "what": "Was one of six Andheri West BJP corporators allotted Rs 6 crore each in additional ward-development funds; BJP Mumbai president Ameet Satam wrote to the Standing Committee chairman calling the extra allocations disproportionate and seeking their withdrawal, and opposition corporators criticised them.",
+     "what": "Was one of six Andheri West BJP corporators given additional ward-development funds (Rs 39 crore in all; she received Rs 6 crore); BJP Mumbai president Ameet Satam wrote to the Standing Committee chairman calling the extra allocations disproportionate and seeking their withdrawal, and opposition corporators criticised them.",
      "source": {
       "url": "https://www.freepressjournal.in/mumbai/mumbai-bjps-ameet-satam-flags-unequal-bmc-fund-allocation-seeks-rollback-of-excess-allotment",
       "title": "Mumbai: BJP's Ameet Satam Flags Unequal BMC Fund Allocation, Seeks Rollback Of Excess Allotment",
