@@ -46,7 +46,8 @@ jobs:
       - name: Fetch station readings
         env:
           OPENAQ_API_KEY: ${{ secrets.OPENAQ_API_KEY }}
-        run: python3 public-works/tools/fetch_aqi.py
+        run: |
+          python3 public-works/tools/fetch_aqi.py || echo "::warning::Air quality not refreshed this time; the site keeps the last readings and marks them as not current after 12 hours."
       - name: Commit if changed
         run: |
           git diff --quiet -- public-works/data/aqi.js && exit 0
@@ -54,7 +55,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public-works/data/aqi.js
           git commit -m "Public works: refresh air quality $(date -u +%FT%H:%MZ)"
-          git pull --rebase && git push
+          # If another run committed in between, keep these newer readings.
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 10; done; exit 1
 
   refresh-tenders:
     if: (github.event_name == 'schedule' && github.event.schedule == '17 2 * * *') || github.event_name == 'workflow_dispatch'
@@ -67,7 +69,8 @@ jobs:
         with: { node-version: 20 }
       - name: Scrape Mahatenders
         # Mahatenders sometimes refuses non-Indian IPs; a failed scrape leaves the file unchanged.
-        run: python3 public-works/tools/scrape_mahatenders.py
+        run: |
+          python3 public-works/tools/scrape_mahatenders.py || echo "::warning::Tenders not refreshed: the Mahatenders portal changed or is unreachable. The site keeps the last tenders with their date."
       - name: Validate
         run: node public-works/tools/validate.cjs | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit if changed
@@ -92,7 +95,8 @@ jobs:
         with: { node-version: 20 }
       - name: Fetch construction sites
         # Leaves the file unchanged if any part of the city fails to download.
-        run: python3 public-works/tools/fetch_construction.py
+        run: |
+          python3 public-works/tools/fetch_construction.py || echo "::warning::Construction sites not refreshed: OpenStreetMap servers unavailable. The site keeps the last data; next try next week."
       - name: Commit if changed
         run: |
           git diff --quiet -- public-works/data/construction.js && exit 0
@@ -100,4 +104,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public-works/data/construction.js
           git commit -m "Public works: refresh construction sites $(date -u +%F)"
-          git pull --rebase && git push
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 10; done; exit 1
