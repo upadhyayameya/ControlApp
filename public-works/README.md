@@ -120,3 +120,29 @@ Project points are placed in wards by point-in-polygon; points just offshore (co
 sea links) snap to the nearest ward within 1.2 km, and anything further is "outside BMC limits".
 Ward officers change often: re-check `wardInfo` against BMC's list of Assistant
 Commissioners (portal.mcgm.gov.in) every few months.
+
+## Feedback form
+
+The Feedback page (`#feedback`) sends answers to a Google Form owned by the site owner. Answers land in the Form's
+Google Sheet, which only the owner can open. Public comments show on the site only after the owner approves them.
+
+1. Create a Google Form with these questions, using exactly this wording for the choices:
+   - **Name** (short answer, optional)
+   - **Ward** (short answer)
+   - **Type** (multiple choice: `Private feedback`, `Public comment`)
+   - **Message** (paragraph, required)
+   - **Publish** (checkboxes, one option: `Yes, publish my comment`)
+2. In the Form, turn off "Collect email addresses" and "Limit to 1 response" (sign-in would block the site's form).
+3. Find the field ids: open the Form, ⋮ → *Get pre-filled link*, type `x` in every field, *Get link*. The link
+   has `entry.123456=x` for each field. Put those ids, and the form address ending in `/formResponse`
+   (`https://docs.google.com/forms/d/e/<id>/formResponse`), into `data/feedback.js`.
+4. Responses → *Link to Sheets*. In that Sheet add a column **Approved** after the last column; type `yes` to approve a row.
+5. Add a second tab named **Public** with, in A1:
+   `=QUERY('Form responses 1'!A:G, "select A, B, C, E where D = 'Public comment' and F = 'Yes, publish my comment' and G = 'yes'", 1)`
+   (adjust the letters if your columns differ: A timestamp, B name, C ward, D type, E message, F publish, G approved).
+6. File → Share → *Publish to web* → choose the **Public** tab only, format CSV → copy the link into `publicCsv`
+   in `data/feedback.js`. Only approved rows are ever in that link.
+
+Every 2 hours, `tools/fetch_comments.py` reads the CSV, drops any row that fails the abuse, slur, threat and
+contact-detail check (rules in `data/feedback.js`; `--test` runs the self-test), and writes `data/comments.js`.
+The browser runs the same check before a comment can be sent.

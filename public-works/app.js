@@ -324,7 +324,7 @@
     var topOver = PROJECTS.filter(function (p) { return overrunPct(p) >= 5; }).sort(function (a, b) { return overrunPct(b) - overrunPct(a); }).slice(0, 8);
 
     app.innerHTML =
-      '<section class="hero"><div class="hero-main"><div class="eyebrow">Mumbai · updated ' + esc(fmtDate(META.lastUpdated)) + '</div>' +
+      '<section class="hero"><div class="hero-main"><div class="eyebrow">Mumbai · updated ' + esc(fmtDate(dataUpdated())) + '</div>' +
       "<h2>What\u2019s being built in Mumbai, who pays for it, and who answers for it.</h2>" +
       "<p>Every major BMC, state and central project in the city, the people you elect, the contracts they award and the air you breathe, each fact linked to its source.</p>" +
       '<div class="hero-search"><div class="field search">' + ICON_SEARCH + '<input type="search" id="home-q" placeholder="Search a locality, project, MLA, corporator or company" aria-label="Search" autocomplete="off"></div><div class="search-results" id="home-results" hidden></div></div><div class="hero-acts">' + locateBtn() + myAreaLink() + '</div></div>' +
@@ -1581,6 +1581,8 @@
   function maxDate(list) { return list.filter(Boolean).map(String).sort().pop() || null; }
   function daysSince(d) { return d ? Math.floor((TODAY - Date.parse(String(d).slice(0, 10) + "T00:00:00Z")) / 864e5) : null; }
   // The banner states how current the data is, worked out from the data itself, never a fixed date.
+  // Latest date any part of the data was refreshed or re-checked (never a fixed date).
+  function dataUpdated() { return String(maxDate(PROJECTS.map(function (p) { return p.recheckedAt || p.lastVerified; }).concat([META.lastUpdated, (TENDERS.fetchedAt || "").slice(0, 10), (AQI.fetchedAt || "").slice(0, 10)])) || "").slice(0, 10); }
   function noticeText() {
     var last = maxDate(PROJECTS.map(function (p) { return p.recheckedAt || p.lastVerified; }));
     var stale = datasets().filter(function (d) { return d.stale; });
@@ -2018,7 +2020,98 @@
     if (f) { bindClicks(f, "[data-a]", function (el) { nstate.area = el.dataset.a; f.querySelectorAll("[data-a]").forEach(function (b) { b.setAttribute("aria-pressed", String(b === el)); }); draw(); }); draw(); }
   }
 
-  var VIEWS = { area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
+  // ---------------------------------------------------------------- feedback and comments
+  var FEEDBACK = window.PUBLIC_WORKS_FEEDBACK || {};
+  var COMMENTS = window.PUBLIC_WORKS_COMMENTS || { items: [] };
+  var LEET = { "0": "o", "1": "i", "3": "e", "4": "a", "5": "s", "7": "t", "@": "a", "$": "s", "!": "i" };
+  function modNorm(s) {
+    return String(s || "").normalize("NFKC").toLowerCase().replace(/[013457@$!]/g, function (c) { return LEET[c]; })
+      .replace(/[^\p{L}\p{M}]+/gu, " ").trim();
+  }
+  function squeeze(w) { return w.replace(/(.)\1+/gu, "$1"); }
+  // Returns why a text can't be sent or published, or "" when it is fine.
+  function moderate(text) {
+    var raw = String(text || "");
+    if (/[\w.+-]+@[\w-]+\.[\w.]+/.test(raw)) return "Please remove the email address. We don’t publish contact details.";
+    if (/(?:[+(]?[0-9०-९][\s().-]?){8,}/.test(raw)) return "Please remove the phone number. We don’t publish contact details.";
+    if (/https?:\/\/|www\.|\b[a-z0-9-]+\.(?:com|in|org|net|co|io|info|me|xyz|ly|gl)\b/i.test(raw)) return "Please remove the link. Comments can’t contain links.";
+    var norm = modNorm(raw), padded = " " + norm + " ";
+    var words = norm.split(" "), sq = words.map(squeeze);
+    var bad = (FEEDBACK.blockedWords || []).map(modNorm), badSq = bad.map(squeeze);
+    var roots = (FEEDBACK.blockedRoots || []).map(modNorm);
+    var hit = words.some(function (w, i) {
+      return bad.indexOf(w) !== -1 || badSq.indexOf(sq[i]) !== -1 || roots.some(function (r) { return r && (w.indexOf(r) !== -1 || sq[i].indexOf(r) !== -1); });
+    }) || (FEEDBACK.blockedPhrases || []).some(function (ph) { return padded.indexOf(" " + modNorm(ph) + " ") !== -1; });
+    if (hit) return "This has words we don’t publish: abuse, slurs, threats or personal attacks. Please reword it and criticise the work, not the person.";
+    return "";
+  }
+  var fbOn = !!(FEEDBACK.formAction && FEEDBACK.fields && FEEDBACK.fields.message);
+  function viewFeedback() {
+    var items = (COMMENTS.items || []).filter(function (c) { return c && c.text && !moderate(c.text) && !moderate(c.name); })
+      .sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+    var min = FEEDBACK.minLength || 10, max = FEEDBACK.maxLength || 1000;
+    var wardOpts = '<option value="">Not sure / whole city</option>' + WARD_NAMES.map(function (w) { return '<option value="' + esc(w) + '">' + esc(w) + "</option>"; }).join("");
+    var form = '<form id="fb-form" class="fb-form" novalidate>' +
+      '<fieldset class="fb-kind"><legend>What is it?</legend>' +
+      '<label><input type="radio" name="kind" value="public" checked> <span><b>A public comment</b><small>Shown on this page after we read it</small></span></label>' +
+      '<label><input type="radio" name="kind" value="private"> <span><b>Private feedback</b><small>Only the site owner reads it: errors, ideas, corrections</small></span></label></fieldset>' +
+      '<label class="fb-l">Your name <span class="muted">(optional; first name is enough)</span><input name="fname" maxlength="40" autocomplete="given-name"></label>' +
+      '<label class="fb-l">Ward<select name="ward">' + wardOpts + "</select></label>" +
+      '<label class="fb-l">Your message<textarea name="message" rows="6" maxlength="' + max + '" required></textarea><span class="fb-count muted" id="fb-count">0 / ' + max + "</span></label>" +
+      '<label class="fb-hp" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>' +
+      '<label class="fb-consent" id="fb-consent"><input type="checkbox" name="consent"> I agree that this comment, my first name and ward can be shown publicly on this site.</label>' +
+      '<p class="fb-err" id="fb-err" role="alert" hidden></p>' +
+      '<button class="btn primary" type="submit"' + (fbOn ? "" : " disabled") + ">Send</button>" +
+      (fbOn ? "" : '<p class="muted" style="margin:8px 0 0">The form opens soon.</p>') + "</form>";
+    var rules = '<section class="panel"><h3 class="eyebrow" style="margin:0 0 10px">Comment rules</h3><ul class="fb-rules">' +
+      "<li>Every comment is read before it appears. Most appear within a few days.</li>" +
+      "<li>Criticise the work, not the person. No abuse, slurs, threats or attacks on caste, religion, gender or community.</li>" +
+      "<li>No phone numbers, emails, addresses or links, yours or anyone else’s.</li>" +
+      "<li>Say what you saw and where. A claim about a named person needs a source; we may not publish it otherwise.</li>" +
+      "<li>Need a civic complaint fixed? Use BMC’s helpline 1916 or the MyBMC app. This site can’t act on complaints.</li></ul></section>";
+    var list = items.length ? '<ul class="fb-list">' + items.map(function (c) {
+      return '<li><p>' + esc(c.text) + '</p><div class="muted">' + esc(c.name || "Anonymous") + (c.ward ? " · Ward " + esc(c.ward) : "") + (c.date ? " · " + esc(fmtDate(c.date)) : "") + "</div></li>";
+    }).join("") + "</ul>" : '<p class="muted">No comments yet. Be the first.</p>';
+    app.innerHTML = '<section class="lead"><div class="eyebrow">Feedback</div><h2>Tell us what you see</h2><p>Spotted a wrong number, a project we missed, or work that has stopped near you? Send it here. Public comments appear below once they’ve been read.</p></section>' +
+      '<div class="grid-2 fb-grid"><section class="panel">' + form + "</section>" + rules + "</div>" +
+      '<section class="panel"><div class="section-head"><div><div class="eyebrow">Comments</div><h3>What people are saying</h3></div><p>' + items.length + " published" + (COMMENTS.fetchedAt ? " · checked " + esc(fmtDate(String(COMMENTS.fetchedAt).slice(0, 10))) : "") + "</p></div>" + list + "</section>";
+    var f = document.getElementById("fb-form");
+    var err = document.getElementById("fb-err");
+    function showErr(m) { err.textContent = m; err.hidden = !m; }
+    function sync() {
+      var pub = f.kind.value === "public";
+      document.getElementById("fb-consent").hidden = !pub;
+      document.getElementById("fb-count").textContent = f.message.value.length + " / " + max;
+    }
+    f.addEventListener("change", sync);
+    f.message.addEventListener("input", function () { sync(); if (!err.hidden) showErr(moderate(f.message.value + " " + f.fname.value)); });
+    sync();
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!fbOn) return;
+      var msg = f.message.value.trim(), pub = f.kind.value === "public";
+      if (f.website.value) return; // filled only by bots
+      if (msg.length < min) { showErr("Please write at least " + min + " characters."); return; }
+      var why = moderate(msg + " " + f.fname.value);
+      if (why) { showErr(why); return; }
+      if (pub && !f.consent.checked) { showErr("Tick the box to agree to publishing, or choose private feedback."); return; }
+      var last = store("fb-last") || 0;
+      if (Date.now() - last < 60000) { showErr("Please wait a minute before sending again."); return; }
+      showErr("");
+      var F = FEEDBACK.fields, body = new URLSearchParams();
+      body.append(F.message, msg);
+      if (F.name) body.append(F.name, f.fname.value.trim());
+      if (F.ward) body.append(F.ward, f.ward.value || "Not sure");
+      if (F.kind) body.append(F.kind, pub ? FEEDBACK.kindPublic : FEEDBACK.kindPrivate);
+      if (F.consent && pub) body.append(F.consent, FEEDBACK.consentYes);
+      var btn = f.querySelector("button[type=submit]"); btn.disabled = true; btn.textContent = "Sending…";
+      fetch(FEEDBACK.formAction, { method: "POST", mode: "no-cors", body: body }).then(function () {
+        store("fb-last", Date.now());
+        f.outerHTML = '<div class="fb-done"><h3>Thank you</h3><p>' + (pub ? "We’ll read your comment and publish it if it follows the rules. That usually takes a few days." : "Your feedback has reached the site owner.") + "</p></div>";
+      }).catch(function () { btn.disabled = false; btn.textContent = "Send"; showErr("Couldn’t send. Check your connection and try again."); });
+    });
+  }
+  var VIEWS = { feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
   var MONEY = { contracts: "Contracts", tenders: "Tenders", funding: "Funding", audits: "Audits" };
   function moneyTabs(active) {
     return '<nav class="subtabs" aria-label="Money">' + Object.keys(MONEY).map(function (k) { return '<a href="#' + k + '"' + (k === active ? ' aria-current="page" class="on"' : "") + ">" + MONEY[k] + (k === "tenders" ? ' <span class="count">' + OPEN_TENDERS.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
@@ -2095,10 +2188,10 @@
   if (tc) tc.insertAdjacentHTML("beforeend", '<span class="count">' + OPEN_TENDERS.length + "</span>");
 
   document.getElementById("footer").innerHTML =
-    '<div class="f-col f-about"><div class="board board-sm"><span class="deva" lang="mr">मुंबई सार्वजनिक कामे</span><span class="latin">Mumbai Public Works</span></div><p>An independent public record of government projects in Mumbai, the people responsible and the money involved. Built from official records and news reports; every fact is re-checked by a second reviewer. Compiled with AI assistance; <a href="#about">how</a>.</p><p class="muted">Data updated ' + esc(fmtDate(META.lastUpdated)) + ". Costs in ₹ crore (1 crore = 10 million).</p></div>" +
+    '<div class="f-col f-about"><div class="board board-sm"><span class="deva" lang="mr">मुंबई सार्वजनिक कामे</span><span class="latin">Mumbai Public Works</span></div><p>An independent public record of government projects in Mumbai, the people responsible and the money involved. Built from official records and news reports; every fact is re-checked by a second reviewer. Compiled with AI assistance; <a href="#about">how</a>.</p><p class="muted">Data updated ' + esc(fmtDate(dataUpdated())) + ". Costs in ₹ crore (1 crore = 10 million).</p></div>" +
     '<div class="f-col"><h4>Explore</h4><a href="#area">Your area</a><a href="#overview">Projects</a><a href="#map">Map</a><a href="#wards">BMC wards</a><a href="#mlas">Representatives</a><a href="#latest">Latest updates</a><a href="#services">City services</a><a href="#pulse">City pulse</a><a href="#next">What next</a><a href="#compare">Compare</a></div>' +
     '<div class="f-col"><h4>Money</h4><a href="#contracts">Contracts</a><a href="#tenders">Tenders</a><a href="#funding">Funding</a><a href="#schemes">Schemes</a></div>' +
-    '<div class="f-col"><h4>About</h4><a href="#about">Sources and method</a><a href="#about">How we check</a><a href="#glossary">What the words mean</a><span class="muted">Corrections: send the source link.</span></div>';
+    '<div class="f-col"><h4>About</h4><a href="#about">Sources and method</a><a href="#about">How we check</a><a href="#glossary">What the words mean</a><a href="#feedback">Feedback and comments</a><span class="muted">Corrections: send the source link.</span></div>';
   var hq = document.getElementById("site-q");
   if (hq) {
     mountSearch(hq, document.getElementById("site-results"));
