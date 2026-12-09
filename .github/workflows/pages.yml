@@ -38,7 +38,8 @@ jobs:
         run: |
           mkdir -p _site
           cd public-works
-          cp -r index.html app.js styles.css i18n.js sw.js manifest.webmanifest icon.svg icon-192.png icon-512.png data vendor ../_site/
+          cp -r index.html app.js styles.css i18n.js sw.js manifest.webmanifest icon.svg icon-192.png icon-512.png og.png data vendor ../_site/
+          node tools/build-pages.cjs ../_site https://mumbaipublicworks.in
           touch ../_site/.nojekyll
           echo 'mumbaipublicworks.in' > ../_site/CNAME   # custom domain served by GitHub Pages
       - name: Push to gh-pages
