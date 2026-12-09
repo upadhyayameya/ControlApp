@@ -205,7 +205,10 @@
 
   // ---------------------------------------------------------------- filtering
   var state = { q: "", status: "", sector: "", agency: "", constituency: "", ward: "" };
-  var ui = { view: "cards", sort: "value", limit: 48 };
+  // phones get shorter first pages; desktop keeps 48
+  var PHONE = !!(window.matchMedia && window.matchMedia("(max-width: 640px)").matches);
+  var PAGE_N = PHONE ? 12 : 48, MORE_N = PHONE ? 24 : 48;
+  var ui = { view: "cards", sort: "value", limit: PAGE_N };
   try { var saved = JSON.parse(localStorage.getItem("pw-ui") || "{}"); if (saved.view) ui.view = saved.view; if (saved.sort) ui.sort = saved.sort; } catch (e) {}
   function saveUi() { try { localStorage.setItem("pw-ui", JSON.stringify({ view: ui.view, sort: ui.sort })); } catch (e) {} }
   function clearFilters() { Object.keys(state).forEach(function (k) { state[k] = ""; }); }
@@ -328,7 +331,7 @@
       '<div class="hero-search"><div class="field search">' + ICON_SEARCH + '<input type="search" id="home-q" placeholder="Search a locality, project, MLA, corporator or company" aria-label="Search" autocomplete="off"></div><div class="search-results" id="home-results" hidden></div></div><div class="hero-acts">' + locateBtn() + myAreaLink() + '</div></div>' +
       '<dl class="hero-figs"><div><dt>Projects tracked</dt><dd>' + PROJECTS.length + "<small>worth " + crore(total) + '</small></dd></div><div class="alert"><dt>Delayed or stalled</dt><dd>' + late.length + "<small>" + Math.round(100 * late.length / PROJECTS.length) + "% of all</small></dd></div><div><dt>Added by cost overruns</dt><dd>" + Math.round(overAmt / 1000).toLocaleString("en-IN") + "k<small>crore across " + over.length + " projects</small></dd></div></dl></section>" +
       exploreTiles({ late: late.length }) +
-      '<section class="panel"><div class="section-head"><div><div class="eyebrow">Latest</div><h3>Recently reported</h3>' + (PREV_VISIT ? '<p class="axis-note" style="margin:4px 0 0">' + plural(feedItems().filter(function (x) { return String(x.date) > PREV_VISIT; }).length, "update") + " dated after your last visit on " + esc(fmtDate(PREV_VISIT)) + "</p>" : "") + '</div><a class="btn" href="#latest">All updates</a></div>' + feedList(feedItems().slice(0, 6)) + "</section>" +
+      '<section class="panel home-feed"><div class="section-head"><div><div class="eyebrow">Latest</div><h3>Recently reported</h3>' + (PREV_VISIT ? '<p class="axis-note" style="margin:4px 0 0">' + plural(feedItems().filter(function (x) { return String(x.date) > PREV_VISIT; }).length, "update") + " dated after your last visit on " + esc(fmtDate(PREV_VISIT)) + "</p>" : "") + '</div><a class="btn" href="#latest">All updates</a></div>' + feedList(feedItems().slice(0, 6)) + "</section>" +
 
       '<section class="panel"><div class="section-head"><div><div class="eyebrow">Status</div><h3>Where every project stands</h3></div><p>Tap a status to filter the list below.</p></div>' +
       '<div class="statusbar" role="img" aria-label="Projects by status">' + STATUSES.map(function (s) {
@@ -425,7 +428,7 @@
       '<span class="seg" role="group" aria-label="Layout"><button type="button" data-view="cards" aria-pressed="' + (ui.view === "cards") + '">Cards</button><button type="button" data-view="table" aria-pressed="' + (ui.view === "table") + '">Table</button></span>' +
       '<button type="button" class="btn" id="csv">' + (EMBED ? "Copy CSV" : "Download CSV") + "</button></span></div>" +
       (list.length ? (ui.view === "table" ? table(shown) : '<div class="cards">' + shown.map(card).join("") + "</div>") : '<div class="empty">No projects match. Try fewer filters.</div>') +
-      (list.length > shown.length ? '<div class="more"><button type="button" class="btn" id="more">Show ' + Math.min(48, list.length - shown.length) + " more</button></div>" : "");
+      (list.length > shown.length ? '<div class="more"><button type="button" class="btn" id="more">Show ' + Math.min(MORE_N, list.length - shown.length) + " more</button></div>" : "");
     document.getElementById("sort").value = ui.sort;
     document.getElementById("sort").addEventListener("change", function (e) { ui.sort = e.target.value; saveUi(); renderExplorer(); });
     bindClicks(box, "[data-view]", function (el) { ui.view = el.dataset.view; saveUi(); renderExplorer(); });
@@ -433,7 +436,7 @@
     var reset = document.getElementById("reset");
     if (reset) reset.addEventListener("click", function () { clearFilters(); renderFilters(); refreshChips(); renderExplorer(); });
     var more = document.getElementById("more");
-    if (more) more.addEventListener("click", function () { ui.limit += 48; renderExplorer(); });
+    if (more) more.addEventListener("click", function () { ui.limit += MORE_N; renderExplorer(); });
     document.getElementById("csv").addEventListener("click", function (e) { exportCsv(list, e.currentTarget); });
     if (scroll) { renderFilters(); document.getElementById("explorer").scrollIntoView({ behavior: "smooth", block: "start" }); }
   }
@@ -2052,7 +2055,7 @@
     var tab = VIEWS[name] ? name : "overview";
     setTab(tab);
     if (tab !== "map" && leafletMap) { leafletMap.remove(); leafletMap = null; }
-    ui.limit = 48;
+    ui.limit = PAGE_N;
     VIEWS[tab]();
     if (MONEY[tab]) app.insertAdjacentHTML("afterbegin", moneyTabs(tab));
     window.scrollTo(0, 0);
@@ -2305,7 +2308,71 @@
     gs.onload = function () { gcReady = true; gcQueue.splice(0).forEach(function (p) { try { window.goatcounter.count({ path: p, event: false }); } catch (e) {} }); };
     document.head.appendChild(gs);
   }
-  function routeAll() { route(); decorate(); gcCount(); if (LANG !== "en") applyLang(); }
+  // ---- phone layout: fold very long sections and add an "On this page" jump bar (phones only)
+  var PHONE_MQ = window.matchMedia ? window.matchMedia("(max-width: 640px)") : null;
+  var jumpPanels = [];
+  function topPanels() {
+    return [].slice.call(app.querySelectorAll("section.panel")).filter(function (el) {
+      return !el.parentNode.closest("section.panel") && !el.closest(".map-layout");
+    });
+  }
+  function panelLabel(el) {
+    var h = el.querySelector(".section-head h3, .section-head h2, h3, h2"), e = el.querySelector(".eyebrow");
+    var t = (el.dataset.jump || (h && h.textContent) || (e && e.textContent) || "").replace(/\s+/g, " ").trim();
+    if (/^(G\/S|[A-Z](\/[A-Z])?)Ward /.test(t)) t = t.replace(/^\S+/, "").trim();
+    return t.length > 34 ? t.slice(0, 32).replace(/\s+\S*$/, "") + "…" : t;
+  }
+  function phoneLayout() {
+    if (!PHONE_MQ || !PHONE_MQ.matches || EMBED) return;
+    var hdr = document.querySelector("header.site"), vh = window.innerHeight || 800;
+    document.documentElement.style.setProperty("--hdr-h", (hdr ? hdr.offsetHeight : 0) + "px");
+    document.documentElement.style.setProperty("--fold-h", Math.round(vh * 0.9) + "px");
+    var panels = topPanels();
+    panels.forEach(function (el) {
+      if (!el.dataset.foldChecked && el.id !== "explorer" && el.offsetHeight > vh * 1.5) { el.classList.add("fold"); }
+      if (el.offsetHeight) el.dataset.foldChecked = "1";
+      if (el.classList.contains("fold") && !el.querySelector(":scope > .fold-btn")) {
+        el.insertAdjacentHTML("beforeend", '<button type="button" class="btn fold-btn" aria-expanded="' + el.classList.contains("open") + '">' + (el.classList.contains("open") ? "Show less" : "Show the whole section") + "</button>");
+      }
+    });
+    var labelled = panels.filter(function (el) { return panelLabel(el); });
+    var bar = app.querySelector(":scope > .jumpbar");
+    if (labelled.length < 3) { if (bar) bar.remove(); jumpPanels = []; return; }
+    if (bar && bar.dataset.n === String(labelled.length)) return;
+    if (bar) bar.remove();
+    labelled.forEach(function (el, i) { if (!el.id) el.id = "sec-" + (i + 1); el.classList.add("jump-target"); });
+    jumpPanels = labelled;
+    var html = '<nav class="jumpbar" aria-label="On this page" data-n="' + labelled.length + '"><div class="jb-in">' + labelled.map(function (el) {
+      return '<a href="#' + esc(location.hash.slice(1)) + '" data-jump="' + esc(el.id) + '">' + esc(panelLabel(el)) + "</a>";
+    }).join("") + "</div></nav>";
+    var lead = app.querySelector(":scope > .lead, :scope > .hero");
+    if (lead) lead.insertAdjacentHTML("afterend", html); else app.insertAdjacentHTML("afterbegin", html);
+    spy();
+  }
+  function spy() {
+    var bar = app.querySelector(":scope > .jumpbar"); if (!bar || !jumpPanels.length) return;
+    var line = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--hdr-h")) || 0) + bar.offsetHeight + 12, cur = null;
+    jumpPanels.forEach(function (el) { if (el.getBoundingClientRect().top <= line) cur = el.id; });
+    bar.querySelectorAll("[data-jump]").forEach(function (a) {
+      var on = a.dataset.jump === cur;
+      if (on && a.getAttribute("aria-current") !== "true") { var box = bar.firstChild; box.scrollTo({ left: a.offsetLeft - 16, behavior: "smooth" }); }
+      if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    });
+  }
+  var spyPending = false;
+  window.addEventListener("scroll", function () { if (spyPending || !jumpPanels.length) return; spyPending = true; requestAnimationFrame(function () { spyPending = false; spy(); }); }, { passive: true });
+  document.addEventListener("click", function (e) {
+    var j = e.target.closest && e.target.closest(".jumpbar [data-jump]");
+    if (j) { e.preventDefault(); var t = document.getElementById(j.dataset.jump); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    var b = e.target.closest && e.target.closest(".fold-btn");
+    if (!b) return;
+    var p = b.parentNode, open = !p.classList.contains("open");
+    p.classList.toggle("open", open); b.setAttribute("aria-expanded", String(open)); b.textContent = open ? "Show less" : "Show the whole section";
+    if (!open) p.scrollIntoView({ block: "start" });
+  });
+  var plPending = false;
+  if (window.MutationObserver && PHONE_MQ) new MutationObserver(function () { if (plPending || !PHONE_MQ.matches) return; plPending = true; requestAnimationFrame(function () { plPending = false; phoneLayout(); }); }).observe(app, { childList: true, subtree: true });
+  function routeAll() { route(); decorate(); gcCount(); if (LANG !== "en") applyLang(); phoneLayout(); }
   if (!EMBED && "serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
   }
