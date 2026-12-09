@@ -368,7 +368,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      ],
      "sources": [
       {
-       "url": "https://crmapp.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
+       "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
        "title": "MCGM blacklisting list (Director ES&P)",
        "date": "2018-03-01"
       },
@@ -1077,7 +1077,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "kind": "Court finding",
      "scope": "Mumbai",
      "by": "Supreme Court of India",
-     "summary": "The SC set aside a Bombay HC direction that MHADA treat Shapoorji Pallonji's un-frozen e-tender bid for a redevelopment project as valid, holding the bid invalid. Mumbai Live links the dispute to the Worli BDD tender.",
+     "summary": "The SC set aside a Bombay HC direction that MHADA treat Shapoorji Pallonji's un-frozen e-tender bid for a redevelopment project as valid, saying the facts strongly indicated it was not validly submitted. Mumbai Live links the dispute to the Worli BDD tender.",
      "status": "upheld",
      "people": [],
      "sources": [
@@ -1902,7 +1902,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "people": [],
      "sources": [
       {
-       "url": "https://crmapp.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
+       "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
        "title": "MCGM: Blacklisting details of Contractors in MCGM",
        "date": "2018-03-01"
       }
@@ -1922,7 +1922,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      ],
      "sources": [
       {
-       "url": "https://crmapp.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
+       "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
        "title": "MCGM: Blacklisting details of Contractors in MCGM",
        "date": "2018-03-01"
       },
@@ -1998,7 +1998,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "people": [],
      "sources": [
       {
-       "url": "https://crmapp.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
+       "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
        "title": "MCGM: Blacklisting details of Contractors in MCGM",
        "date": "2018-03-01"
       }
@@ -2015,7 +2015,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "people": [],
      "sources": [
       {
-       "url": "https://crmapp.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
+       "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
        "title": "MCGM: Blacklisting details of Contractors in MCGM",
        "date": "2018-03-01"
       }
@@ -2071,7 +2071,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "people": [],
      "sources": [
       {
-       "url": "https://crmapp.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
+       "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
        "title": "MCGM: Blacklisting details of Contractors in MCGM",
        "date": "2018-03-01"
       }
@@ -2125,7 +2125,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "people": [],
      "sources": [
       {
-       "url": "https://crmapp.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
+       "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
        "title": "MCGM: Blacklisting details of Contractors in MCGM",
        "date": "2018-03-01"
       }
@@ -2180,7 +2180,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "people": [],
      "sources": [
       {
-       "url": "https://crmapp.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
+       "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Press%20Release/PR05031821.pdf",
        "title": "MCGM: Blacklisting details of Contractors in MCGM",
        "date": "2018-03-01"
       }
