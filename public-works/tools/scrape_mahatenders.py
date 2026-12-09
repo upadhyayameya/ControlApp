@@ -102,7 +102,11 @@ def parse_date(s):
 
 def scrape():
     op = opener()
+    # The portal now refuses deep links without a session: open the home page first to get one.
+    get(op, BASE + "/nicgep/app")
     org_page = get(op, ORG_LIST)
+    if "session in the client area has expired" in (org_page if isinstance(org_page, str) else org_page.decode("utf-8", "replace")):
+        time.sleep(3); get(op, BASE + "/nicgep/app"); org_page = get(op, ORG_LIST)
     links = {}
     for cells, hrefs in rows(org_page):
         t = [text(c) for c in cells]
