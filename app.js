@@ -1002,7 +1002,7 @@
       return "<li>" + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a>" : esc(s.name)) + (s.note ? ' <span class="muted">· ' + esc(s.note) + "</span>" : "") + "</li>";
     }).join("");
     app.innerHTML = '<section class="lead"><div class="eyebrow">About</div><h2>Where this data comes from</h2><p>' + esc(META.sourceNote || "") + "</p></section>" +
-      '<section class="panel disclose"><h3 class="eyebrow" style="margin:0 0 10px">How this was compiled</h3><p style="margin:0 0 8px">This portal was compiled with AI assistance from public sources: official documents, court and audit records, and reputable newspapers. No number is estimated; where a figure is not published, it says so. Every item links to its source.</p><p style="margin:0 0 8px">Each fact was collected by one reviewer and then re-checked against its sources by a second, independent reviewer, who confirmed, corrected or removed it. Items show the date they were re-checked and how strong their evidence is: <b>official source</b>, <b>two or more outlets</b>, or a <b>single report</b>.</p><p style="margin:0">Mistakes are still possible. If you find one, use “Suggest a correction” on any page with a source link; every change is listed below under “Changes and corrections”.</p></section>' +
+      '<section class="panel disclose"><h3 class="eyebrow" style="margin:0 0 10px">How this was compiled</h3><p style="margin:0 0 8px">This portal was compiled with AI assistance from public sources: official documents, court and audit records, and reputable newspapers. No number is estimated; where a figure is not published, it says so. Every item links to its source.</p><p style="margin:0 0 8px">Each fact was collected by one reviewer and then re-checked against its sources by a second, independent reviewer, who confirmed, corrected or removed it. Items show the date they were re-checked and how strong their evidence is: <b>official source</b>, <b>two or more outlets</b>, or a <b>single report</b>.</p><p style="margin:0 0 8px">Privacy: the site counts page visits with GoatCounter, which uses no cookies and stores no personal data. \u201cUse my location\u201d works only in your browser and is never sent anywhere.</p><p style="margin:0">Mistakes are still possible. If you find one, use “Suggest a correction” on any page with a source link; every change is listed below under “Changes and corrections”.</p></section>' +
       '<div class="grid-2"><section class="panel"><h3 class="eyebrow" style="margin:0 0 10px">How to read it</h3><dl class="facts-list">' +
       "<dt>Status</dt><dd>The latest reported state from the cited source. Each project shows the date of the report it rests on.</dd>" +
       "<dt>Cost</dt><dd>Latest sanctioned or revised estimate in ₹ crore (1 crore = 10 million). A red +% is the rise over the original cost.</dd>" +
@@ -2268,7 +2268,22 @@
     bindClicks(document.getElementById("lang"), "[data-lang]", function (el) { LANG = el.dataset.lang; store("lang", LANG); applyLang(); });
   })();
 
-  function routeAll() { route(); decorate(); if (LANG !== "en") applyLang(); }
+  // ---- visitor counting (GoatCounter: no cookies, no personal data). Off unless a code is set in index.html.
+  var GC_CODE = (document.querySelector('meta[name="pw-analytics"]') || {}).content || "";
+  var gcReady = false, gcQueue = [];
+  function gcCount() {
+    if (!GC_CODE || EMBED || /^(localhost|127\.)/.test(location.hostname)) return;
+    var path = "/" + ((location.hash || "#overview").slice(1).replace(/^(p|t|mla|cor|co|mp|ward|at)-.*$/, function (m, k) { return k === "at" ? "area-place" : m; }));
+    if (!gcReady) { gcQueue.push(path); return; }
+    try { window.goatcounter.count({ path: path, title: document.title, event: false }); } catch (e) {}
+  }
+  if (GC_CODE && !EMBED) {
+    window.goatcounter = { no_onload: true };
+    var gs = document.createElement("script"); gs.async = true; gs.src = "https://gc.zgo.at/count.v4.js"; gs.setAttribute("data-goatcounter", "https://" + GC_CODE + ".goatcounter.com/count");
+    gs.onload = function () { gcReady = true; gcQueue.splice(0).forEach(function (p) { try { window.goatcounter.count({ path: p, event: false }); } catch (e) {} }); };
+    document.head.appendChild(gs);
+  }
+  function routeAll() { route(); decorate(); gcCount(); if (LANG !== "en") applyLang(); }
   if (!EMBED && "serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
   }
