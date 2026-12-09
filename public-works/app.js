@@ -133,6 +133,10 @@
 
   var WARD_PARENT = { "K/N": "K/E", "K/S": "K/E", "P/E": "P/N" }; // newer wards inside older map wards
   function tenderMapWard(t) { return t.ward ? WARD_PARENT[t.ward] || t.ward : null; }
+  // A tender counts as open only while its closing date has not passed (India time), so the page
+  // stays right between data refreshes.
+  var TODAY_IST = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+  TENDERS.items.forEach(function (t) { if (t.status === "Open" && t.closing && t.closing.slice(0, 10) < TODAY_IST) t.status = "Closed"; });
   var OPEN_TENDERS = TENDERS.items.filter(function (t) { return t.status === "Open"; });
 
   function headsFor(p) { return AGENCY_HEADS.filter(function (h) { return (p.agency || "").indexOf(h.agency) !== -1; }); }
@@ -651,13 +655,18 @@
     var orgs = Object.keys(byOrg).sort(function (a, b) { return byOrg[b] - byOrg[a]; });
     var wardRows = Object.keys(byWard).sort(function (a, b) { return byWard[b] - byWard[a]; }).slice(0, 10);
     var untagged = OPEN_TENDERS.filter(function (t) { return !t.ward; }).length;
-    app.innerHTML = '<section class="lead"><div class="eyebrow">Tenders · fetched ' + esc(fmtDT((TENDERS.fetchedAt || "").replace("Z", ""))) + ' UTC</div><h2>' + OPEN_TENDERS.length + " works are out to bid right now</h2><p>Every tender BMC, BEST, MMRDA and Mumbai PWD publish on the state e-tender portal: road maintenance beats, repairs, hospital supplies, drains. These are the day-to-day works behind the big projects. Closed tenders stay here as history.</p></section>" +
-      '<section class="stats">' + orgs.slice(0, 4).map(function (o) { return '<div class="stat"><span class="label">' + esc(o) + '</span><span class="value">' + byOrg[o] + '</span><span class="sub">open tenders</span></div>'; }).join("") + "</section>" +
+    app.innerHTML = '<section class="lead"><div class="eyebrow">Tenders · fetched ' + esc(fmtDT((TENDERS.fetchedAt || "").replace("Z", ""))) + ' UTC</div><h2>' + OPEN_TENDERS.length + (OPEN_TENDERS.length === 1 ? " BMC tender is" : " BMC tenders are") + " open on BMC\u2019s notice board</h2><p>The day-to-day works behind the big projects: repairs, water mains, hospital equipment, drains. Open tenders come from the tender notices BMC posts on its own website, each with the official notice. <b>This is not every BMC tender.</b> The full list is on the state e-tender portal, <a href=\"' + esc(safeUrl(TENDERS.searchUrl)) + '\" target=\"_blank\" rel=\"noopener\">Mahatenders</a>, which since November 2026 shows tenders only after you type a captcha, so it cannot be copied automatically. Tenders collected from Mahatenders before then (BMC, BEST, MMRDA and PWD) stay here as history.</p></section>" +
+      (function () {
+        var wk = new Date(Date.parse(TODAY_IST) + 7 * 864e5).toISOString().slice(0, 10);
+        var soon = OPEN_TENDERS.filter(function (t) { return (t.closing || "").slice(0, 10) <= wk; }).length;
+        var cells = [["Open now", OPEN_TENDERS.length, "on BMC\u2019s notice board"], ["Closing within 7 days", soon, "last chance to bid"], ["In the record", TENDERS.items.length, "open and closed, kept as history"], ["With a ward", OPEN_TENDERS.length - untagged, "open tenders tied to one ward"]];
+        return '<section class="stats">' + cells.map(function (c) { return '<div class="stat"><span class="label">' + esc(c[0]) + '</span><span class="value">' + c[1] + '</span><span class="sub">' + esc(c[2]) + "</span></div>"; }).join("") + "</section>";
+      })() +
       '<div class="grid-2"><section class="panel"><div class="section-head"><div><div class="eyebrow">By ward</div><h3>Wards with the most open tenders</h3></div></div>' +
       hbars(wardRows.map(function (w) { return { label: wardTitle(w), value: byWard[w], display: String(byWard[w]), attrs: ' data-tward="' + esc(w) + '"', tip: "<b>" + esc(wardTitle(w)) + "</b><br>" + plural(byWard[w], "open tender") }; }),
         { note: untagged + " open tenders belong to citywide departments (water works, waste transport, hospitals) and have no ward." }) + "</section>" +
       '<section class="panel"><div class="section-head"><div><div class="eyebrow">How to read a tender</div><h3>What the portal tells us, and what it hides</h3></div></div>' +
-      '<dl class="facts-list"><dt>Published</dt><dd>When the work was put out to bid.</dd><dt>Closes</dt><dd>Last date for contractors to bid.</dd><dt>Ward and department</dt><dd>Which BMC ward or department wants the work done.</dd><dt>Tender ID</dt><dd>Search it on <a href="' + esc(safeUrl(TENDERS.searchUrl)) + '" target="_blank" rel="noopener">Mahatenders</a> to read the full documents.</dd><dt>Not shown</dt><dd>Who won and for how much. The portal hides award results behind a captcha.</dd></dl></section></div>' +
+      '<dl class="facts-list"><dt>Notice</dt><dd>The official tender notice BMC published, as a PDF: fees, deposit and bid dates.</dd><dt>Closes</dt><dd>Last date for contractors to bid.</dd><dt>Ward and department</dt><dd>Which BMC ward or department wants the work done.</dd><dt>Tender ID</dt><dd>The bid number. Search it on <a href="' + esc(safeUrl(TENDERS.searchUrl)) + '" target="_blank" rel="noopener">Mahatenders</a> (or GeM for GEM/ numbers) to read the full documents.</dd><dt>Not shown</dt><dd>Who won and for how much. The portal hides award results behind a captcha.</dd></dl></section></div>' +
       '<section class="panel"><div class="filters" style="grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr))">' +
       '<div class="field search">' + ICON_SEARCH + '<input type="search" id="t-q" placeholder="Search work, department or tender ID" aria-label="Search tenders" value="' + esc(tstate.q) + '"></div>' +
       select("t-status", "Open or closed", tstate.status, [["Open", "Open now"], ["Closed", "Closed (history)"], ["", "Open and closed"]]) +
@@ -684,7 +693,7 @@
     var box = document.getElementById("t-results");
     box.innerHTML = '<div class="toolbar"><span><b class="tnum">' + list.length + "</b> tenders</span></div>" +
       (list.length ? '<div class="table-scroll"><table class="data"><thead><tr><th>Work</th><th>Body and department</th><th>Ward</th><th class="num">Estimated value</th><th>Closes</th></tr></thead><tbody>' + shown.map(function (t) {
-        return '<tr class="click" data-tender="' + esc(tenderSlug(t.id)) + '" tabindex="0"><td><b>' + esc(t.title) + '</b><div class="sub"><span class="mono">' + esc(t.id) + "</span>" + (t.ref ? " · " + esc(t.ref) : "") + " · published " + esc(fmtDT(t.published)) + (t.status === "Closed" ? " · closed, last seen " + fmtDate(t.lastSeen) : "") + "</div></td><td>" + esc(t.org) + '<div class="sub">' + esc(t.unit || "") + "</div></td><td>" + (t.ward ? wcode(t.ward) : '<span class="muted">—</span>') + '</td><td class="num" style="text-align:left">' + esc(fmtDT(t.closing)) + "</td></tr>";
+        return '<tr class="click" data-tender="' + esc(tenderSlug(t.id)) + '" tabindex="0"><td><b>' + esc(t.title) + '</b><div class="sub"><span class="mono">' + esc(t.id) + "</span>" + (t.ref ? " · " + esc(t.ref) : "") + (t.published ? " · published " + esc(fmtDT(t.published)) : "") + (t.status === "Closed" ? " · closed" : "") + "</div></td><td>" + esc(t.org) + '<div class="sub">' + esc(t.unit || "") + "</div></td><td>" + (t.ward ? wcode(t.ward) : '<span class="muted">—</span>') + '</td><td class="num">' + (t.detail && t.detail.valueRs ? "₹" + Math.round(t.detail.valueRs).toLocaleString("en-IN") : '<span class="muted">—</span>') + '</td><td>' + esc(fmtDT(t.closing)) + "</td></tr>";
       }).join("") + "</tbody></table></div>" : '<div class="empty">No tenders match.</div>') +
       (list.length > shown.length ? '<div class="more"><button type="button" class="btn" id="t-more">Show more</button></div>' : "");
     var more = document.getElementById("t-more"); if (more) more.addEventListener("click", function () { tlimit += 60; renderTenders(); });
@@ -1369,17 +1378,18 @@
       '<div class="meta"><span class="pill" style="color:var(' + (t.status === "Open" ? "--st-progress" : "--st-notstarted") + ')">' + esc(t.status === "Open" ? "Open for bids" : "Closed") + "</span><span>" + esc(t.org) + "</span>" + (t.ward ? wcode(t.ward) : "") + "</div></div>" +
       '<div class="d-body">' +
       (d.description && d.description !== t.title ? '<p class="d-summary">' + esc(d.description) + "</p>" : "") +
-      '<dl class="kv"><div><dt>Estimated value</dt><dd>' + (d.valueRs ? "₹" + Math.round(d.valueRs).toLocaleString("en-IN") : '<span class="muted" style="font-size:1rem">not disclosed</span>') + "<small>" + (d.valueRs ? "as published" : "BMC often withholds it on the portal") + "</small></dd></div>" +
+      (t.notice ? '<p><a class="btn" href="' + esc(safeUrl(t.notice)) + '" target="_blank" rel="noopener">Read the official tender notice (PDF)</a></p>' : "") +
+      '<dl class="kv"><div><dt>Estimated value</dt><dd>' + (d.valueRs ? "₹" + Math.round(d.valueRs).toLocaleString("en-IN") : '<span class="muted" style="font-size:1rem">not listed</span>') + "<small>" + (d.valueRs ? "as published" : t.notice ? "see the notice, if stated" : "BMC often withholds it on the portal") + "</small></dd></div>" +
       "<div><dt>Earnest money (" + gl("EMD") + ")</dt><dd>" + (d.emdRs ? "₹" + Math.round(d.emdRs).toLocaleString("en-IN") : "—") + "<small>deposit bidders pay</small></dd></div>" +
       "<div><dt>Closes</dt><dd>" + esc(fmtDate((t.closing || "").slice(0, 10))) + "<small>" + esc((t.closing || "").slice(11, 16)) + "</small></dd></div></dl>" +
       '<section class="panel"><h3>Who is putting it out</h3><dl class="facts-list">' + row("Body", esc(t.org)) + row("Department", esc(t.unit || t.dept || "")) +
       row("Issued by", by.name ? "<b>" + esc(by.name) + "</b>" + (by.address ? '<div class="sub">' + esc(by.address) + "</div>" : "") : null) + row("Ward officer", t.ward && WARD_INFO[tenderMapWard(t)] ? esc(WARD_INFO[tenderMapWard(t)].assistantCommissioner) : null) + "</dl></section>" +
       '<section class="panel"><h3>The work</h3><dl class="facts-list">' + row("Category", esc([d.category, d.productCategory].filter(Boolean).join(" · "))) + row("Location", esc([d.location, d.pincode].filter(Boolean).join(", "))) +
       row("Work period", d.periodDays ? esc(d.periodDays) + " days" : null) + row("Contract form", esc(d.formOfContract || "")) + row("Who may bid", d.bidderClass ? "Contractors registered in " + esc(d.bidderClass) : null) +
-      row("Tender type", esc(d.type || "")) + row("Published", esc(fmtDT(t.published))) + row("Bids open", esc(fmtDT(d.bidOpening || t.opening))) + row("Reference", '<span class="mono">' + esc(t.ref || "") + "</span>") + row("Tender ID", '<span class="mono">' + esc(t.id) + "</span>") + "</dl></section>" +
-      '<section class="panel"><h3>Who won, and for how much</h3><p style="margin:0 0 8px;font-size:.9rem">Not collected yet. The state portal publishes award results only behind a captcha, so they cannot be gathered automatically. To check this one: open <a href="' + esc(safeUrl(TENDERS.sourceUrl)) + '" target="_blank" rel="noopener">Mahatenders</a>, choose <b>Results of Tenders</b> and search Tender ID <span class="mono">' + esc(t.id) + "</span>.</p>" +
+      row("Tender type", esc(d.type || "")) + row("Published", t.published ? esc(fmtDT(t.published)) : null) + row("Bids open", d.bidOpening || t.opening ? esc(fmtDT(d.bidOpening || t.opening)) : null) + row("Reference", t.ref ? '<span class="mono">' + esc(t.ref) + "</span>" : null) + row("Tender ID", '<span class="mono">' + esc(t.id) + "</span>") + "</dl></section>" +
+      '<section class="panel"><h3>Who won, and for how much</h3><p style="margin:0 0 8px;font-size:.9rem">' + (/^GEM\//.test(t.id) ? 'Not collected yet. This is a purchase on GeM, the central Government e-Marketplace. To check it: open <a href="https://gem.gov.in" target="_blank" rel="noopener">gem.gov.in</a>, go to Bids and search bid number <span class="mono">' + esc(t.id) + "</span>." : 'Not collected yet. The state portal publishes award results only behind a captcha, so they cannot be gathered automatically. To check this one: open <a href="' + esc(safeUrl(TENDERS.searchUrl)) + '" target="_blank" rel="noopener">Mahatenders</a>, choose <b>Results of Tenders</b>, type the captcha and search Tender ID <span class="mono">' + esc(t.id) + "</span>.") + "</p>" +
       '<p class="axis-note" style="margin:0">BMC contracts above ₹50 lakh also go to the Standing Committee, whose proposals state the estimate and the winning bid. Large awards appear on the Contracts tab.</p></section>' +
-      '<p class="axis-note">Source: Mahatenders, Government of Maharashtra e-procurement. First seen ' + esc(fmtDate(t.firstSeen)) + ", last seen " + esc(fmtDate(t.lastSeen)) + ".</p></div>";
+      '<p class="axis-note">Source: ' + (t.via === "bmc" ? '<a href="' + esc(safeUrl(TENDERS.sourceUrl)) + '" target="_blank" rel="noopener">BMC tender notices</a>' : t.via === "mahatenders+bmc" ? 'Mahatenders and <a href="' + esc(safeUrl(TENDERS.sourceUrl)) + '" target="_blank" rel="noopener">BMC tender notices</a>' : "Mahatenders, Government of Maharashtra e-procurement") + ". First seen " + esc(fmtDate(t.firstSeen)) + ", last seen " + esc(fmtDate(t.lastSeen)) + ".</p></div>";
     drawer.classList.add("open"); overlay.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); drawer.scrollTop = 0;
     document.getElementById("close").addEventListener("click", closeDrawer);
     document.getElementById("close").focus({ preventScroll: true });
@@ -1572,7 +1582,7 @@
     var recs = Object.values((window.PUBLIC_WORKS_RECORDS || {}).people || {});
     return [
       { name: "Projects", what: "status, cost, dates, funders", date: maxDate(PROJECTS.map(function (p) { return p.lastVerified; })), kind: "checked", every: 45, href: "#explorer" },
-      { name: "Tenders", what: "open tenders from Mahatenders", date: TENDERS.fetchedAt, kind: "fetched", every: 3, href: "#tenders" },
+      { name: "Tenders", what: "BMC tender notices", date: TENDERS.fetchedAt, kind: "fetched", every: 3, href: "#tenders" },
       { name: "Air quality", what: "official monitoring stations", date: AQI.fetchedAt, kind: "fetched", every: 1, href: "#map" },
       { name: "Construction sites", what: "OpenStreetMap", date: CONS.fetchedAt, kind: "fetched", every: 120, href: "#map" },
       { name: "MLA profiles", what: "affidavits, funds, work, news", date: MLA_DATA.workVerified || MLA_DATA.compiled, kind: "checked", every: 120, href: "#mlas" },
