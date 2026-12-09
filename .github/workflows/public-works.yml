@@ -9,7 +9,7 @@ name: Public works data
 on:
   schedule:
     - cron: '17 2 * * *'   # tenders: 02:17 UTC = 07:47 IST, daily
-    - cron: '41 */3 * * *' # air quality: every 3 hours
+    - cron: '41 */2 * * *' # air quality: every 2 hours
     - cron: '23 21 * * 0'  # construction sites (OpenStreetMap): weekly, Sunday night
   workflow_dispatch: {}
   push:
@@ -37,7 +37,7 @@ jobs:
 
   refresh-aqi:
     # Needs a free OpenAQ key saved as the repository secret OPENAQ_API_KEY.
-    if: (github.event_name == 'schedule' && github.event.schedule == '41 */3 * * *') || github.event_name == 'workflow_dispatch'
+    if: (github.event_name == 'schedule' && github.event.schedule == '41 */2 * * *') || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
