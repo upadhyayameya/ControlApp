@@ -6,7 +6,7 @@ name: Publish public works site
 
 on:
   push:
-    branches: [main, 'claude/dazzling-ramanujan-ljbxzj']
+    branches: [main]
     paths: ['public-works/**', '.github/workflows/pages.yml']
   workflow_run:
     workflows: ['Public works data']
@@ -41,12 +41,21 @@ jobs:
           touch ../_site/.nojekyll
           echo 'mumbaipublicworks.in' > ../_site/CNAME   # custom domain served by GitHub Pages
       - name: Push to gh-pages
+        # Adds a normal commit (no force-push), so the branch can be protected against overwrites.
         run: |
-          cd _site
-          git init -q -b gh-pages
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          REPO="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$REPO" gh-pages >/dev/null; then
+            git clone -q --depth 1 --branch gh-pages "$REPO" _pub
+          else
+            mkdir _pub && git -C _pub init -q -b gh-pages && git -C _pub remote add origin "$REPO"
+          fi
+          find _pub -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r _site/. _pub/
+          cd _pub
           git add -A
+          if git diff --cached --quiet; then echo "No site changes." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
           git commit -q -m "Publish portal from ${GITHUB_SHA::7}"
-          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
-          echo "Published. Enable Pages (Settings → Pages → Deploy from a branch → gh-pages / root) if not done yet." >> "$GITHUB_STEP_SUMMARY"
+          git push -q origin gh-pages
+          echo "Published to gh-pages." >> "$GITHUB_STEP_SUMMARY"
