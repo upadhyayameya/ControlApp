@@ -1171,11 +1171,14 @@
   function aqiCard(lat, lng) {
     if (!AQI.stations.length) return "";
     var near = nearestStations(lat, lng, 2);
-    return '<section class="panel"><div class="section-head"><div><div class="eyebrow">Air quality now</div><h3>Nearest official monitoring stations</h3></div><p>AQI on the CPCB scale from the last 24 hours of PM2.5 and PM10.</p></div>' +
+    var ageH = AQI.fetchedAt ? (TODAY - Date.parse(String(AQI.fetchedAt).replace(/Z?$/, "Z"))) / 36e5 : null;
+    var stale = ageH == null || ageH > 12;
+    var staleNote = stale ? '<p class="aqi-stale"><b>These readings are not current.</b> They were taken ' + (ageH == null ? "at an unknown time" : ageH < 48 ? Math.round(ageH) + " hours ago" : Math.round(ageH / 24) + " days ago") + '. For live values see <a href="https://airquality.cpcb.gov.in/AQI_India/" target="_blank" rel="noopener">CPCB\u2019s live AQI</a>.</p>' : "";
+    return '<section class="panel"><div class="section-head"><div><div class="eyebrow">' + (stale ? "Air quality (not current)" : "Air quality now") + '</div><h3>Nearest official monitoring stations</h3></div><p>AQI on the CPCB scale from the last 24 hours of PM2.5 and PM10.</p></div>' +
       '<div class="aqi-list">' + near.map(function (x) {
         return '<div class="aqi-row"><div><b>' + esc(stationName(x.s)) + '</b><div class="sub">' + esc(x.km.toFixed(1)) + " km away · " + esc((x.s.name.match(/- (\w+)$/) || [])[1] || "") + "</div></div>" + aqiBadge(x.s) +
           '<div class="sub" style="grid-column:1/-1">PM2.5 ' + (x.s.pm25 != null ? x.s.pm25 + " µg/m³" : "—") + " · PM10 " + (x.s.pm10 != null ? x.s.pm10 + " µg/m³" : "—") + " · driven by " + esc(x.s.driver === "pm25" ? "PM2.5" : "PM10") + "</div></div>";
-      }).join("") + '</div><p class="axis-note">Updated ' + esc(fmtDT((AQI.fetchedAt || "").replace("Z", ""))) + " UTC. " + esc(AQI.source || "") + '. <a href="' + esc(safeUrl(AQI.sourceUrl)) + '" target="_blank" rel="noopener">Live readings</a></p></section>';
+      }).join("") + '</div>' + staleNote + '<p class="axis-note">Updated ' + esc(fmtDT((AQI.fetchedAt || "").replace("Z", ""))) + " UTC. " + esc(AQI.source || "") + '. <a href="' + esc(safeUrl(AQI.sourceUrl)) + '" target="_blank" rel="noopener">Live readings</a></p></section>';
   }
 
   // ---------------------------------------------------------------- places: everything we can locate by name
