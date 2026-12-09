@@ -598,6 +598,7 @@
     var unconfirmed = info.confidence === "low" ? '<span class="flag">unconfirmed</span>' : "";
     box.innerHTML = '<div class="ward-hero"><div><h2>' + wcode(w) + esc(wardTitle(w)) + "</h2>" +
       (info.localities ? '<p class="muted" style="margin:6px 0 0">' + esc(info.localities.join(", ")) + "</p>" : "") +
+      (info.renamedNote ? '<p class="axis-note" style="margin:4px 0 0">' + esc(info.renamedNote) + "</p>" : "") +
       "</div>" +
       '<div class="ward-shape">' + wardShape(w, s.ps) + "</div></div>" + wardScorecard(w) +
       '<div class="people"><div class="person"><div class="role">Ward officer</div><div class="name">' + esc(info.assistantCommissioner || "Not confirmed") + unconfirmed + '</div><div class="detail">Assistant Commissioner' + (info.asOf ? ", as of " + fmtDate(info.asOf) : "") + (info.note && !info.assistantCommissioner ? '<br><span class="sub">' + esc(info.note) + "</span>" : "") + (info.source && info.source.url ? '<br><a href="' + esc(safeUrl(info.source.url)) + '" target="_blank" rel="noopener">source</a>' + (info.verified ? " · re-checked " + esc(fmtDate(info.verified)) : "") : "") + "</div></div>" +
