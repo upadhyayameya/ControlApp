@@ -2170,7 +2170,19 @@
     }
     return null;
   }
-  function shareUrl() { return SHARE_BASE + location.hash; }
+  function shareUrl() {
+    var h = location.hash, m, root = /mumbaipublicworks\.in$/.test(location.hostname) || EMBED ? "https://mumbaipublicworks.in" : null;
+    if (root) {
+      if ((m = h.match(/^#p-(.+)$/))) return root + "/p/" + m[1] + "/";
+      if ((m = h.match(/^#ward-(.+)$/))) return root + "/ward/" + m[1] + "/";
+      if ((m = h.match(/^#mla-(\d+)$/))) return root + "/mla/" + m[1] + "/";
+      if ((m = h.match(/^#cor-(\d+)$/))) return root + "/cor/" + m[1] + "/";
+      if ((m = h.match(/^#mp-(.+)$/))) return root + "/mp/" + m[1] + "/";
+      if ((m = h.match(/^#co-(.+)$/))) return root + "/co/" + m[1] + "/";
+      return root + "/" + h;
+    }
+    return SHARE_BASE + h;
+  }
   function shareLink() {
     var f = pageFacts() || { title: document.title, lines: [] }, url = shareUrl();
     var text = f.title + "\n" + f.lines.join("\n");
@@ -2285,7 +2297,7 @@
   }
   function routeAll() { route(); decorate(); gcCount(); if (LANG !== "en") applyLang(); }
   if (!EMBED && "serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+    window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
   }
   window.addEventListener("hashchange", routeAll);
   if (window.matchMedia) window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () { if (leafletMap) viewMap(); });

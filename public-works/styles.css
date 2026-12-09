@@ -645,3 +645,4 @@ table.cmp td.more { font-weight: inherit; }
 .rec .pill { white-space: normal; }
 .aqi-stale { margin: 10px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--warn-bg, #fff4d6); color: var(--ink); font-size: 0.88rem; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .aqi-stale { background: #3a2f12; } }
+.seo-summary { padding: 24px 0; color: var(--ink-2); }
