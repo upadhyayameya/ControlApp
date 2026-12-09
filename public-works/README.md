@@ -17,7 +17,8 @@ Views:
 - **Map**: project routes and sites over the 24 BMC ward boundaries
 - **Wards**: for each BMC ward, the ward officer (Assistant Commissioner), the zonal
   Deputy Commissioner, the ward office, open tenders, and which part of each project is there
-- **Tenders**: live tenders from BMC, BEST, MMRDA and Mumbai PWD, scraped from Mahatenders
+- **Tenders**: open BMC tenders from BMC's own tender notice board, plus history collected
+  from Mahatenders (BMC, BEST, MMRDA, PWD) until it added a captcha in November 2026
 - **MLAs**: all 36 Mumbai assembly constituencies, with state office-holders
 - **Who's funding**: money by source and by funder
 
@@ -51,13 +52,14 @@ Every data file must be listed as a `<script>` in `index.html`, after `projects.
 
 ```bash
 node tools/validate.cjs                     # check every project record; exits 1 on errors
-python3 tools/scrape_mahatenders.py         # refresh data/tenders.js from Mahatenders
+python3 tools/scrape_tenders.py             # refresh data/tenders.js from BMC's tender notices
 node tools/import-batch.cjs batch.js data/projects-new.js "Description"   # add a batch
 ```
 
-The tender scraper keeps closed tenders as history, so run it daily (cron or a scheduled
-CI job) to build up a record of what each ward has put out to tender. Mahatenders hides
-award amounts and winning bidders behind a captcha, so those aren't collected.
+The tender script keeps closed tenders as history, so run it daily (cron or a scheduled
+CI job). A tender is open until its closing date passes. BMC's notice board lists only part
+of BMC's tenders; the full list, award amounts and winning bidders are on Mahatenders behind
+a captcha, so those aren't collected.
 
 ## Updating the data
 

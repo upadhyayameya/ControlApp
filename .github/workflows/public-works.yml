@@ -1,7 +1,7 @@
 name: Public works data
 
 # Keeps the Mumbai Public Works dashboard current:
-# - every day, refresh live tenders from Mahatenders and commit the change;
+# - every day, refresh open tenders from BMC's tender notice board and commit the change;
 # - on every push or pull request touching public-works/, validate all data files.
 # Claims about people and companies are never changed here: those go through the
 # two-pass review described in .claude/skills/public-works-data/SKILL.md.
@@ -69,10 +69,11 @@ jobs:
         with: { python-version: '3.12' }
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - name: Scrape Mahatenders
-        # Mahatenders sometimes refuses non-Indian IPs; a failed scrape leaves the file unchanged.
+      - name: Read BMC tender notices
+        # Mahatenders now needs a captcha, so tenders come from BMC's own notice board.
+        # A failed read leaves the file unchanged; the site then flags tenders as due for refresh.
         run: |
-          python3 public-works/tools/scrape_mahatenders.py || echo "::warning::Tenders not refreshed: the Mahatenders portal changed or is unreachable. The site keeps the last tenders with their date."
+          python3 public-works/tools/scrape_tenders.py || echo "::warning::Tenders not refreshed: the BMC tender page changed or is unreachable. The site keeps the last tenders with their date."
       - name: Validate
         run: node public-works/tools/validate.cjs | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit if changed
