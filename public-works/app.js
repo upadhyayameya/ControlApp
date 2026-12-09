@@ -2111,7 +2111,7 @@
 
   // ================================================================ v6: use & share
   var REPO = "https://github.com/upadhyayameya/ControlApp";
-  var SHARE_BASE = EMBED ? "https://claude.ai/artifact/BhZ5q6rVZy9fFqtKAA7Seq" : location.href.split("#")[0];
+  var SHARE_BASE = EMBED ? "https://mumbaipublicworks.in/" : location.href.split("#")[0];
   function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem("pw-" + k)); localStorage.setItem("pw-" + k, JSON.stringify(v)); } catch (e) { return null; } }
   // ---- last visit (read once per session, then stamp today)
   var PREV_VISIT = (function () { var p = null; try { p = sessionStorage.getItem("pw-prev"); if (p == null) { p = store("visit") || ""; sessionStorage.setItem("pw-prev", p); } } catch (e) { p = store("visit") || ""; } store("visit", new Date(TODAY).toISOString().slice(0, 10)); return p || null; })();
