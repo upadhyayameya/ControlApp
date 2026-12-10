@@ -167,16 +167,16 @@ window.PUBLIC_WORKS_MLA = {
      "category": "Raised an issue"
     },
     {
-     "date": "2026-06-25",
-     "what": "Met Union Railway Minister Ashwini Vaishnaw on redevelopment of Borivali and Kandivali stations and said officials were directed to finalise redevelopment plans, with a review meeting held at Borivali station.",
+     "date": "2026-06-14",
+     "what": "Met Union Railway Minister Ashwini Vaishnaw and urged that the approved redevelopment of Borivali station under the Amrit Bharat Station Scheme be taken up at the earliest, along with AC local trains on the Dahanu Road-Virar-Borivali route and more Borivali-Churchgate AC services.",
      "kind": "Followed up",
      "projectId": null,
      "source": {
-      "url": "https://navbharatlive.com/maharashtra/mumbai/mumbai-borivali-kandivali-railway-station-redevelopment-plan-mla-sanjay-upadhyay-1820387.html",
-      "title": "Borivali–Kandivali railway station redevelopment plan (Navbharat Live, Hindi)",
-      "date": "2026-06-25"
+      "url": "https://www.freepressjournal.in/mumbai/borivali-mla-sanjay-upadhyay-urges-railway-minister-to-introduce-ac-local-trains-between-dahanu-road-virar-borivali-replace-memu-services",
+      "title": "Free Press Journal: Borivali MLA Sanjay Upadhyay urges Railway Minister to introduce AC local trains between Dahanu Road, Virar & Borivali",
+      "date": "2026-06-14"
      },
-     "verified": "2026-11-17",
+     "verified": "2026-12-09",
      "category": "Work for the area"
     },
     {
@@ -3132,15 +3132,15 @@ window.PUBLIC_WORKS_MLA = {
    "work": [
     {
      "date": "2025-12-18",
-     "what": "Said work had begun on water tanks of over 2 crore litres for the hill areas of Ghatkopar West and that a pipeline from Bhandup had been connected, ending his four-year vow not to cut his hair.",
+     "what": "Said water tanks of over 2 crore litres had been installed and a new pipeline from the Bhandup treatment plant connected to bring piped water to the hill areas of Ghatkopar West, ending his four-year vow not to cut his hair.",
      "kind": "Announced",
      "projectId": null,
      "source": {
-      "url": "https://newsable.asianetnews.com/india/mumbai-mla-ram-kadams-4year-vow-ends-as-water-crisis-work-begins-articleshow-q9t9rc9",
-      "title": "Mumbai MLA Ram Kadam's 4-year vow ends as water crisis work begins (Asianet Newsable)",
+      "url": "https://www.lokmat.com/mumbai/bjp-mla-ram-kadam-gets-first-haircut-in-4-years-after-resolving-ghatkopar-water-crisis-a-a1012/",
+      "title": "Ram Kadam: आमदार राम कदमांनी ४ वर्षांनी कापले केस (Lokmat, Marathi)",
       "date": "2025-12-19"
      },
-     "verified": "2026-11-17",
+     "verified": "2026-12-09",
      "category": "Work for the area"
     },
     {
@@ -3203,14 +3203,21 @@ window.PUBLIC_WORKS_MLA = {
    "news": [
     {
      "date": "2025-12-18",
-     "headline": "Ended a four-year haircut vow as water tank and pipeline work began for Ghatkopar West's hill areas, ahead of BMC polls.",
+     "headline": "Ended a four-year haircut vow, saying the water problem of Ghatkopar and Vikhroli had been resolved, ahead of the BMC polls.",
      "source": {
-      "url": "https://newsable.asianetnews.com/india/mumbai-mla-ram-kadams-4year-vow-ends-as-water-crisis-work-begins-articleshow-q9t9rc9",
-      "title": "Mumbai MLA Ram Kadam's 4-year vow ends as water crisis work begins (Asianet Newsable)",
-      "date": "2025-12-19"
+      "url": "https://www.freepressjournal.in/mumbai/ahead-of-bmc-polls-2026-bjp-mla-ram-kadam-cuts-hair-after-4-years-as-water-problem-of-ghatkopar-vikhroli-is-resolved",
+      "title": "Free Press Journal: Ahead of BMC Polls 2026, BJP MLA Ram Kadam cuts hair after 4 years as 'water problem of Ghatkopar, Vikhroli is resolved'",
+      "date": "2025-12-18"
      },
-     "verified": "2026-11-17",
-     "category": "Work for the area"
+     "verified": "2026-12-09",
+     "category": "Work for the area",
+     "additionalSources": [
+      {
+       "url": "https://www.lokmat.com/mumbai/bjp-mla-ram-kadam-gets-first-haircut-in-4-years-after-resolving-ghatkopar-water-crisis-a-a1012/",
+       "title": "Lokmat (Marathi)",
+       "date": "2025-12-19"
+      }
+     ]
     },
     {
      "date": "2026-08-12",
@@ -3940,16 +3947,16 @@ window.PUBLIC_WORKS_MLA = {
      {
       "date": "2026-07-15",
       "kind": "Court order set aside",
-      "summary": "On Kudalkar's Criminal Revision Application 539 of 2025, the Bombay High Court (Justice Shivkumar Dige) set aside the special court's 17 Dec 2025 order forwarding the complaint to the ACB because no prior approval under Section 17A of the PC Act had been obtained, and returned the complaint to the special judge to be dealt with according to law.",
+      "summary": "On Kudalkar's Criminal Revision Application 539 of 2025, the Bombay High Court (Justice Shivkumar Dige) quashed and set aside the special judge's 17 Dec 2025 order forwarding the complaint to the ACB under Section 175(3) BNSS, holding that it was passed without a report from an officer superior to the public servant and without hearing Kudalkar, contrary to Section 175(4) BNSS, and without considering Sections 218 and 223(2) BNSS (prior sanction; notice to the proposed accused), and remanded the matter to the special judge for a fresh hearing on its own merits.",
       "status": "decided",
       "sources": [
        {
-        "url": "https://lawtext.in/judgement.php?bid=85706",
-        "title": "Mangesh Anant Kudalkar v. The State of Maharashtra & Anr. (Bombay HC judgment summary)",
+        "url": "https://indiankanoon.org/doc/24505176/",
+        "title": "Mangesh Anant Kudalkar v. The State of Maharashtra & Anr., Bombay HC, Criminal Revision Application No. 539 of 2025, oral judgment of Shivkumar Dige J. (full text of the digitally signed court copy)",
         "date": "2026-07-15"
        }
       ],
-      "verified": "2026-11-17"
+      "verified": "2026-12-09"
      }
     ],
     "caseList": [],
@@ -4248,16 +4255,23 @@ window.PUBLIC_WORKS_MLA = {
     },
     {
      "date": "2026-03-12",
-     "what": "With other MLAs, raised the exclusion of first-floor slum occupants from SRA housing; the government said there is currently no provision for them.",
+     "what": "Was among members who raised in the Assembly the exclusion of first-floor slum occupants from SRA rehabilitation; Minister Shambhuraj Desai said only ground-floor structures are currently recognised and the demand would be discussed with the Chief Minister and both Deputy CMs.",
      "kind": "Raised in Assembly",
      "projectId": null,
      "source": {
       "url": "https://navbharatlive.com/maharashtra/mumbai/maharashtra-sra-policy-first-floor-slum-rehabilitation-rule-1605626.html",
-      "title": "SRA first-floor slum rehabilitation (Navbharat Live)",
+      "title": "SRA first-floor slum rehabilitation (Navbharat Live, Hindi); names Varun Sardesai among the members who raised it",
       "date": "2026-03-13"
      },
-     "verified": "2026-11-17",
-     "category": "Raised an issue"
+     "verified": "2026-12-09",
+     "category": "Raised an issue",
+     "additionalSources": [
+      {
+       "url": "https://www.freepressjournal.in/mumbai/government-to-discuss-inclusion-of-first-floor-slum-residents-in-sra-rehabilitation-shambhuraj-desai",
+       "title": "Free Press Journal: Government to discuss inclusion of first-floor slum residents in SRA rehabilitation: Shambhuraj Desai",
+       "date": "2026-03-13"
+      }
+     ]
     },
     {
      "date": "2025-07-15",
@@ -4490,7 +4504,7 @@ window.PUBLIC_WORKS_MLA = {
     },
     {
      "date": "2026-02-27",
-     "what": "Raised unpaid wages of workers at National Textile Corporation mills in Mumbai; the Labour Minister made announcements on the issue in the House.",
+     "what": "Raised unpaid wages of workers at National Textile Corporation mills in Mumbai; Labour Minister Akash Fundkar replied that the matter falls under the Centre but the state would take an active role, and that conciliation hearings had been fixed.",
      "kind": "Raised in Assembly",
      "projectId": null,
      "source": {
@@ -4498,7 +4512,7 @@ window.PUBLIC_WORKS_MLA = {
       "title": "NTC mill workers' pending wages, gig workers' social security (Navbharat Live)",
       "date": "2026-02-28"
      },
-     "verified": "2026-11-17",
+     "verified": "2026-12-09",
      "category": "Raised an issue"
     },
     {
