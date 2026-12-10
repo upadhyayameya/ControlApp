@@ -619,7 +619,8 @@ table.cmp td.more { font-weight: inherit; }
 .imgmodal { position: fixed; inset: 0; background: rgba(8, 12, 16, 0.6); z-index: 2050; display: grid; place-items: center; padding: 16px; }
 .imgmodal[hidden] { display: none; }
 .imgbox { background: var(--surface); border-radius: 12px; padding: 14px; max-width: min(720px, 100%); display: grid; gap: 10px; }
-.imgbox img { width: 100%; height: auto; border-radius: 8px; display: block; }
+.imgbox { max-height: 94vh; overflow: auto; }
+.imgbox img { width: 100%; height: auto; max-height: 72vh; object-fit: contain; border-radius: 8px; display: block; }
 .imgact { display: flex; gap: 8px; justify-content: flex-end; }
 .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; align-self: center; justify-self: end; }
 .lang button { border: 0; background: var(--surface); color: var(--ink-2); font: inherit; font-size: 0.8rem; padding: 5px 9px; cursor: pointer; }
@@ -648,6 +649,50 @@ table.cmp td.more { font-weight: inherit; }
 .aqi-stale { margin: 10px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--warn-bg, #fff4d6); color: var(--ink); font-size: 0.88rem; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .aqi-stale { background: #3a2f12; } }
 .seo-summary { padding: 24px 0; color: var(--ink-2); }
+.embedbox { max-height: 92vh; overflow: auto; width: min(560px, 100%); }
+
+/* ---------- v12: tighter mobile header, readable notice, compact actions ---------- */
+.board .deva { line-height: 1.35; }
+@media (max-width: 760px) {
+  header.site .wrap { align-items: center; gap: 8px 10px; }
+  .board { padding: 5px 10px 6px; margin-bottom: 0; }
+  .board .deva { font-size: 0.72rem; }
+  .board .latin { font-size: 1.08rem; margin-top: 1px; }
+  .lang { order: 2; margin-left: auto; }
+  .lang button { padding: 4px 7px; font-size: 0.74rem; }
+  .notice { font-size: 0.8rem; padding: 7px 11px; margin-top: 10px; line-height: 1.4; }
+  .actions { gap: 6px; }
+  .actions .btn { padding: 6px 10px; font-size: 0.82rem; }
+}
+
+/* ---- v12: feedback and comments */
+.fb-grid { align-items: start; }
+.fb-form { display: grid; gap: 14px; }
+.fb-form fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+.fb-form legend { font-weight: 650; margin-bottom: 6px; }
+.fb-kind label { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px 12px; cursor: pointer; }
+.fb-kind label:has(input:checked) { border-color: var(--ink); }
+.fb-kind input { margin-top: 3px; }
+.fb-kind small { display: block; color: var(--ink-3); font-size: var(--step--1); }
+.fb-l { display: grid; gap: 6px; font-weight: 600; font-size: var(--step--1); position: relative; }
+.fb-l input, .fb-l select, .fb-l textarea { font: inherit; font-weight: 400; font-size: 1rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 9px 11px; width: 100%; box-sizing: border-box; }
+.fb-l textarea { resize: vertical; min-height: 130px; }
+.fb-l :focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.fb-count { justify-self: end; font-weight: 400; }
+.fb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.fb-consent { display: flex; gap: 10px; align-items: flex-start; font-size: var(--step--1); }
+.fb-consent input { margin-top: 3px; }
+.fb-err { margin: 0; color: var(--st-stalled); font-weight: 600; font-size: var(--step--1); }
+.fb-form .btn[type=submit] { justify-self: start; height: 40px; padding: 0 20px; background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.fb-form .btn[disabled] { opacity: .45; cursor: not-allowed; }
+.fb-rules { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: var(--ink-2); }
+.fb-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.fb-list li { padding: 14px 0; border-top: 1px solid var(--line); }
+.fb-list li:first-child { border-top: 0; }
+.fb-list p { margin: 0 0 6px; white-space: pre-line; }
+.fb-list .muted { font-size: var(--step--1); }
+.fb-done h3 { margin: 0 0 6px; }
+
 
 /* ======================================================= phone layout: less scrolling */
 .jumpbar { display: none; }

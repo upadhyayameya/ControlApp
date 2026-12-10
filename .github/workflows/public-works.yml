@@ -108,3 +108,26 @@ jobs:
           git add public-works/data/construction.js
           git commit -m "Public works: refresh construction sites $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 10; done; exit 1
+
+  refresh-comments:
+    # Approved public comments: reads the published "approved only" CSV set in data/feedback.js,
+    # re-runs the abuse and contact-detail check, and commits data/comments.js. No-op until set up.
+    if: (github.event_name == 'schedule' && github.event.schedule == '41 */2 * * *') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Check the moderation rules still work
+        run: python3 public-works/tools/fetch_comments.py --test
+      - name: Fetch approved comments
+        run: |
+          python3 public-works/tools/fetch_comments.py || echo "::warning::Comments not refreshed: the published sheet could not be read. The site keeps the last comments."
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- public-works/data/comments.js && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public-works/data/comments.js
+          git commit -m "Public works: refresh approved comments $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 10; done; exit 1
