@@ -29,6 +29,7 @@ export async function fetchNews() {
   const must = Object.fromEntries(themes.map((t) => [t.id, new RegExp(t.must.join("|"), "i")]));
   const bad = exclude.length ? new RegExp(exclude.join("|"), "i") : null;
   const energy = new RegExp(config.news.energy, "i");
+  const own = new Set(themes.filter((t) => t.ownFilter).map((t) => t.id));
   const jobs = [
     ...feeds.map((f) => ({ name: f.name, theme: null, url: f.url, gn: false })),
     ...themes.flatMap((t) => t.queries.map((q) => ({
@@ -56,7 +57,9 @@ export async function fetchNews() {
       let title = it.title, source = it.source || j.name;
       if (j.gn) { const k = title.lastIndexOf(" - "); if (k > 0) { source = it.source || title.slice(k + 3); title = title.slice(0, k); } }
       if (/linkedin|youtube|facebook|instagram/i.test(source) || excludeSources.includes(source)) continue;
-      if ((bad && bad.test(title)) || !energy.test(title)) continue;
+      if (bad && bad.test(title)) continue;
+      // Themes with ownFilter (water, cities) rely on their own must test, not the energy one.
+      if (!energy.test(title) && !(j.theme && own.has(j.theme))) continue;
       // A headline must name its theme's subject in the title itself; publisher-feed items
       // go to the first theme whose test they pass, and are dropped if none.
       const theme = j.theme ? (must[j.theme].test(title) ? j.theme : null) : themes.find((t) => must[t.id].test(title))?.id;

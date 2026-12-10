@@ -239,7 +239,7 @@ function draw(sp, W, H, o = {}) {
   } else if (sp.type === "bars") {
     const bw = (W - Lm - Rm) / n * 0.62;
     sp.values.forEach((v, i) => { s += `<rect x="${X(i) - bw / 2}" y="${Y(v)}" width="${bw}" height="${Y(lo) - Y(v)}" rx="3" fill="${C("s1")}"/>`; });
-    s += txt(X(n - 1), Y(sp.values.at(-1)) - 6, tf(sp.values.at(-1)), "middle", "lab", 600, ink);
+    sp.values.forEach((v, i) => { if (n <= 8 || i === n - 1) s += txt(X(i), Y(v) - 6, tf(v), "middle", "lab", 600, ink); });
   } else if (sp.type === "area") {
     const pts = sp.values.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`);
     s += `<path d="M${X(0)},${Y(lo)} L${pts.join(" L")} L${X(n - 1)},${Y(lo)} Z" fill="${C("s1")}" fill-opacity=".16"/><path d="M${pts.join(" L")}" fill="none" stroke="${C("s1")}" stroke-width="${o.light ? 5 : 2.5}" stroke-linejoin="round"/>`;
@@ -380,6 +380,7 @@ const FORMATS = [
   { id: "thought", label: "Thoughts", help: "Your opinion on the topic. The object makes the argument; the facts keep it honest." },
   { id: "future", label: "Future", help: "Where this is heading: the trend in the chart, what would change it, what you'll watch." },
   { id: "learning", label: "Learning & application", help: "Teach one concept through the object, show a worked number, give one thing to do this week." },
+  { id: "compare", label: "Solutions compared", help: "The problem, why it happens, what India is doing, how the US and Europe tackle the same thing, and what each fix costs in energy. Ends with your pick." },
   { id: "other", label: "Engineering maths", help: "One worked calculation from the topic, step by step, with the assumptions on show." },
 ];
 function renderFormats() { $("formats").innerHTML = FORMATS.map((x) => `<button class="chip" data-f="${x.id}" aria-pressed="${st.format === x.id}">${esc(x.label)}</button>`).join(""); $("formatHelp").textContent = FORMATS.find((x) => x.id === st.format).help; }
@@ -406,6 +407,19 @@ function build() {
   if (fm === "future") P.push(`Where is ${lc(t.label)} heading?`, lead, story, `Same idea, at home: ${a.line}`, F.length > 1 && F.slice(1).map((x) => `→ ${x.text}`).join("\n"), "Three things I'll watch:\n1. [signal one]\n2. [signal two]\n3. [signal three]", "Where do you think we'll be in 2030?", tag);
   if (fm === "learning") P.push(`${tag}: learning & application`, `Concept of the week: ${a.concept}.`, `The everyday version: ${a.object}. ${a.line}`, eng && `The engineering number: ${eng.q}.\n${eng.sum} ${eng.a}`, `How to apply it this week:\n${a.apply}`, bullets && `Context:\n${bullets}`, "Save this for your next site walk.");
   if (fm === "other") P.push(`${tag}: engineering maths`, eng ? `${eng.q}.` : lead, eng && `${eng.sum}\n${eng.a}`, "Every number above is an assumption you can swap for your own; the method is what matters.", `The everyday version: ${a.line}`, bullets && bullets, ask);
+  if (fm === "compare") {
+    const c = t.compare || {}, L = (xs, pre = "•") => xs.map((x) => `${pre} ${x}`).join("\n");
+    P.push(`${tag}: ${c.title || `${t.label}: what would fix it, here and abroad`}`,
+      story || c.problem || lead,
+      c.why ? `Why it happens:\n${L(c.why)}` : "Why it happens:\n• [cause one, with a number]\n• [cause two]",
+      c.india ? `What's being done here:\n${L(c.india)}` : "What's being done here:\n• [the fix on the table, with its size and date]",
+      c.abroad ? `How others handled the same problem:\n${c.abroad.map((x) => `• ${x.where}: ${x.how}`).join("\n")}` : "How the US and Europe handle it:\n• US: [example, with a number]\n• Europe: [example, with a number]",
+      c.energy ? `The energy angle most people miss: ${c.energy}` : "The energy angle: [what each option costs in kWh]",
+      `The everyday version: ${a.line}`,
+      !t.compare && bullets && `The numbers:\n${bullets}`,
+      c.take || "My pick for [city/plant]: [the one or two measures you'd do first, and why].",
+      c.ask || "What would you do first? I read every comment.");
+  }
   P.push(tags, srcLine);
   return P.filter(Boolean).join("\n\n");
 }

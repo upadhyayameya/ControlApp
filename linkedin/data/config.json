@@ -1,192 +1,208 @@
 {
-  "$comment": "What the Energy LinkedIn Studio watches. Edit freely: add a theme or query, change countries. Run `node linkedin/tools/refresh.mjs` (or the GitHub Action) to pull fresh data.",
-  "countries": [
-    "India",
-    "World",
-    "China",
-    "United States",
-    "European Union (27)"
-  ],
-  "statsFromYear": 2000,
-  "news": {
-    "lookbackDays": 10,
-    "perThemeMax": 10,
-    "feeds": [
-      {
-        "name": "ETEnergyWorld",
-        "url": "https://energy.economictimes.indiatimes.com/rss/topstories"
-      },
-      {
-        "name": "Utility Dive",
-        "url": "https://www.utilitydive.com/feeds/news/"
-      },
-      {
-        "name": "Carbon Brief",
-        "url": "https://www.carbonbrief.org/feed/"
-      },
-      {
-        "name": "pv magazine India",
-        "url": "https://www.pv-magazine-india.com/feed/"
-      }
+    "$comment": "What the Energy LinkedIn Studio watches. Edit freely: add a theme or query, change countries. Run `node linkedin/tools/refresh.mjs` (or the GitHub Action) to pull fresh data.",
+    "countries": [
+        "India",
+        "World",
+        "China",
+        "United States",
+        "European Union (27)"
     ],
-    "themes": [
-      {
-        "id": "india-power",
-        "label": "India power sector",
-        "queries": [
-          "India power demand",
-          "India peak power demand",
-          "India electricity generation coal",
-          "Ministry of Power India"
+    "statsFromYear": 2000,
+    "news": {
+        "lookbackDays": 10,
+        "perThemeMax": 10,
+        "feeds": [
+            {
+                "name": "ETEnergyWorld",
+                "url": "https://energy.economictimes.indiatimes.com/rss/topstories"
+            },
+            {
+                "name": "Utility Dive",
+                "url": "https://www.utilitydive.com/feeds/news/"
+            },
+            {
+                "name": "Carbon Brief",
+                "url": "https://www.carbonbrief.org/feed/"
+            },
+            {
+                "name": "pv magazine India",
+                "url": "https://www.pv-magazine-india.com/feed/"
+            }
         ],
-        "must": [
-          "\\b(India|Indian|discoms?|CEA|NTPC|Grid-India|POWERGRID|Coal India|state-run)\\b.*\\b(power|electricity|grid|demand|coal|generation|capacity|thermal|discoms?)\\b|\\b(power|electricity|grid|demand|coal)\\b.*\\b(India|Indian)\\b"
-        ]
-      },
-      {
-        "id": "usa",
-        "label": "USA",
-        "queries": [
-          "US electricity demand",
-          "US power grid utilities",
-          "FERC electricity",
-          "EIA electricity"
+        "themes": [
+            {
+                "id": "india-power",
+                "label": "India power sector",
+                "queries": [
+                    "India power demand",
+                    "India peak power demand",
+                    "India electricity generation coal",
+                    "Ministry of Power India"
+                ],
+                "must": [
+                    "\\b(India|Indian|discoms?|CEA|NTPC|Grid-India|POWERGRID|Coal India|state-run)\\b.*\\b(power|electricity|grid|demand|coal|generation|capacity|thermal|discoms?)\\b|\\b(power|electricity|grid|demand|coal)\\b.*\\b(India|Indian)\\b"
+                ]
+            },
+            {
+                "id": "usa",
+                "label": "USA",
+                "queries": [
+                    "US electricity demand",
+                    "US power grid utilities",
+                    "FERC electricity",
+                    "EIA electricity"
+                ],
+                "must": [
+                    "\\b(US|U\\.S\\.|America|American|FERC|PJM|ERCOT|MISO|CAISO|EIA|NERC|utilit(y|ies)|Texas|California|Virginia)\\b"
+                ]
+            },
+            {
+                "id": "world",
+                "label": "World energy",
+                "queries": [
+                    "IEA energy outlook",
+                    "global electricity demand",
+                    "Ember global electricity",
+                    "global energy transition investment"
+                ],
+                "must": [
+                    "\\b(global|world|IEA|Ember|IRENA|OPEC|international)\\b"
+                ]
+            },
+            {
+                "id": "ai",
+                "label": "AI & data centres",
+                "queries": [
+                    "data center power demand",
+                    "AI electricity demand",
+                    "data centre India power",
+                    "data center cooling energy"
+                ],
+                "must": [
+                    "data cent(er|re)s?|\\bAI\\b|artificial intelligence|hyperscale|GPU|server"
+                ]
+            },
+            {
+                "id": "regulation",
+                "label": "Regulations",
+                "queries": [
+                    "CERC regulations",
+                    "BEE notification energy",
+                    "Energy Conservation Act amendment",
+                    "electricity amendment rules India",
+                    "Electricity Amendment Bill"
+                ],
+                "must": [
+                    "\\b(CERC|SERC|BEE|regulat\\w*|rules?|notif\\w*|amendment|Bill|mandat\\w*|policy|code|ECSBC|ECBC|compliance|ministry)\\b"
+                ]
+            },
+            {
+                "id": "tariffs",
+                "label": "Electricity tariffs & prices",
+                "queries": [
+                    "electricity tariff India",
+                    "power tariff hike",
+                    "time of day tariff",
+                    "IEX power price",
+                    "US electricity prices"
+                ],
+                "must": [
+                    "(power|electricity|energy|discom|utility)\\S*\\s.*(tariff|price|bill|rate)|(tariff|price|bill|rate)s?\\b.*\\b(power|electricity|energy|per unit|kWh)|\\bIEX\\b|exchange prices?|time[- ]of[- ]day"
+                ]
+            },
+            {
+                "id": "efficiency",
+                "label": "Energy efficiency & audits",
+                "queries": [
+                    "energy efficiency India",
+                    "energy audit mandatory",
+                    "BEE star rating",
+                    "HVAC energy efficiency",
+                    "chiller plant efficiency",
+                    "building energy savings"
+                ],
+                "must": [
+                    "efficien\\w*|audit|\\bBEE\\b|star rating|HVAC|chiller|cooling|energy sav\\w*|retrofit|ESCO|conservation"
+                ]
+            },
+            {
+                "id": "carbon",
+                "label": "Carbon & compliance",
+                "queries": [
+                    "carbon credit trading scheme India",
+                    "CBAM India exporters",
+                    "BRSR sustainability reporting",
+                    "India net zero emissions target"
+                ],
+                "must": [
+                    "carbon|CBAM|CCTS|BRSR|emission|net[- ]zero|decarboni\\w*|GHG|ESG|climate"
+                ]
+            },
+            {
+                "id": "renewables",
+                "label": "Power & renewables",
+                "queries": [
+                    "India solar capacity addition",
+                    "battery energy storage India",
+                    "renewable energy tender India",
+                    "green hydrogen India",
+                    "India wind capacity"
+                ],
+                "must": [
+                    "solar|wind|renewable|\\bRE\\b|storage|BESS|batter(y|ies)|hydrogen|hydro|pumped|nuclear|transmission"
+                ]
+            },
+            {
+                "id": "water",
+                "label": "Water & cities",
+                "ownFilter": true,
+                "queries": [
+                    "Navi Mumbai water cut",
+                    "Mumbai water cut lake levels",
+                    "India city water shortage",
+                    "water supply cut Maharashtra",
+                    "desalination plant India",
+                    "wastewater reuse India city"
+                ],
+                "must": [
+                    "water (cut|shortage|supply|crisis|scarcity|stock|tariff|meter|leak)|water ?cuts?|\\bdams?\\b|reservoir|lake levels?|desalinat|wastewater|sewage|\\bSTP\\b|recycled water|\\bMLD\\b|tanker|groundwater|drought"
+                ]
+            }
         ],
-        "must": [
-          "\\b(US|U\\.S\\.|America|American|FERC|PJM|ERCOT|MISO|CAISO|EIA|NERC|utilit(y|ies)|Texas|California|Virginia)\\b"
-        ]
-      },
-      {
-        "id": "world",
-        "label": "World energy",
-        "queries": [
-          "IEA energy outlook",
-          "global electricity demand",
-          "Ember global electricity",
-          "global energy transition investment"
+        "exclude": [
+            "stocks?\\b",
+            "share price",
+            "market (size|to reach|outlook|report)",
+            "CAGR",
+            "earnings call",
+            "geysers?",
+            "water heaters?",
+            "top \\d+ ",
+            "how to save on your",
+            "IPO",
+            "Q[1-4] results",
+            "\\bshares?\\b",
+            "\\bETF\\b",
+            "volleyball|cricket|football"
         ],
-        "must": [
-          "\\b(global|world|IEA|Ember|IRENA|OPEC|international)\\b"
-        ]
-      },
-      {
-        "id": "ai",
-        "label": "AI & data centres",
-        "queries": [
-          "data center power demand",
-          "AI electricity demand",
-          "data centre India power",
-          "data center cooling energy"
+        "excludeSources": [
+            "openPR.com",
+            "Samco",
+            "Kalkine India",
+            "IndexBox",
+            "The Globe and Mail",
+            "PR Newswire UK",
+            "Macau Business",
+            "The Motley Fool",
+            "EIN News",
+            "EIN Presswire",
+            "scanx.trade",
+            "Multibagg AI",
+            "Sahi",
+            "FlipItMoney",
+            "Telugu Times",
+            "Orange Town News"
         ],
-        "must": [
-          "data cent(er|re)s?|\\bAI\\b|artificial intelligence|hyperscale|GPU|server"
-        ]
-      },
-      {
-        "id": "regulation",
-        "label": "Regulations",
-        "queries": [
-          "CERC regulations",
-          "BEE notification energy",
-          "Energy Conservation Act amendment",
-          "electricity amendment rules India",
-          "Electricity Amendment Bill"
-        ],
-        "must": [
-          "\\b(CERC|SERC|BEE|regulat\\w*|rules?|notif\\w*|amendment|Bill|mandat\\w*|policy|code|ECSBC|ECBC|compliance|ministry)\\b"
-        ]
-      },
-      {
-        "id": "tariffs",
-        "label": "Electricity tariffs & prices",
-        "queries": [
-          "electricity tariff India",
-          "power tariff hike",
-          "time of day tariff",
-          "IEX power price",
-          "US electricity prices"
-        ],
-        "must": [
-          "(power|electricity|energy|discom|utility)\\S*\\s.*(tariff|price|bill|rate)|(tariff|price|bill|rate)s?\\b.*\\b(power|electricity|energy|per unit|kWh)|\\bIEX\\b|exchange prices?|time[- ]of[- ]day"
-        ]
-      },
-      {
-        "id": "efficiency",
-        "label": "Energy efficiency & audits",
-        "queries": [
-          "energy efficiency India",
-          "energy audit mandatory",
-          "BEE star rating",
-          "HVAC energy efficiency",
-          "chiller plant efficiency",
-          "building energy savings"
-        ],
-        "must": [
-          "efficien\\w*|audit|\\bBEE\\b|star rating|HVAC|chiller|cooling|energy sav\\w*|retrofit|ESCO|conservation"
-        ]
-      },
-      {
-        "id": "carbon",
-        "label": "Carbon & compliance",
-        "queries": [
-          "carbon credit trading scheme India",
-          "CBAM India exporters",
-          "BRSR sustainability reporting",
-          "India net zero emissions target"
-        ],
-        "must": [
-          "carbon|CBAM|CCTS|BRSR|emission|net[- ]zero|decarboni\\w*|GHG|ESG|climate"
-        ]
-      },
-      {
-        "id": "renewables",
-        "label": "Power & renewables",
-        "queries": [
-          "India solar capacity addition",
-          "battery energy storage India",
-          "renewable energy tender India",
-          "green hydrogen India",
-          "India wind capacity"
-        ],
-        "must": [
-          "solar|wind|renewable|\\bRE\\b|storage|BESS|batter(y|ies)|hydrogen|hydro|pumped|nuclear|transmission"
-        ]
-      }
-    ],
-    "exclude": [
-      "stocks?\\b",
-      "share price",
-      "market (size|to reach|outlook|report)",
-      "CAGR",
-      "earnings call",
-      "geysers?",
-      "water heaters?",
-      "top \\d+ ",
-      "how to save on your",
-      "IPO",
-      "Q[1-4] results",
-      "\\bshares?\\b",
-      "\\bETF\\b",
-      "volleyball|cricket|football"
-    ],
-    "excludeSources": [
-      "openPR.com",
-      "Samco",
-      "Kalkine India",
-      "IndexBox",
-      "The Globe and Mail",
-      "PR Newswire UK",
-      "Macau Business",
-      "The Motley Fool",
-      "EIN News",
-      "EIN Presswire",
-      "scanx.trade",
-      "Multibagg AI",
-      "Sahi",
-      "FlipItMoney",
-      "Telugu Times",
-      "Orange Town News"
-    ],
-    "energy": "electric|energy|\\bgrid|solar|\\bwind\\b|\\bcoal|\\bgas\\b|LNG|\\boil\\b|nuclear|renewable|carbon|\\bemissions?|climate|hydrogen|batter(y|ies)|storage|utilit(y|ies)|discoms?|kWh|\\b\\d+ ?(MW|GW|GWh|MWh|TWh|BU)\\b|\\bBEE\\b|HVAC|chiller|cooling|efficien|CBAM|CCTS|BRSR|net[- ]zero|decarboni|data cent(er|re)|\\b(CERC|SERC|GERC|MERC|DERC|KERC|NTPC|IEX|FERC|EIA|IEA|MNRE|MoP)\\b|Ministry of Power|powergrid|power (sector|demand|plant|project|tariff|purchase|grid|supply|generation|consumption|prices?|capacity|market|exchange|bills?|cuts?|shortage|transmission|distribution|utilit)"
-  }
+        "energy": "electric|energy|\\bgrid|solar|\\bwind\\b|\\bcoal|\\bgas\\b|LNG|\\boil\\b|nuclear|renewable|carbon|\\bemissions?|climate|hydrogen|batter(y|ies)|storage|utilit(y|ies)|discoms?|kWh|\\b\\d+ ?(MW|GW|GWh|MWh|TWh|BU)\\b|\\bBEE\\b|HVAC|chiller|cooling|efficien|CBAM|CCTS|BRSR|net[- ]zero|decarboni|data cent(er|re)|\\b(CERC|SERC|GERC|MERC|DERC|KERC|NTPC|IEX|FERC|EIA|IEA|MNRE|MoP)\\b|Ministry of Power|powergrid|power (sector|demand|plant|project|tariff|purchase|grid|supply|generation|consumption|prices?|capacity|market|exchange|bills?|cuts?|shortage|transmission|distribution|utilit)"
+    }
 }

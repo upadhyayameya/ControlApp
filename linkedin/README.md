@@ -8,9 +8,10 @@ page counts how many are left.
 
 ## How it works
 
-1. **Pick a topic.** Nine topic briefs: India power, USA, World energy, AI & data centres,
-   Regulations, Electricity tariffs, Energy efficiency & audits, Carbon & compliance, and
-   Power sector & renewables.
+1. **Pick a topic.** Ten topic briefs: India power, USA, World energy, AI & data centres,
+   Regulations, Electricity tariffs, Energy efficiency & audits, Carbon & compliance,
+   Power sector & renewables, and Water & cities (civic issues such as Navi Mumbai's water
+   cuts, with the energy cost of each fix).
 2. **Read the brief.** Each topic has 3–4 charts built from live data, a one-line finding
    computed from the latest numbers, sourced key facts (tick the ones to use), and
    engineering numbers with the working shown (VFD cube law, chiller kW/TR, PUE, Scope 2,
@@ -20,7 +21,10 @@ page counts how many are left.
    an **everyday object** to explain it (fridge → chiller COP, auto meter → time-of-day
    tariffs, PUC certificate → MRV/BRSR/CBAM…).
 4. **Choose the format:** Current affairs, Case study, Poll, Data post, Thoughts, Future,
-   Learning & application, Engineering maths.
+   Learning & application, Solutions compared, Engineering maths. *Solutions compared* lays
+   out the problem, its causes, what India is doing, how the US and Europe handle the same
+   thing and the energy cost of each option; it uses a topic's `compare` block if it has one
+   and leaves `[brackets]` otherwise.
 5. **Your draft.** Edit in place, watch the 210-character "see more" fold and the 3,000
    character limit, then *Copy post*, or *Copy brief for Claude* for a polished rewrite
    that keeps to the same facts. *Save to series* numbers the post (#1, #2, …).

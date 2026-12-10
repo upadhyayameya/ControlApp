@@ -37,6 +37,10 @@ window.NEWS = {
   {
    "id": "renewables",
    "label": "Power & renewables"
+  },
+  {
+   "id": "water",
+   "label": "Water & cities"
   }
  ],
  "items": [
@@ -104,10 +108,10 @@ window.NEWS = {
    "theme": "india-power"
   },
   {
-   "title": "POWERGRID and Nepal's NEA Incorporate Joint Venture for Two 400 kV India-Nepal Power Lines",
-   "source": "PSU Connect News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHNWaVNXY0FDUW1qaFFIQnFzelFVUlhaYzQ2ZDFmYXRfZTYzbFFMUUxMcDRVX2ZyUlgybGN4WlNuSE9xcWVpcjZqTHR2aGhsZURxLTlQTGtHTVBvNC1DM0FLeUJZeFAyU3E5RGxMQ2JwRU80b0FtdTJJX0x1MW5MZDM0dEpKdzNzLV9YcE5CSjEzVFFoRUE5ZzlBdHlKeVZ0S1BsdFVB?oc=5",
-   "date": "2026-12-10",
+   "title": "India’s Power Demand Edges Towards 240 GW in Winter",
+   "source": "Construction World",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUk1oX0duQjg2YjdqMWNoYmpQMVRHSDNJM3R5d2c1dFAzV3VsQ1R2R1NzTnd0VmF3NmdMR1lCR21wLVlFMzhQSm5JT3dwLXhHTkdEV3dYdkFlUy1NdFlJdUNZSE5aN3ZVRHF5M0pBWFNsNWcyNFQtZHFrMEZiMkNDMzROTFN3UC1UU0ltekNSZEZCb2ZrSHhwY2FLMTE5SkhVTlFQUnVmTXNQZ3dJT2hyVEJFeENESDZ3M29YTlpnNGV2NUQyUU5XeUx3UTRLSHl5YmMyUHNR?oc=5",
+   "date": "2026-12-09",
    "theme": "india-power"
   },
   {
@@ -244,9 +248,9 @@ window.NEWS = {
    "theme": "world"
   },
   {
-   "title": "$8.6 Trillion Of Expected Energy Sector Investment To Strengthen Global System Resilience",
-   "source": "MENAFN.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3c0eERlN0dmY3RpYUdMbjNfZHA0SUFIUjBUZklWaHBtby1CZE8zcktHWHppNFgyTnVDMDI0SjlqZEQ1N01mR2U1UEYtWExIZ2tac1p5VkhNZ1h4S21iVU9LblJNWUxoUGZjdDM0azNaZEh3RE1zdk5fZHdVdEtLTFhaVTgweGYxcXR6bS1Za285WkppbnM1d1BVSmhldEpQb2NrUGFMMVFYNmhKUDBXd1RNbUlLYTU4?oc=5",
+   "title": "$8.6 trillion of expected energy sector investment to strengthen global system resilience",
+   "source": "Khaleej Times",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOGNvVVZlYWZlZ24wanpUUE11N0lMd3IwcFBSX1hyVkgzSjRDUHgyYTA1OGRMVlRNbWhLY1JpdndTMlNxdDVzRTlyb0ZmWXZXYzliVDJQUERsRXZ5UXJqSzNmemlKT2lqZGJ5b0FnSlVWbTZTd2Y5QjI1T1NFVGxqd0g1NzRuLTkzR3lWNzlqX0F2VDFUd3VhTmpfMGNDSFRMRHJfZTF5cE5kSEVCdG4tLVk0Rkh1WldQWkJKOWRjbEIwc25iVDJYb0poUdIBywFBVV95cUxOOGNvVVZlYWZlZ24wanpUUE11N0lMd3IwcFBSX1hyVkgzSjRDUHgyYTA1OGRMVlRNbWhLY1JpdndTMlNxdDVzRTlyb0ZmWXZXYzliVDJQUERsRXZ5UXJqSzNmemlKT2lqZGJ5b0FnSlVWbTZTd2Y5QjI1T1NFVGxqd0g1NzRuLTkzR3lWNzlqX0F2VDFUd3VhTmpfMGNDSFRMRHJfZTF5cE5kSEVCdG4tLVk0Rkh1WldQWkJKOWRjbEIwc25iVDJYb0poUQ?oc=5",
    "date": "2026-12-09",
    "theme": "world"
   },
@@ -307,16 +311,16 @@ window.NEWS = {
    "theme": "ai"
   },
   {
-   "title": "Demand for cooling will rise in coming decades, outpacing data centers and electric vehicles",
-   "source": "oEnergetice.cz",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDRranRISTRIRzkyajZfcE1UWVRFY3djS2JJQkctMGYxOS0wWnp3MmlzR1VISUc2RmRMeTZVUlJqMDYtT0xzem5ta0Y2cE1sNUg5Y2pxc1RXdElpbHRyd0lxaXl1OExKdmdGSWE4TE50RlE0Q2UtdWY4UGJrWDZCN0VoRkpYTUJQRllhNHY2RXFfYjVWcHRxejBFbnNXay1kVGFGUlVPODQ0clM4MHNxVzZ5Mmxtdm0wamoxNWkzdnYwdWZEUzZiNQ?oc=5",
+   "title": "Hallador Energy Approves $800M Expansion for 460-MW Gas-Fired Plant in Indiana to Meet AI Demand in MISO Market",
+   "source": "EnergyTech",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVE9kcURMbHFwSTN6WHlpT3VCMzNtZ2d6VVAybWhWZGNPTjVNeFo0RzZUOWRldzV1TEFWQVRVQTZKRE5wZThjUTdYV1gtQ1RfcDdIZVZSNnREXzZuRlRFQlVXRk9zLUNsaEZKaXlQUE1LZEZad0c2RzNTX3F0SmJmclRqMkZJVDZGLWY4ZV9jeXhaajUtX1ZLTjRkRXlqeVFMUVFPZF81d0NqbEltbmJfaUEzaXpOXzYyaXdjWHNVWHN2SmlraUdmXzFVU3p6U3dhalRjSHAxckgyVmVTemh5eWlpTWZ4MG1DYmlBMGRRTm9kY2lkLTZlZ3FSUnUtUQ?oc=5",
    "date": "2026-12-10",
    "theme": "ai"
   },
   {
-   "title": "Need to Keep Pace: Managing data centre power demand in an AI era",
-   "source": "Powerline Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ08wN3hsMEplelpMOHgwcU14clNhdm5aTUVtN1J1b255cENLTldzQU0xN0tWcHhza0pfWWFkYUpSRTBaWFFoNXgwUGozRU5POTFkMmV3ZVVmSzR2NzR4eUNkSEswX2cwOGxVeWZPeklnS3VNVHMxcmpMQzVqc3h5bkJ3bDlhN2RsQlY2VXJUUHYzNlBVY1NpcUppTU0tMGpGbnNqaGN4enhEV0NKbDFvTHJONA?oc=5",
+   "title": "Demand for cooling will rise in coming decades, outpacing data centers and electric vehicles",
+   "source": "oEnergetice.cz",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDRranRISTRIRzkyajZfcE1UWVRFY3djS2JJQkctMGYxOS0wWnp3MmlzR1VISUc2RmRMeTZVUlJqMDYtT0xzem5ta0Y2cE1sNUg5Y2pxc1RXdElpbHRyd0lxaXl1OExKdmdGSWE4TE50RlE0Q2UtdWY4UGJrWDZCN0VoRkpYTUJQRllhNHY2RXFfYjVWcHRxejBFbnNXay1kVGFGUlVPODQ0clM4MHNxVzZ5Mmxtdm0wamoxNWkzdnYwdWZEUzZiNQ?oc=5",
    "date": "2026-12-10",
    "theme": "ai"
   },
@@ -475,13 +479,6 @@ window.NEWS = {
    "theme": "efficiency"
   },
   {
-   "title": "Australians deserve better, more energy efficient houses – not hotter and more expensive ones | Philip Oldfield",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlNSMGNxWXFlZk5PYjRER3VHRjRQRVg3ZGpCbUhULWowblMxV0tRMkhRSk1tQXpxdjFMX19UUWsxRmVZclV0bEQ3d1RoSUdVU3FpRGNTdWlfMEhDMHVRZ1Y3LW9VRGV4cUNvTHdBcHBLTUpfSkVXZUZlNWMyb0dreHZmSXZBTGhZTVdOMm1FYy1sMURyNkg1R3dwRkhCQk5sMWJ2NU5HTkNfdEpnOG1mU2NrRlVCN0xjd0hkcDg3RlVKYzhxLTVCVw?oc=5",
-   "date": "2026-12-10",
-   "theme": "efficiency"
-  },
-  {
    "title": "Siemens leverages industrial AI to enhance building efficiency, smart infrastructure in UAE",
    "source": "www.wam.ae",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3pwR3Q0SHg4U0dEVkVIUW9BY3l5MjZ2V0Rfdm15YmJTMzVqQlhtam5fRWRvWDZxTEtmdTdCS0hTdFVJelRlOUtqb0ZEeVBERE1VUk9lX2xYa0tEMURzVENvVWpWZDdJZGhnU3JPMDdrUGRGT2pPa2VWY1BMbnJKMG1xLVU5SDlpa0FB?oc=5",
@@ -531,6 +528,13 @@ window.NEWS = {
    "theme": "efficiency"
   },
   {
+   "title": "Iraq’s demand for advanced cooling systems puts focus on building efficiency",
+   "source": "Middle East Online",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObUFjRFJxaGlkNzB0RjVKNEJORjVpeTBVLUE3V09qdzdkNG9JcGRzZWpxTWVaa1ZkWnRRNVIzbkh1blhaRzF4eGFxWkl1WXVPNUlUV0FBdk5hcnBYTmZmNzVGQ2NtNUl6cHlfVkU4TmpXbkZyNk82VzJuU3hSS09KbE5hc3lKNkN5Qmx5MHlMUnZxU3NhOHpOMk02bzJlbmdvSWVtLU11U0R1RWs1eExUTA?oc=5",
+   "date": "2026-12-09",
+   "theme": "efficiency"
+  },
+  {
    "title": "UN land report: Five key takeaways for climate, food, nature and people",
    "source": "Carbon Brief",
    "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
@@ -573,13 +577,6 @@ window.NEWS = {
    "theme": "carbon"
   },
   {
-   "title": "Radisson Blu Sheffield Becomes UK’s Second Verified Net Zero Hotel",
-   "source": "https://safariindia.com/",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqeG1xMERyVTBjWDNpVXlDMlRvSHlrX0M5R3BwR2xoem5ESGdkSmlIUjdwZ2NJTmVRaTFnenlUNGpTeTlTSVo5dnplRkpzeUtoN0lsWWZOaEttNXNYX1FyVEZna3RhRTlBTGNnNV9RdDA4NmhzNnBjaEN0MA?oc=5",
-   "date": "2026-12-10",
-   "theme": "carbon"
-  },
-  {
    "title": "From energy audits to selling carbon credits: How an Indore entrepreneur built a global business",
    "source": "Business Today",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdkJKczB1cEhtaDY4TmJUd196dzJfOHNHSjdsaFRrTjVoZzVWU0NhZnkyTDNaSDR3YTVxVEdqVE9WNkZxUUNmb1NySDViaDRxazFQOWN5QVI2U2NKdEVCV3JNTC1fdURoMW9ZMXJBcFB6eFU4alVQdzkybDZZWUZwbHBtekkzeWVUVGl5aEpoNTd5eWFaWjJKMUo3SjdhZG85ZWs1dnBzX0pTUnJBZGZwZllFa3pwQUlGclVXaUZoNzNmczFZZVV4SXc3R2J1MFV4NTVCLVBtZlFNYUtKcGpkVTFrRURsXzc3WFJZbXItUkR3MUNPSG52YdIB_gFBVV95cUxONk1UdHhlVXM1cnJBRUZwNzdjc19Jd3dia2Q5TVlXa29lNDRFanIzajcyYUFManFTZWlIT0RGWjVjRHNUR2dOYzYyc2JiLXNzWklCNm5QbmRtT3RlZXBGQk9ZQV9CWmtYb0lIWTRPUEJaTkY4S3RtTDBQWWpzV1UxMTdaWkhQeGJ0WEp6SFNCaEV4ZmJoaXJhbEpjOEs1SUJYTzg2a1ZCVHlPNDBQSjBQLUxXVEZKazMzOEpzNS1PUG0wVk1FNXgxbTl1ckJyVmlsMktUemVjUnpURm5ZU0RpZFdtTEJpQng5T3VmR0NmUnp1bzlFSjNtUlRLSC14dw?oc=5",
@@ -597,6 +594,13 @@ window.NEWS = {
    "title": "Green protectionism or competitive trigger: How CBAM can modernize India’s industrial backbone?",
    "source": "Manufacturing Today India",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdENpX1dhSjcwVzhYQjZtVGNITjB1cEtBODN2eHlLZi1ZUzBSWGpLWF9BQTc3MGVOLWxCWkhOamlkR1hWbFVFWm1UYThEc1dIaFNhM2ItdmdJWWNMZWNCOTN5Zl8wRUxQUXFyeEsyMnF0M3lULUhaTVB3eGpGb0RTbEtfZl9JMHNIT3B6TWFtUXZrZkM0YXN3V1k0X3NvUnA2S3A3MUMyNE1ZSXJJX2Fxb3pyUE81a2J2Vnk1N25YMkRSVUIxYTVnRGVQcmg?oc=5",
+   "date": "2026-12-09",
+   "theme": "carbon"
+  },
+  {
+   "title": "Hurdles For India-EU FTA: Seven EU Green Regulations That Go Beyond Carbon Taxation",
+   "source": "OdishaBytes",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzZjeGZtdlR0Tm9sQjJ5Q1lJUjdHN1NHekJJbGx2bnV6REc0M21ZTzk4WTlKUHdldDhsaFBSWWd3ampZX2xmekE5ZlIzU2FfTXdqdEVvdUdEYmM3aWpTUzA2VEM2VkJBcWtDY29qYWl6VGk2M1VmS3d5RWFMQUxYQWR6dFlud01fRlY0N3NUQWNmd19uSE1ZaVRwVVRoNjFNTzNDSGhCcDVOUnfSAbABQVVfeXFMUC1nbFNHSHo0WW1pUF9DNHBsZU50TXM5b2poaG9kNHdEOGQ3ZHI5Y0hKVWlURjJXZXVHN2Q4NkZncEpmdUVrc1FUYnVMOVc5OEd2OFZQVm1qQkVwbUp5TWpwNjJEZ0ZxWlpMQWNxMllteWFuTWd3eWRrT1g1UTR1U1R6VnlPTVYxVHd2d3ltdGtYZ1ZzSm5nQzN3dVlVTnlOSlFVRms1c0phbEZlWV9xN1o?oc=5",
    "date": "2026-12-09",
    "theme": "carbon"
   },
@@ -664,11 +668,81 @@ window.NEWS = {
    "theme": "renewables"
   },
   {
-   "title": "Coal India bags Rs 8,000-cr order for 975-MW solar project with battery storage in Rajasthan",
+   "title": "Coal India wins ₹8,000 crore solar-plus-storage project in Rajasthan",
    "source": "ET EnergyWorld",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNV85aFVPcWdzdlRZQ2xjT2p6WGhTWkxlSU56anljTFM5MkhmU0Y1Vl9FeVpNUUlKcE16ZlhhMGxWZ3h3bWZhV0UtbEgtb21rZmx5bHc5ZGJsdkpfQ21XMFJlNDNiY2V4SDhtRGQtcXB3NkNJNF9aakdQT19JNGlGVzI3UWx6UDFoYVhONUtpRG1tRVBoTEg2YlRoejhSMjJvME1hSERPc2lIQk5aZXAwYng3SGg2VnZ2ZjdzUFpncU9VUHc0WmExeUZCbjdxanpmVEdLZFlhYVlvZGxPbzFNY3RuaDl1WjQ1c0IwdUJIY07SAfABQVVfeXFMTzVfOWhVT3Fnc3ZUWUNsY09qelhoU1pMZUlOemp5Y0xTOTJIZlNGNVZfRXlaTVFJSnBNemZYYTBsVmd4d21mYVdFLWxILW9ta2ZseWx3OWRibHZKX0NtVzBSZTQzYmNleEg4bURkLXFwdzZDSTRfWmpHUE9fSTRpRlcyN1FselAxaGFYTjVLaURtbUVQaExINmJUaHo4UjIybzBNYUhET3NpSEJOWmVwMGJ4N0hoNlZ2dmY3c1BaZ3FPVVB3NFphMXlGQm43cWp6ZlRHS2RZYWFZb2RsT28xTWN0bmg5dVo0NXNCMHVCSGNO?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUzNQLXI2by13ZFNQUS1hS2tha0NVbm5KdDdUZXFxU1BHVlZvNmM5d0dhMHIzR3BvclpVY2tOdjltT3U5Qy1PeXNiRnNJZ1J6MDRYT1FwbC1EeDlRck5GUE01TnNmcnRPSVRvUzBGc0RDYmxPbWZvcnM5cGZvQkdlX01FcW9CMVRWY21ubGhYVHduQld6azVUc1IxRHNKbmc0SkE2c3hFTXBKYV9hdkpvNkhZM1N5aWVCRmNENEh5TEl1WXhJTnA3cmhB0gHPAUFVX3lxTE5LNHpjdVJfWEZKamp5T3hSU1VJTnJ1TG5vSkVvX2E4cm91NmFDS2R3bkNiVUxQc09zRnAzbjZWT0xsdEtPaWN6bGJzYWhjYkdOM0Etbk5IZWgweFg2Y1NNc0ZIQjJfelhMNzhKRmRya3hWTXkwUGxjNXNWMkQtY2JoYnJtYm8yT0lNSDR6UnNERXpkbkNpSXA0eEdwOGhpdzNsRjF2cW5iVzdfRVZlNVNzc0VTVE42dDlIMUJpSnJNWVVFRjVQbTVEVlBKYVNSNA?oc=5",
    "date": "2026-12-10",
    "theme": "renewables"
+  },
+  {
+   "title": "Three-hour water supply triggers public outrage",
+   "source": "Newsband",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2VQa2lncVAySkdfb2RqNU1rTW1JZDhVX2NtT25aaExkc1Y2WDljTFBtVThzdWI4VGVuNXNmeWxaVUlrck1lSGgxbFFaQ3kzWWcwTVBrLXpHckdXUXg3N1dBTWZQOGllZGpxbXVqRTVOZWNRbFktNzdUOTBibzQwX3NxZWtURzFBTS11LVV0NA?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Navi Mumbai water cut from December 11: No evening supply, check affected areas and new timings",
+   "source": "CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMzZrd2IxVGlqNU8xejhJVUZscmVFQ0VvWXdNT2oteVlEZG5xbm5XcmY2SUZjeDFHYUl3ZU16bWVKYzhlbjNKS1N6STdOVjE1OTIxNW5nMkRkcVl6YVkyWUJOeE1oZHZHWGtrNTBkTU1nSEExZTBJbUxHU2NWWm1ZVkl1MnhxV3YzemZoUm5CWkU4eEhXLVlraXZvLUZ6RXMybU5JbE1abldBNHFVVEdMZnh2dzU3X3E3aGpFZnlVS0JLX3lxSjFTSXE4M2loMTQ4YTZz0gHYAUFVX3lxTE5GdUNQZjUtdWVZNk5VSzVicmVUSXd4Y1lyS0ZYZUlEWHp6WHlTUklqLTZKQkVGOWxKRXNNRTJEMDdDaUx6aWVvamVSYmpGS1k4Y3MzMDFTVHI1bzJIZ3NRNXZkbjhyM3ZxdnJ4blBUaHZzRTBqWFRlTmdCQnBqNm5Ob2lmWHJfdmlWNGJWbzlNSmxlTk9uQjY1NllCZjZOc2llUjJuMHI5eWdYWTJHQWJtR3Z1RmlUblBmRXlISDZEamlBU2stMFp5U3EwUExsMkV2R3A1ZDhfZA?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Navi Mumbai Water Cut From December 11: No Evening Supply Amid Water Shortage; Check New Timings And...",
+   "source": "Lokmat Times",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWWUzaUlaRXZfdjVKeVgyUE1ramp6eXUwR295NzJtbkFuVzFyR29JZFNLTWp3UWF0UmpaTEk0angxdU8tT3ZEZmFOcGVNejFKemdlQ0wtN3JpMmo0dXVuTW1HYzJybU4xcnhWTHNmaHo5eHZjd21pMDZMZURURmplU3ZPNUdhcWhULTZ1aWcxNHNYS2pzamdSeU9RRnVRVmlNMElRYlpCWDBWckQ5QVVDRDA4dW9pOFNFOU1CMnpDVElPajI4S0VtOHRWSlRPdktfZ0szMEtNTS1xTDdOOGMtakFWWkJTMnVjd1VyRW14TUfSAfYBQVVfeXFMUE9HdWhydXR2QjZDYXBBM3NHeVZ4dlZJY0c3dEFjUjR5eWZJU0VicTE1U0EwSndxRDVVa3htSTBCTVlMN3ZHMUwyTVFhXzVaeE8xMWVWdGZ0bWk5VGZRRTdHQXJVN05iRzJFLWtqYTRRdjRrcnowbnZVM25hZWc3YXhISnhVdE8wNEdWWE15Z1MtVUM0QXdKVXNBNFlnRzBIZm9KM2QtNGl0NVRoaGlxR2JHZ2ltTE5CS18yb2NSY1JyX3lVQ1BlUHpNQS1zb2U2RWNmU0UxVHA5dGxnd2FxWDQ1d2lPdjRZam5CY3ZZQWNSSzR1cURn?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Navi Mumbai water cut from December 11: No evening supply in 8 areas, check new timings",
+   "source": "Business Upturn",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVYyMkQ2QUVLdGJvNERQNFo4S2Rpc2pyc2RpMjBXWW82N3ZmZ0NrRURqV0t3TW9QOFA0bEl3WGhuZlJPVlNZZTlOczBieUxUSmxXNmZQdW04UnZSNkhwRnE0TkJwR0F0X2FsdFAzazhFZE5uT2lBTzRDYjdRSUgyVlZKdnU4LUpFeXUtNThubjBqU0FXcXBJUWY3TkxRdksyc29IRmxwSWJTQkpZd0ZrLWF5SDJNbHVpQlp6Mw?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Mumbai Water Crisis Deepens: Evaporation Losses Double To 400 Million Litres Daily; City’s 7 Lakes At 70 Per",
+   "source": "Free Press Journal",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNWV3NWdIX2FfV2QyVjFJaUYtVlV0UjFPLWU4QmpCYkd3Z2xkcDFOZ0JBd2NyaTlnNW5DV19kSUprTVNYeG9XY3lLcEN1OHIyOWduTlJBOXFseUZMN0ExNTBPTmJTM0tscGJEa091cnhyTklUN19fQ3djbnlSU1RCZHFLbzhfMkg4TEVhNkcwSGxXYVYzYmFMUXNVdTMyVGRheWNtVE0tLXJqU1I5VUVQczNCa3hQSzNfdkJmRFgtZ1JqT1ZYV0hhTHJWTk1Cc3dRS2hnZ3VwWU93Zl8tdVZjOGRSb0NrTXozS04tN2F4QdIB9AFBVV95cUxNTkV6bTZrUnZObTN0NG9nSEpBSjFSWlNEdTRfT09mRlcyX0VUV3BYWHVGRWM3a0VDQXNZMHk3TWVKOC16V251VkVxMVhqY2x4T29XazBtQnNsSkk4a3V6eFRMbGN2RUdhVHQ2N3JlSlo3T3JFaEo5Y3JzMUpJYmh0NjhkeGRDQ2YzNzBDSExyX3RSUTBhejY3NEdieDBiSEdpRXJRZ0V5bl9nQ2hOZ0Q1VlNrLVZOZ3JFMVhhLTZzU0t5WGxURjJhc0V6OUJBOFBaYUxQTUUyUW1temhyYUw5MHFUWVhiaWtsN2dSZnIyX09UbzBF?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Kharghar, Taloja face 17.61 MLD water deficit; MLA seeks freeze on new building permissions, OCs | Mumbai news",
+   "source": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT29Dc3BzVElOMzlmaDZoQW5pQkkzWkRLNmQ4eTJjMzNCZDB2bjJsX1pwREl2Wnh0QW5lTjRJMjVDZlQ0N01IUFBnV0lnWkxUSHZ4di16SDFMRnJpazJ5VXZJRzUtVnFDMFlQdDBVZno0MG1sMDZJOGZFZUhEczJKNWtlLWxLU0haOEVjTURPQVVHSE1TUlYzUVJ6eGZxOWlFTU1XYkE3aFYwQVE1YmdDNmVKS3hRT3dhRERhdUtYdV9aOXdKTkRoNExsdUpqTVBSdkd1SnFMbWxvZHpsT2hPM0dmMFNKam1ZUWZVY29kbXgwcEFQWTBj0gH8AUFVX3lxTE9Gd3dXNWJZWmRBNWc3T2pYeVk2dmF1bU1jdXV1X3RsZE9LX0JIMXVyU1RnSFFtNXlLWkxtOEQxVi11VHlBZElxOUdGVlZOQ3pTbmRtQ3ZYcGFtdXdLdUZmbHhCWF85UlhYNmMxV1JFS01aXzhPOUJaVnpsUk5pOHlOMGJndU44aHczM0k5ZEhCbmEwRF9uNk1hVWJ3M0RLQzdKUHExb2I2b3NGbUQtS3VaZEtOTlZ5QVR6Wmh6c0kwT2UzVFpnZlhZNzlhNkdDX0F1MDA0ajE2dkpJbk9GbTAxMFVEdVEtWHVfbVRYYmJ1alJmTmZhcWk4cW5HYg?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Mumbai Water Crisis Deepens as Evaporation Losses Reach 400 MLD",
+   "source": "Urban Acres",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GTVB6Z1A1UExzTG9jVFdSd1o3WXhTX053Yk42V2p5c3hOV1dwd2JPRTlNTXNkQWpiZnF1cG9LQjRHVDhaQTBsOGt1ZGM1ZnBNQy00amYtbFAxby1kbl9pV3FLb2tNbWtBWXpnaTFUZVh6V3VuLVk2NQ?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Farmers launch stir outside Hisar mini-sectt over canal water shortage",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSEdBb1lSRTVETlFYRURPRUlDNTNLZ01YdW1BVWg0bGNtYlpFSDV2ajJ4Y0p5Y1c1WU5PSmdJTk5WYzU2dVNaTGlOaU1KODdqcTkxZVRIUWwtUXhDclB0bnFpZmdZY0lYcjZrYldCUjNTQzV5MWFDY3BFajZiNEs0VmZpUGJBWDlYTUhrVzAzOVB2TFBxU0pyMEkxbWpJVFIzWU5hMHJjYklNbGk0QVE1NHlRdGFqMGNCUmF2VUFFQktVOUd1Umg4R3FZQWtLaXB0RnctRnBLbU1vc3ltQ3lRYS1CRkd0dlnSAecBQVVfeXFMT0hHQW9ZUkU1RE5RWEVET0VJQzUzS2dNWHVtQVVoNGxjbWJaRUg1dmoyeGNKeWNXNVlOT0pnSU5OVmM1NnVTWkxpTmlNSjg3anE5MWVUSFFsLVF4Q3JQdG5xaWZnWWNJWHI2a2JXQlIzU0M1eTFhQ2NwRWo2YjRLNFZmaVBiQVg5WE1Ia1cwMzlQdkxQcVNKcjBJMW1qSVRSM1lOYTByY2JJTWxpNEFRNTR5UXRhajBjQlJhdlVBRUJLVTlHdVJoOEdxWUFrS2lwdEZ3LUZwS21Nb3N5bUN5UWEtQkZHdHZZ?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Consumers feel the pinch as lemon price surges due to water shortage in farms",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb2VXYnBOc0R2MXVLNkdQQXhtLUx5bnNUYm9xbDhhVGxQWmRmSXFwbzV2OEZoZFdaNXJfMTlERmY0S1hKNTFzZTMxeXNHY3g2UkpBcHJfMG45SWUzd2pZcHUwdXZWUW1wcEwtcnhydXpEY1UwUTNLaXFjOHVnTWxVRFJZU3NuUy1MMWFxc3RNUUtyei1JTjNHbF80WXJ1bVdmOWFnemFaNDVfRjNiM1ZfSHh2SUxWdmcwSzZqbF9kNWtIbnBFRVpSc2RGVEFzaFdYN1NIYmwwQmlJZ0N1QTZBSExlc9IB6AFBVV95cUxQMlN6a1ZMNG1LclV3UWxXQy1Xbm8xRnlOWVR5X09rQUFxSU5uUldyQ0NyeVFtZkk3T3kzLTVuWUZZTWxuN3FNaDhnRzVOdVFfdzg0VGljWkFFbHFPZENNdUtab05uVVNZb0g1Qi1VRGMtX2FhdmlycVFnXy1rZ2RFM0RsbG9MTVk0X1p6bkFqbUhSQUNyTERNR2lIV05pSE0xdEhNcnRQWVQ1Zll4d1hUbnhQZk83czhXU1A2bTVTb1REanc4MXQ5bGJRZzFyTWpIaXozWVVGRFBrS2xXeThoRlhZS1NpbkNa?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
+  },
+  {
+   "title": "Drought Worse Than 1972 Crisis, 80% Villages Hit: Govt In House",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRTFmcW1RUVdyeGM3SnBnc05jbTNSVTFKMUdfNVRfdkdkX0lsUEFkN2lNMEk2X08yQWRyblJvLW82ZFRvQUdpTGtqeWlfRWNjVklGZXIzbzBRSEt4NzhLSnY1cGNBY3EzcVBOZ29LVFl5dXlvM3ZZNjgxdGlYTjJ5ekxSVEU5ZWhCcDJfU180WHFWYnhwVnlKWVlTNnRGSTRyRUY2SFYybzFhZHY2SDVHczVCMjNnRWhqYTlvQjdwTmpKQ1dsLUpBMXhmOVMyTTZBdEtQZNIB1AFBVV95cUxNRTFmcW1RUVdyeGM3SnBnc05jbTNSVTFKMUdfNVRfdkdkX0lsUEFkN2lNMEk2X08yQWRyblJvLW82ZFRvQUdpTGtqeWlfRWNjVklGZXIzbzBRSEt4NzhLSnY1cGNBY3EzcVBOZ29LVFl5dXlvM3ZZNjgxdGlYTjJ5ekxSVEU5ZWhCcDJfU180WHFWYnhwVnlKWVlTNnRGSTRyRUY2SFYybzFhZHY2SDVHczVCMjNnRWhqYTlvQjdwTmpKQ1dsLUpBMXhmOVMyTTZBdEtQZA?oc=5",
+   "date": "2026-12-10",
+   "theme": "water"
   }
  ],
  "failures": [
