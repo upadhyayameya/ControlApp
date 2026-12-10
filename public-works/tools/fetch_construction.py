@@ -18,7 +18,7 @@ def fetch(bbox):
     q = ('[out:json][timeout:90];(way["landuse"="construction"](%s);way["building"="construction"](%s);'
          'relation["landuse"="construction"](%s););out tags center meta;') % (bbox, bbox, bbox)
     data = urllib.parse.urlencode({"data": q}).encode()
-    for attempt in range(3):
+    for attempt in range(6):  # Overpass servers often rate-limit; back off longer each round
         for m in MIRRORS:
             try:
                 req = urllib.request.Request(m, data=data, headers={"User-Agent": "public-works-dashboard"})
@@ -29,7 +29,7 @@ def fetch(bbox):
             except Exception as e:  # noqa: BLE001
                 print(f"  {m}: {e}", file=sys.stderr)
             time.sleep(4)
-        time.sleep(20)
+        time.sleep(30 * (attempt + 1))
     return None
 
 
@@ -47,6 +47,7 @@ def main():
             json.dump(j_, open(f, "w"))
             files.append(f)
             print(f"tile {bbox}: {len(j_['elements'])}", file=sys.stderr)
+            time.sleep(3)  # be gentle with the shared servers
     today = time.strftime("%Y-%m-%d", time.gmtime())
     subprocess.run(["node", os.path.join(HERE, "build-construction.cjs"), today] + files, check=True)
 

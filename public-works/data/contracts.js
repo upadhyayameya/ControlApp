@@ -1,5 +1,5 @@
 // Contractors and awarding bodies: Mumbai contracts, outcomes, documented events.
-// Every event was independently re-checked against its sources on 2026-11-17; unsupported claims were removed.
+// Every event was independently re-checked against its sources (2026-11-17; events added later carry their own verified date). Unsupported claims were removed.
 window.PUBLIC_WORKS_CONTRACTS = {
  "companies": [
   {
@@ -447,6 +447,23 @@ window.PUBLIC_WORKS_CONTRACTS = {
       }
      ],
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-08-17",
+     "kind": "Penalty",
+     "scope": "Mumbai",
+     "by": "MMRDA",
+     "summary": "MMRDA fined J. Kumar Infraprojects Rs 10 crore after a crane-operated basket knocked granite stones off the foot-over-bridge level into the barricaded work zone at the under-construction Medetiya Nagar station on Metro Line 9; no injuries were reported. It also fined Gajanan Rs 1.5 crore and the Systra-CEG general consultant Rs 1 crore. J Kumar said it was not involved, stating that the crane and operator belonged to the finishing contractor, N.A. Gajanan Construction.",
+     "status": "imposed; J Kumar disputes responsibility",
+     "people": [],
+     "sources": [
+      {
+       "url": "https://www.freepressjournal.in/mumbai/mmrda-slaps-125-crore-penalty-after-granite-stones-fall-at-metro-line-9-site-on-western-expressway",
+       "title": "MMRDA Slaps ₹12.5 Crore Penalty After Granite Stones Fall At Metro Line 9 Site On Western Expressway",
+       "date": "2026-08-17"
+      }
+     ],
+     "verified": "2026-12-10"
     }
    ]
   },
@@ -1840,6 +1857,23 @@ window.PUBLIC_WORKS_CONTRACTS = {
       }
      ],
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-09-18",
+     "kind": "Penalty",
+     "scope": "Mumbai",
+     "by": "MMRDA",
+     "summary": "MMRDA fined the contractor RInfra–Astaldi JV Rs 5 crore, and the general consultant consortium (DB Engineering & Consulting, Hill International, Louis Berger) Rs 1 crore, after two workers died when an iron staging collapsed at the Bhakti Park Metro Line 4 site in Wadala. MMRDA said preliminary findings showed lapses at the subcontractor's supervisory level; police registered an FIR and the matter is under investigation.",
+     "status": "imposed",
+     "people": [],
+     "sources": [
+      {
+       "url": "https://www.freepressjournal.in/mumbai/mmrda-imposes-6-crore-penalty-after-2-workers-die-at-bhakti-park-metro-4-construction-site",
+       "title": "MMRDA Imposes ₹6 Crore Penalty After 2 Workers Die At Bhakti Park Metro 4 Construction Site",
+       "date": "2026-09-18"
+      }
+     ],
+     "verified": "2026-12-10"
     }
    ]
   },
@@ -2910,6 +2944,23 @@ window.PUBLIC_WORKS_CONTRACTS = {
    "repeatWinners": [],
    "events": [
     {
+     "date": "2026-11-25",
+     "kind": "Court finding",
+     "scope": "Mumbai",
+     "by": "Bombay High Court (Justice N J Jamadar)",
+     "summary": "The Bombay High Court dismissed a petition challenging the SRA's termination of a developer's appointment for a slum rehabilitation scheme in Dadar's Gulmoriwadi. It held that consent of at least 51% of eligible slum dwellers is mandatory for all schemes, even for a landowner with a preferential right to redevelop. The report does not name the developer or the petitioner.",
+     "status": "upheld",
+     "people": [],
+     "sources": [
+      {
+       "url": "https://www.freepressjournal.in/mumbai/landowners-must-secure-consent-of-at-least-51-of-eligible-slum-residents-for-redevelopment-says-bombay-high-court",
+       "title": "Landowners must secure consent of at least 51% of eligible slum residents for redevelopment, says Bombay High Court",
+       "date": "2026-11-30"
+      }
+     ],
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2026-03-17",
      "kind": "Investigation",
      "scope": "Mumbai",
@@ -3070,5 +3121,5 @@ window.PUBLIC_WORKS_CONTRACTS = {
   }
  ],
  "compiled": "2026-11-17",
- "verified": "2026-11-17"
+ "verified": "2026-12-10"
 };

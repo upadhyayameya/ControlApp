@@ -204,6 +204,20 @@ window.PUBLIC_WORKS_MLA = {
      },
      "verified": "2026-11-17",
      "category": "Raised an issue"
+    },
+    {
+     "date": "2026-12-06",
+     "what": "Met the Borivali DCP and, in a letter, sought inspection of hookah parlours operating in Borivali, strict action against rule violators and a report on the action taken",
+     "kind": "Demanded",
+     "projectId": null,
+     "source": {
+      "url": "https://saamtv.esakal.com/maharashtra/borivali-hookah-parlour-controversy-escalates-as-bjp-mla-sanjay-upadhyay-tweets-following-mns-nayan-kadam-late-night-action-pss02",
+      "title": "बोरिवलीतील हुक्का पार्लरवरून भाजप-मनसे आमनेसामने; मनसेच्या नयन कदमांच्या धडकेनंतर आमदार संजय उपाध्याय यांचे ट्विट (Saam TV)",
+      "date": "2026-12-06",
+      "language": "mr"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
     }
    ],
    "news": [
@@ -489,6 +503,20 @@ window.PUBLIC_WORKS_MLA = {
    "roles": [],
    "work": [
     {
+     "date": "2026-11-30",
+     "what": "Met Deputy CM Eknath Shinde, and earlier the Urban Development principal secretary, seeking rehabilitation of Sanjay Gandhi National Park residents within the area and suggesting a 10-acre site at Damunagar, Kandivali; about 13,000 new homes were assured and administrative work began.",
+     "kind": "Followed up",
+     "projectId": null,
+     "source": {
+      "url": "https://www.esakal.com/mumbai/sanjay-gandhi-national-park-residents-will-get-13-thousand-houses-rehabilitation-government-decision-mvk02",
+      "title": "Mumbai News: संजय गांधी उद्यानातील रहिवाशांना १३ हजार घरे मिळणार, पुनर्वसनाचा प्रश्न मिटला; सरकारचा निर्णय (eSakal)",
+      "date": "2026-11-30",
+      "language": "mr"
+     },
+     "category": "Work for the area",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2025-11-06",
      "what": "Was among four western-suburb MLAs who met BMC Additional Municipal Commissioner Abhijeet Bangar to demand equitable water supply and zone-wise distribution data.",
      "kind": "Demanded",
@@ -562,6 +590,18 @@ window.PUBLIC_WORKS_MLA = {
      },
      "verified": "2026-11-17",
      "category": "Work for the area"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Led a protest by Sanjay Gandhi National Park residents against their proposed relocation to Shirdhon and Khoni near Kalyan, and warned of a fast-unto-death in Nagpur during the winter session if the Forest Department did not withdraw the proposal.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i97127-txt-mumbai-today-20261119110310",
+      "title": "उद्यानवासीयांचा स्थलांतराला विरोध (eSakal)",
+      "date": "2026-11-19",
+      "language": "mr"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
     }
    ]
   },
@@ -1091,6 +1131,18 @@ window.PUBLIC_WORKS_MLA = {
    "work": [],
    "news": [
     {
+     "date": "2026-11-30",
+     "headline": "Relieved of his post as Shiv Sena vibhag pramukh (division chief) under the party's 'one person, one post' policy, as the party named 36 new vibhag pramukhs in Mumbai",
+     "source": {
+      "url": "https://sarkarnama.esakal.com/maharashtra/eknath-shinde-sena-reshuffle-four-mumbai-mlas-dropped-as-vibhag-pramukhs-sw79",
+      "title": "Shivsena News : शिवसेनेत मोठा फेरबदल; 4 आमदारांना डच्चू, 36 विभागप्रमुखांच्या नियुक्त्या! (Sarkarnama)",
+      "date": "2026-11-30",
+      "language": "mr"
+     },
+     "category": "Politics",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2026-06-19",
      "headline": "Shiv Sena (Shinde) workers led by Bhandup MLA Ashok Patil protested on LBS Road, Bhandup, in support of MP Sanjay Dina Patil, striking a picture of Sanjay Raut with footwear, a day after a UBT protest against the MP",
      "source": {
@@ -1481,6 +1533,20 @@ window.PUBLIC_WORKS_MLA = {
      },
      "verified": "2026-11-17",
      "category": "Raised an issue"
+    },
+    {
+     "date": "2026-12-08",
+     "what": "Asked supplementary questions in the Assembly on the Adani pumped-storage project at Junnar–Murbad",
+     "kind": "Raised in Assembly",
+     "projectId": null,
+     "source": {
+      "url": "https://sarkarnama.esakal.com/maharashtra/pankaja-munde-devendra-fadnavis-supports-junnar-murbad-adani-pumped-storage-project-after-bhaskar-jadhav-aditya-thackeray-nana-patole-opposes-as11",
+      "title": "Adani Project : अदानींच्या प्रकल्पावरून विधानसभेत रणकंदन! भास्कर जाधवांचा थेट इशारा, पंकजा मुंडेंचे प्रत्युत्तर; फडणवीसांनीही मांडली सरकारची भूमिका (Sarkarnama)",
+      "date": "2026-12-08",
+      "language": "mr"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
     }
    ],
    "news": [
@@ -1518,6 +1584,18 @@ window.PUBLIC_WORKS_MLA = {
      },
      "verified": "2026-11-17",
      "category": "Work for the area"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "The Supreme Court heard the Shiv Sena party-and-symbol petitions, including one filed by Prabhu; counsel for the Shinde-led Shiv Sena argued that the whip Prabhu issued lacked clarity, and the hearing was to continue the next day",
+     "source": {
+      "url": "https://sarkarnama.esakal.com/maharashtra/shivsena-party-symbol-case-dhruv-mehta-argument-uddhav-thackeray-shivsena-ubt-sunil-prabhu-whip-eknath-shinde-mla-whatsapp-message-controversy-as11",
+      "title": "Disqualification Case : धनुष्यबाण कुणाचा? सुनावणीत शिंदेंच्या वकिलांचा जोरदार युक्तिवाद; सुनील प्रभूंच्या व्हीपचा मुद्दाच खोडून काढला (Sarkarnama)",
+      "date": "2026-11-17",
+      "language": "mr"
+     },
+     "category": "Legal matter",
+     "verified": "2026-12-10"
     }
    ]
   },
@@ -2027,6 +2105,17 @@ window.PUBLIC_WORKS_MLA = {
    ],
    "news": [
     {
+     "date": "2026-12-10",
+     "headline": "Objected in the legislature, with Congress MLA Raees Shaikh, to the state's decision to have divisional commissioners inquire into Waqf claims over government land.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/maharashtra-govt-appoints-divisional-commissioners-to-probe-waqf-claims-on-government-land-across-36-districts",
+      "title": "Maharashtra Govt Appoints Divisional Commissioners To Probe Waqf Claims On Government Land Across 36 Districts (Free Press Journal)",
+      "date": "2026-12-10"
+     },
+     "category": "Politics",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2025-11-21",
      "headline": "Minister Mangal Prabhat Lodha gave a written complaint to the Mumbai Police Commissioner alleging threats from Shaikh over a Malvani demolition drive; the report mentions no FIR, and Shaikh accused Lodha of communal motives.",
      "source": {
@@ -2271,6 +2360,17 @@ window.PUBLIC_WORKS_MLA = {
    ],
    "news": [
     {
+     "date": "2026-12-08",
+     "headline": "Met Lokhandwala residents over the partly demolished Twin Tower building in Andheri; after the meeting it was decided the demolition would continue, as the half-demolished structure posed a greater risk.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-andheri-lokhandwala-roads-to-remain-shut-on-wednesday-for-demolition-of-remaining-twin-tower-structure",
+      "title": "Mumbai: Andheri Lokhandwala Roads To Remain Shut On Wednesday For Demolition Of Remaining Twin Tower Structure (Free Press Journal)",
+      "date": "2026-12-08"
+     },
+     "category": "Work for the area",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2026-06-28",
      "headline": "Joined MP Varsha Gaikwad and footballers protesting BMC's plan to convert the Bandra Reclamation football ground.",
      "source": {
@@ -2352,6 +2452,19 @@ window.PUBLIC_WORKS_MLA = {
    ],
    "work": [
     {
+     "date": "2026-12-08",
+     "what": "Raised in the Assembly that only about 1,000 of Mumbai's roughly 10,000 construction projects had registered on the BMC's construction and demolition waste portal and asked what action would follow; the CM said non-registering projects would get stop-work notices after a deadline.",
+     "kind": "Raised in Assembly",
+     "projectId": null,
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-air-pollution-crackdown-to-intensify-as-bmc-plans-stop-work-notices-against-unregistered-construction-projects",
+      "title": "Mumbai Air Pollution Crackdown To Intensify As BMC Plans Stop-Work Notices Against Unregistered Construction Projects (Free Press Journal)",
+      "date": "2026-12-08"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2026-11-14",
      "what": "Wrote to BMC Commissioner Ashwini Bhide asking that land hurdles for the long-pending Versova fire station be resolved and the project cleared within six months, and that action be taken against unauthorised structures on the reserved plot.",
      "kind": "Demanded",
@@ -2379,6 +2492,50 @@ window.PUBLIC_WORKS_MLA = {
     }
    ],
    "news": [
+    {
+     "date": "2026-12-05",
+     "headline": "In a letter to the Municipal Commissioner, proposed expanding the 'Participate Mumbai' CSR initiative to fund 100 high-standard public toilets within a year, more electric BEST buses and upgraded gardens and sports facilities.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bjp-mumbai-president-ameet-satam-proposes-100-five-star-public-toilets-more-electric-best-buses-under-csr-initiative",
+      "title": "BJP Mumbai President Ameet Satam Proposes 100 Five-Star Public Toilets, More Electric BEST Buses Under CSR Initiative (Free Press Journal)",
+      "date": "2026-12-05"
+     },
+     "category": "Work for the area",
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "A new BMC school at Juhu-Gandhigram with the BMC's first AI and robotics lab, conceptualised by Satam and funded through CSR under 'Participate Mumbai', was readied for inauguration.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-to-inaugurate-mumbais-first-ai-and-robotics-lab-at-juhu-gandhigram-public-school",
+      "title": "BMC To Inaugurate Mumbai’s First AI And Robotics Lab At Juhu-Gandhigram Public School (Free Press Journal)",
+      "date": "2026-11-30"
+     },
+     "category": "Work for the area",
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-25",
+     "headline": "At a meeting that decided public open spaces would stay under BMC control, proposed developing two to three playgrounds in every ward (about 100 citywide) into international-standard sports facilities and sought a decision within 60 days.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bjp-rules-out-private-handover-of-public-open-spaces-directs-bmc-to-withdraw-2023-draft-policy",
+      "title": "Mumbai: BJP Rules Out Private Handover Of Public Open Spaces, Directs BMC To Withdraw 2023 Draft Policy (Free Press Journal)",
+      "date": "2026-11-25"
+     },
+     "category": "Work for the area",
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-21",
+     "headline": "Demanded that the BMC urgently install CCTV cameras in all public gardens, after a viral video showed a couple allegedly being assaulted in a Kurla garden.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/install-cctv-cameras-in-all-mumbai-gardens-urgently-ameet-satam-reacts-to-viral-video-of-couple-assaulted-in-kurla-mumbai-news",
+      "title": "'Install CCTV Cameras In All Mumbai Gardens Urgently': Ameet Satam Reacts To Viral Video Of Couple Assaulted In Kurla (Free Press Journal)",
+      "date": "2026-11-21"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    },
     {
      "date": "2026-11-14",
      "headline": "Sought clearance of the stalled Versova fire station within six months as residents ran an online petition.",
@@ -2508,6 +2665,29 @@ window.PUBLIC_WORKS_MLA = {
     }
    ],
    "news": [
+    {
+     "date": "2026-11-30",
+     "headline": "Relieved of his post as Shiv Sena vibhag pramukh (division chief) under the party's 'one person, one post' policy, as the party named 36 new vibhag pramukhs in Mumbai",
+     "source": {
+      "url": "https://sarkarnama.esakal.com/maharashtra/eknath-shinde-sena-reshuffle-four-mumbai-mlas-dropped-as-vibhag-pramukhs-sw79",
+      "title": "Shivsena News : शिवसेनेत मोठा फेरबदल; 4 आमदारांना डच्चू, 36 विभागप्रमुखांच्या नियुक्त्या! (Sarkarnama)",
+      "date": "2026-11-30",
+      "language": "mr"
+     },
+     "category": "Politics",
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-23",
+     "headline": "Said efforts were under way to open at least one long-pending Development Plan road every month in Andheri East to ease congestion, and that Rs 600 crore had been sanctioned for Phase 3 concrete roads.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-infra-update-andheri-east-to-get-1-new-dp-road-every-month-as-mla-murji-patel-pushes-major-infrastructure-drive-to-ease-traffic-congestion",
+      "title": "Mumbai Infra Update: Andheri East To Get 1 New DP Road Every Month As MLA Murji Patel Pushes Major Infrastructure Drive To Ease Traffic Congestion (Free Press Journal)",
+      "date": "2026-11-23"
+     },
+     "category": "Work for the area",
+     "verified": "2026-12-10"
+    },
     {
      "date": "2026-11-06",
      "headline": "BEST filed a complaint over a missing bus stop after a shelter revamp in Andheri East; Patel said permissions had been taken.",
@@ -3023,6 +3203,29 @@ window.PUBLIC_WORKS_MLA = {
      },
      "verified": "2026-11-17",
      "category": "Politics"
+    },
+    {
+     "date": "2026-11-30",
+     "headline": "Relieved of his post as Shiv Sena vibhag pramukh (division chief) under the party's 'one person, one post' policy, as the party named 36 new vibhag pramukhs in Mumbai",
+     "source": {
+      "url": "https://sarkarnama.esakal.com/maharashtra/eknath-shinde-sena-reshuffle-four-mumbai-mlas-dropped-as-vibhag-pramukhs-sw79",
+      "title": "Shivsena News : शिवसेनेत मोठा फेरबदल; 4 आमदारांना डच्चू, 36 विभागप्रमुखांच्या नियुक्त्या! (Sarkarnama)",
+      "date": "2026-11-30",
+      "language": "mr"
+     },
+     "category": "Politics",
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-10",
+     "headline": "Opposed a proposed dam in the Bhor–Rajgad area of Pune district in the Assembly, warning he would \"sacrifice himself\" if work began",
+     "source": {
+      "url": "https://theprint.in/india/sena-mla-threatens-to-commit-suicide-in-assembly-over-land-acquisition-for-dams-in-pune/3123041/",
+      "title": "Sena MLA threatens to commit suicide in assembly over land acquisition for dams in Pune (ThePrint / PTI)",
+      "date": "2026-12-10"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
     }
    ]
   },
@@ -3904,6 +4107,18 @@ window.PUBLIC_WORKS_MLA = {
    ],
    "news": [
     {
+     "date": "2026-11-30",
+     "headline": "Relieved of his post as Shiv Sena vibhag pramukh (division chief) under the party's 'one person, one post' policy, as the party named 36 new vibhag pramukhs in Mumbai",
+     "source": {
+      "url": "https://sarkarnama.esakal.com/maharashtra/eknath-shinde-sena-reshuffle-four-mumbai-mlas-dropped-as-vibhag-pramukhs-sw79",
+      "title": "Shivsena News : शिवसेनेत मोठा फेरबदल; 4 आमदारांना डच्चू, 36 विभागप्रमुखांच्या नियुक्त्या! (Sarkarnama)",
+      "date": "2026-11-30",
+      "language": "mr"
+     },
+     "category": "Politics",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2025-12-21",
      "headline": "A special court acquitted Kate, his wife and 14 others in a case over a November 2009 scuffle with BMC officials during a water-shortage protest in Chembur.",
      "source": {
@@ -4313,7 +4528,19 @@ window.PUBLIC_WORKS_MLA = {
      "category": "Raised an issue"
     }
    ],
-   "news": [],
+   "news": [
+    {
+     "date": "2026-11-27",
+     "headline": "Raised the poor condition and lack of facilities on the eastern side of Bandra station, at the inauguration of a heritage festival at the station",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bandra-east-station-redevelopment-awaits-railway-board-nod-4-year-deadline-set-for-better-passenger-access-and-organised-bus-auto-zones",
+      "title": "Bandra East Station Redevelopment Awaits Railway Board Nod; 4-Year Deadline Set For Better Passenger Access And Organised Bus, Auto Zones (Free Press Journal)",
+      "date": "2026-11-27"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    }
+   ],
    "roles": []
   },
   "177": {
@@ -4407,6 +4634,17 @@ window.PUBLIC_WORKS_MLA = {
     }
    ],
    "news": [
+    {
+     "date": "2026-11-25",
+     "headline": "Chaired a meeting at which he directed the BMC to withdraw its 2023 draft policy on private participation in public open spaces and keep all gardens and playgrounds under direct civic control.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bjp-rules-out-private-handover-of-public-open-spaces-directs-bmc-to-withdraw-2023-draft-policy",
+      "title": "Mumbai: BJP Rules Out Private Handover Of Public Open Spaces, Directs BMC To Withdraw 2023 Draft Policy (Free Press Journal)",
+      "date": "2026-11-25"
+     },
+     "category": "Work for the area",
+     "verified": "2026-12-10"
+    },
     {
      "date": "2026-11-17",
      "headline": "As Cultural Affairs Minister, Shelar inaugurated the 'Shivshastra Shauryagatha' exhibition at CSMVS, which includes the Wagh Nakh (reported 17 Nov 2026 as opened the previous week).",
@@ -4530,6 +4768,18 @@ window.PUBLIC_WORKS_MLA = {
     }
    ],
    "news": [
+    {
+     "date": "2026-12-09",
+     "headline": "Said she would oppose the Dharavi redevelopment project to the end and would raise the issue in the Assembly session",
+     "source": {
+      "url": "https://www.tv9marathi.com/maharashtra/jyoti-gaikwad-offers-rohit-pawar-to-join-congress-in-maharashtra-assembly-session-1825099.html",
+      "title": "तर काँग्रेसमध्ये त्याचं स्वागत, रोहित पवारांना काँग्रेसकडून खुली ऑफर, मोठं काहीतरी घडणार? (TV9 Marathi)",
+      "date": "2026-12-09",
+      "language": "mr"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    },
     {
      "date": "2025-11-24",
      "headline": "Gaikwad said the opposition would fight the reported 11 lakh duplicate entries in the BMC draft voter list and asked the SEC to explain them.",
@@ -4701,6 +4951,18 @@ window.PUBLIC_WORKS_MLA = {
      },
      "verified": "2026-11-17",
      "category": "Politics"
+    },
+    {
+     "date": "2026-11-17",
+     "headline": "Helped postgraduate physiotherapy and occupational therapy students at BMC hospitals meet the Mayor to seek a stipend increase on par with state colleges; the Mayor assured early action.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i96791-txt-mumbai-today-20261117114656",
+      "title": "फिजिओथेरपी विद्यार्थ्यांच्या विद्यावेतनवाढीचा प्रश्न लवकरच मार्गी (eSakal)",
+      "date": "2026-11-17",
+      "language": "mr"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
     }
    ],
    "roles": []
@@ -4850,6 +5112,19 @@ window.PUBLIC_WORKS_MLA = {
      },
      "verified": "2026-11-17",
      "category": "Raised an issue"
+    },
+    {
+     "date": "2026-12-10",
+     "what": "Raised in the Assembly, during the debate on supplementary demands, that police personnel living in Mumbai's police housing colonies were being asked to pay differing construction costs to claim ownership, and said he would resign if the cost was not made uniform",
+     "kind": "Raised in Assembly",
+     "projectId": null,
+     "source": {
+      "url": "https://theprint.in/india/bjp-mla-mungantiwar-targets-maharashtra-govt-over-compensation-in-human-animal-conflict-cases/3123252/",
+      "title": "BJP MLA Mungantiwar targets Maharashtra govt over compensation in human-animal conflict cases (ThePrint / PTI)",
+      "date": "2026-12-10"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
     }
    ],
    "news": [
@@ -5342,6 +5617,20 @@ window.PUBLIC_WORKS_MLA = {
    },
    "work": [
     {
+     "date": "2026-12-08",
+     "what": "Asked supplementary questions in the Assembly on the Adani pumped-storage project at Junnar–Murbad, asking why pumped storage was preferred when battery storage was available",
+     "kind": "Raised in Assembly",
+     "projectId": null,
+     "source": {
+      "url": "https://sarkarnama.esakal.com/maharashtra/pankaja-munde-devendra-fadnavis-supports-junnar-murbad-adani-pumped-storage-project-after-bhaskar-jadhav-aditya-thackeray-nana-patole-opposes-as11",
+      "title": "Adani Project : अदानींच्या प्रकल्पावरून विधानसभेत रणकंदन! भास्कर जाधवांचा थेट इशारा, पंकजा मुंडेंचे प्रत्युत्तर; फडणवीसांनीही मांडली सरकारची भूमिका (Sarkarnama)",
+      "date": "2026-12-08",
+      "language": "mr"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2026-10-29",
      "what": "Wrote to CM Fadnavis asking him to scrap the Maritime Board plan for advertisement barges off Juhu, Lotus Jetty and the Worli Sea Link jetty, and called for a citywide policy to limit LED hoardings.",
      "kind": "Demanded",
@@ -5356,6 +5645,29 @@ window.PUBLIC_WORKS_MLA = {
     }
    ],
    "news": [
+    {
+     "date": "2026-11-28",
+     "headline": "Led, with Congress's Varsha Gaikwad and the Dharavi Bachao Andolan, an opposition rally in Dharavi against the Adani-led Dharavi Redevelopment Project, which demanded rehabilitation of all residents within Dharavi.",
+     "source": {
+      "url": "https://www.thehindu.com/news/cities/mumbai/shiv-sena-ubt-congress-join-protest-rally-against-adani-led-dharavi-redevelopment-project/article71755664.ece",
+      "title": "Shiv Sena (UBT), Congress join protest rally against Adani-led Dharavi redevelopment project (The Hindu)",
+      "date": "2026-11-29"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-16",
+     "headline": "Led a delegation of ten Shiv Sena (UBT) MLAs, including himself, to the Mumbai University vice-chancellor over a show-cause notice issued to senate member Pradeep Sawant, who had raised sanitation and facilities issues in affiliated colleges",
+     "source": {
+      "url": "https://pudhari.news/maharashtra/mumbai/aaditya-thackeray-mumbai-university-senate-member-notice-controversy-ab96",
+      "title": "Mumbai University : अधिसभा सदस्याच्या नोटिशीवरून मुंबई विद्यापीठात 'राजकीय संघर्ष' (Pudhari)",
+      "date": "2026-11-17",
+      "language": "mr"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    },
     {
      "date": "2026-10-08",
      "headline": "At a press conference, Thackeray alleged 24,000 bogus voters in Worli and lakhs of names missing from rolls after the SIR, and sought the CEC's resignation; the claims are unverified.",
@@ -6019,6 +6331,28 @@ window.PUBLIC_WORKS_MLA = {
    ],
    "news": [
     {
+     "date": "2026-11-22",
+     "headline": "Said he stayed on a video call with a family of four trapped in a fire at Hira Manzil, Mumbai Central, guiding them until firefighters rescued them.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/midnight-fire-at-mumbai-centrals-hira-manzil-traps-eight-residents-video-call-helps-rescue-family-of-four",
+      "title": "Midnight Fire At Mumbai Central’s Hira Manzil Traps Eight Residents, Video Call Helps Rescue Family Of Four (Free Press Journal)",
+      "date": "2026-11-22"
+     },
+     "category": "Work for the area",
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-18",
+     "headline": "Went to the site of a planned BMC demolition of a dilapidated Bhendi Bazaar building with a ground-floor prayer hall and said it would not go ahead because of Supreme Court and Waqf Tribunal stay orders; he said the prayer-hall occupants wanted a permanent place in the redeveloped building.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-demolition-of-dawood-ibrahims-former-bhendi-bazaar-residence-fails-to-begin-amid-objections-over-century-old-prayer-hall",
+      "title": "BMC Demolition Of Dawood Ibrahim's Former Bhendi Bazaar Residence Fails To Begin Amid Objections Over Century-Old Prayer Hall (Free Press Journal)",
+      "date": "2026-11-19"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2025-03-01",
      "headline": "Congress appointed Patel its deputy leader in the Maharashtra Assembly.",
      "source": {
@@ -6113,6 +6447,17 @@ window.PUBLIC_WORKS_MLA = {
    ],
    "news": [
     {
+     "date": "2026-12-03",
+     "headline": "Had called for a separate policy for Mumbai's Dhobi Ghat operators instead of commercial rent; acting on this, the Revenue Minister announced, at a meeting held in his presence, a 30-year lease extension at the existing ₹3,000 rent.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-dhobi-ghat-operators-get-relief-as-maharashtra-govt-announces-30-year-lease-extension-at-existing-3000-rent",
+      "title": "Mumbai Dhobi Ghat Operators Get Relief As Maharashtra Govt Announces 30-Year Lease Extension At Existing ₹3,000 Rent (Free Press Journal)",
+      "date": "2026-12-03"
+     },
+     "category": "Raised an issue",
+     "verified": "2026-12-10"
+    },
+    {
      "date": "2026-01-05",
      "headline": "The State Election Commissioner said no complaint had been officially registered against Narwekar over allegations that opposition candidates were blocked from filing nominations in Colaba Wards 225–227, where his relatives were contesting; a complaint against the returning officer was still under consideration.",
      "source": {
@@ -6141,5 +6486,5 @@ window.PUBLIC_WORKS_MLA = {
   }
  },
  "compiled": "2026-11-17",
- "workVerified": "2026-11-17"
+ "workVerified": "2026-12-10"
 };
