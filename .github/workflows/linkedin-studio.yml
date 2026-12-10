@@ -1,0 +1,48 @@
+name: LinkedIn studio data
+
+# Keeps the Energy post studio (linkedin/) current: energy headlines twice a week,
+# plus the Our World in Data energy dataset. Builds the single-file page as a download
+# and opens a pull request with the new data files, for you to merge.
+#
+# Setup (once): Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests"
+
+on:
+  schedule:
+    - cron: '47 0 * * 1,4'   # Mon and Thu 00:47 UTC = 06:17 IST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: linkedin-studio-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Fetch news and data, build the single-file page
+        run: node linkedin/tools/refresh.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the built page as a download
+        uses: actions/upload-artifact@v4
+        with:
+          name: energy-post-studio
+          path: linkedin/dist/index.html
+          retention-days: 14
+      - name: Open a pull request with the new data
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: linkedin-studio/data
+          title: "LinkedIn studio: fresh news and data"
+          commit-message: "LinkedIn studio: refresh news and data"
+          body: "Automated refresh of `linkedin/data/news.js` and `linkedin/data/stats.js`. The built page is attached to the workflow run as `energy-post-studio`."
+          add-paths: |
+            linkedin/data/news.js
+            linkedin/data/stats.js
+          delete-branch: true
