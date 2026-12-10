@@ -1672,18 +1672,18 @@
   function daysSince(d) { return d ? Math.floor((TODAY - Date.parse(String(d).slice(0, 10) + "T00:00:00Z")) / 864e5) : null; }
   // The banner states how current the data is, worked out from the data itself, never a fixed date.
   // Latest date any part of the data was refreshed or re-checked (never a fixed date).
-  function dataUpdated() { return String(maxDate(PROJECTS.map(function (p) { return p.recheckedAt || p.lastVerified; }).concat([META.lastUpdated, (TENDERS.fetchedAt || "").slice(0, 10), (AQI.fetchedAt || "").slice(0, 10)])) || "").slice(0, 10); }
+  function dataUpdated() { return String(maxDate(PROJECTS.map(function (p) { return maxDate([p.recheckedAt, p.lastVerified]); }).concat([META.lastUpdated, (TENDERS.fetchedAt || "").slice(0, 10), (AQI.fetchedAt || "").slice(0, 10)])) || "").slice(0, 10); }
   function noticeText() {
-    var last = maxDate(PROJECTS.map(function (p) { return p.recheckedAt || p.lastVerified; }));
+    var last = maxDate(PROJECTS.map(function (p) { return maxDate([p.recheckedAt, p.lastVerified]); }));
     var stale = datasets().filter(function (d) { return d.stale; });
-    return "Projects last re-checked against their sources on <b>" + esc(fmtDate(String(last).slice(0, 10))) + "</b>. Air quality updates every 2 hours, tenders daily. " +
+    return (navigator.onLine === false ? "<b>You are offline: this is the copy saved on your device, and may be out of date.</b> " : "") + "Projects last re-checked against their sources on <b>" + esc(fmtDate(String(last).slice(0, 10))) + "</b>. Air quality updates every 2 hours, tenders daily. " +
       (stale.length ? '<a href="#latest">' + esc(stale.map(function (d) { return d.name; }).join(", ")) + (stale.length === 1 ? " is" : " are") + " overdue for a refresh</a>. " : "") +
       "Every item links its source; send corrections.";
   }
   function datasets() {
     var recs = Object.values((window.PUBLIC_WORKS_RECORDS || {}).people || {});
     return [
-      { name: "Projects", what: "status, cost, dates, funders", date: maxDate(PROJECTS.map(function (p) { return p.lastVerified; })), kind: "checked", every: 45, href: "#explorer" },
+      { name: "Projects", what: "status, cost, dates, funders", date: maxDate(PROJECTS.map(function (p) { return maxDate([p.recheckedAt, p.lastVerified]); })), kind: "checked", every: 45, href: "#explorer" },
       { name: "Tenders", what: "BMC tender notices", date: TENDERS.fetchedAt, kind: "fetched", every: 3, href: "#tenders" },
       { name: "Air quality", what: "official monitoring stations", date: AQI.fetchedAt, kind: "fetched", every: 1, href: "#map" },
       { name: "Construction sites", what: "OpenStreetMap", date: CONS.fetchedAt, kind: "fetched", every: 120, href: "#map" },
@@ -2334,7 +2334,9 @@
   // ---------------------------------------------------------------- boot
   if (META.title) document.title = META.title;
   var notice = document.getElementById("notice");
-  if (META.notice && notice) { notice.hidden = false; notice.innerHTML = '<svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true" style="flex:none;transform:translateY(2px)">' + STATUSES[3].icon + "</svg><span>" + noticeText() + "</span>"; }
+  function showNotice() { if (META.notice && notice) { notice.hidden = false; notice.innerHTML = '<svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true" style="flex:none;transform:translateY(2px)">' + STATUSES[3].icon + "</svg><span>" + noticeText() + "</span>"; } }
+  showNotice();
+  window.addEventListener("online", showNotice); window.addEventListener("offline", showNotice);
   var tc = document.querySelector('nav.tabs a[data-tab="tenders"]');
   if (tc) tc.insertAdjacentHTML("beforeend", '<span class="count">' + OPEN_TENDERS.length + "</span>");
 
