@@ -2,6 +2,8 @@
    Layout: a quiet, data-first app shell. One loud element: the header is a Mumbai
    railway station nameboard (signal yellow, black condensed type, Devanagari above).
    Everything below sits on cool, sea-tinted neutrals so status colours carry the meaning. */
+/* The hidden attribute must win over any display rule (filters toggle it on grid/flex items). */
+[hidden] { display: none !important; }
 :root {
   /* colour */
   --bg: #f2f4f6;
