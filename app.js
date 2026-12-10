@@ -205,7 +205,10 @@
 
   // ---------------------------------------------------------------- filtering
   var state = { q: "", status: "", sector: "", agency: "", constituency: "", ward: "" };
-  var ui = { view: "cards", sort: "value", limit: 48 };
+  // phones get shorter first pages; desktop keeps 48
+  var PHONE = !!(window.matchMedia && window.matchMedia("(max-width: 640px)").matches);
+  var PAGE_N = PHONE ? 12 : 48, MORE_N = PHONE ? 24 : 48;
+  var ui = { view: "cards", sort: "value", limit: PAGE_N };
   try { var saved = JSON.parse(localStorage.getItem("pw-ui") || "{}"); if (saved.view) ui.view = saved.view; if (saved.sort) ui.sort = saved.sort; } catch (e) {}
   function saveUi() { try { localStorage.setItem("pw-ui", JSON.stringify({ view: ui.view, sort: ui.sort })); } catch (e) {} }
   function clearFilters() { Object.keys(state).forEach(function (k) { state[k] = ""; }); }
@@ -328,7 +331,7 @@
       '<div class="hero-search"><div class="field search">' + ICON_SEARCH + '<input type="search" id="home-q" placeholder="Search a locality, project, MLA, corporator or company" aria-label="Search" autocomplete="off"></div><div class="search-results" id="home-results" hidden></div></div><div class="hero-acts">' + locateBtn() + myAreaLink() + '</div></div>' +
       '<dl class="hero-figs"><div><dt>Projects tracked</dt><dd>' + PROJECTS.length + "<small>worth " + crore(total) + '</small></dd></div><div class="alert"><dt>Delayed or stalled</dt><dd>' + late.length + "<small>" + Math.round(100 * late.length / PROJECTS.length) + "% of all</small></dd></div><div><dt>Added by cost overruns</dt><dd>" + Math.round(overAmt / 1000).toLocaleString("en-IN") + "k<small>crore across " + over.length + " projects</small></dd></div></dl></section>" +
       exploreTiles({ late: late.length }) +
-      '<section class="panel"><div class="section-head"><div><div class="eyebrow">Latest</div><h3>Recently reported</h3>' + (PREV_VISIT ? '<p class="axis-note" style="margin:4px 0 0">' + plural(feedItems().filter(function (x) { return String(x.date) > PREV_VISIT; }).length, "update") + " dated after your last visit on " + esc(fmtDate(PREV_VISIT)) + "</p>" : "") + '</div><a class="btn" href="#latest">All updates</a></div>' + feedList(feedItems().slice(0, 6)) + "</section>" +
+      '<section class="panel home-feed"><div class="section-head"><div><div class="eyebrow">Latest</div><h3>Recently reported</h3>' + (PREV_VISIT ? '<p class="axis-note" style="margin:4px 0 0">' + plural(feedItems().filter(function (x) { return String(x.date) > PREV_VISIT; }).length, "update") + " dated after your last visit on " + esc(fmtDate(PREV_VISIT)) + "</p>" : "") + '</div><a class="btn" href="#latest">All updates</a></div>' + feedList(feedItems().slice(0, 6)) + "</section>" +
 
       '<section class="panel"><div class="section-head"><div><div class="eyebrow">Status</div><h3>Where every project stands</h3></div><p>Tap a status to filter the list below.</p></div>' +
       '<div class="statusbar" role="img" aria-label="Projects by status">' + STATUSES.map(function (s) {
@@ -425,7 +428,7 @@
       '<span class="seg" role="group" aria-label="Layout"><button type="button" data-view="cards" aria-pressed="' + (ui.view === "cards") + '">Cards</button><button type="button" data-view="table" aria-pressed="' + (ui.view === "table") + '">Table</button></span>' +
       '<button type="button" class="btn" id="csv">' + (EMBED ? "Copy CSV" : "Download CSV") + "</button></span></div>" +
       (list.length ? (ui.view === "table" ? table(shown) : '<div class="cards">' + shown.map(card).join("") + "</div>") : '<div class="empty">No projects match. Try fewer filters.</div>') +
-      (list.length > shown.length ? '<div class="more"><button type="button" class="btn" id="more">Show ' + Math.min(48, list.length - shown.length) + " more</button></div>" : "");
+      (list.length > shown.length ? '<div class="more"><button type="button" class="btn" id="more">Show ' + Math.min(MORE_N, list.length - shown.length) + " more</button></div>" : "");
     document.getElementById("sort").value = ui.sort;
     document.getElementById("sort").addEventListener("change", function (e) { ui.sort = e.target.value; saveUi(); renderExplorer(); });
     bindClicks(box, "[data-view]", function (el) { ui.view = el.dataset.view; saveUi(); renderExplorer(); });
@@ -433,7 +436,7 @@
     var reset = document.getElementById("reset");
     if (reset) reset.addEventListener("click", function () { clearFilters(); renderFilters(); refreshChips(); renderExplorer(); });
     var more = document.getElementById("more");
-    if (more) more.addEventListener("click", function () { ui.limit += 48; renderExplorer(); });
+    if (more) more.addEventListener("click", function () { ui.limit += MORE_N; renderExplorer(); });
     document.getElementById("csv").addEventListener("click", function (e) { exportCsv(list, e.currentTarget); });
     if (scroll) { renderFilters(); document.getElementById("explorer").scrollIntoView({ behavior: "smooth", block: "start" }); }
   }
@@ -701,13 +704,32 @@
   }
 
   // ---------------------------------------------------------------- MLAs
+  // One card per office-holder, always clickable: their profile here if they have one
+  // (corporator or Mumbai MLA), otherwise the official page or report we cite for the post.
+  function bareName(n) { return String(n || "").replace(/\s*\([^)]*\)\s*$/, "").trim().toLowerCase(); }
+  function officialCard(o) {
+    var nm = bareName(o.name);
+    var cor = (CORP.office || []).find(function (x) { return bareName(x.name) === nm; });
+    var mla = MLAS.find(function (x) { return bareName(x.name) === nm; });
+    var head = '<div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + "</div>";
+    var link = 'class="person" style="text-decoration:none;color:inherit" ';
+    if (cor) return "<a " + link + 'href="#cor-' + esc(cor.ward) + '">' + head + '<div class="detail">Corporator, ward ' + esc(cor.ward) + " · profile →</div></a>";
+    if (mla) return "<a " + link + 'href="#mla-' + esc(mla.no) + '">' + head + '<div class="detail">MLA, ' + esc(mla.constituency) + " · profile →</div></a>";
+    var isGov = function (x) { return /^https?:\/\/([^/]+\.)?(gov\.in|nic\.in)\//i.test((x || {}).url || ""); };
+    var src = [o.currentAsOfSource, o.source].find(isGov) || o.source || {}, u = safeUrl(src.url), gov = isGov(src);
+    if (!u) return '<div class="person">' + head + "</div>";
+    return "<a " + link + 'href="' + esc(u) + '" target="_blank" rel="noopener" title="' + esc(src.title || "") + '">' + head + '<div class="detail">' + (gov ? "Official page" : "Source") + " ↗</div></a>";
+  }
+  function officeCard(o, prefix) {
+    return '<a class="person" style="text-decoration:none;color:inherit" href="#cor-' + esc(o.ward) + '"><div class="role">' + (prefix || "") + esc(o.role) + '</div><div class="name">' + esc(o.name) + '</div><div class="detail">' + esc(o.party) + " · ward " + esc(o.ward) + " · profile →</div></a>";
+  }
   var mq = "";
   function viewMlas() {
     app.innerHTML = '<section class="lead"><div class="eyebrow">Elected representatives</div><h2>Your MLA, and the projects in their constituency</h2><p>All 36 Mumbai assembly seats from the November 2024 election. An MLA represents the area and can raise a project in the Assembly; the implementing agency is responsible for delivering it.</p></section>' +
       (OFFICIALS.length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Accountable at the top</div><h3>Who oversees the big projects</h3></div></div><div class="people" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin:0">' +
-        OFFICIALS.map(function (o) { return '<div class="person"><div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + "</div></div>"; }).join("") + "</div></section>" : "") +
+        OFFICIALS.map(officialCard).join("") + "</div></section>" : "") +
       ((CORP.office || []).length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">BMC, elected February 2026</div><h3>Who runs the corporation</h3></div><p>' + esc(CORP.corporators.filter(function (c) { return !c.vacant; }).length) + " sitting corporators across 227 wards; open a ward on the Wards tab to see its corporators.</p></div>" + '<div class="people" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin:0">' +
-        CORP.office.map(function (o) { return '<div class="person"><div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + '</div><div class="detail">' + esc(o.party) + (o.ward ? " · ward " + esc(o.ward) : "") + "</div></div>"; }).join("") + "</div></section>" : "") +
+        CORP.office.map(function (o) { return officeCard(o); }).join("") + "</div></section>" : "") +
       '<section class="panel"><div class="filters" style="grid-template-columns:1fr;margin-bottom:6px"><div class="field search">' + ICON_SEARCH + '<input type="search" id="m-q" placeholder="Search MLA, constituency or party" aria-label="Search MLAs" value="' + esc(mq) + '"></div></div><div id="m-results"></div></section>';
     document.getElementById("m-q").addEventListener("input", debounce(function (e) { mq = e.target.value; renderMlas(); }, 150));
     renderMlas();
@@ -790,6 +812,7 @@
     });
     return PROJECTS.filter(function (p) { return ids[p.id]; });
   }
+  function projectCompanies(p) { return CONTRACTS.companies.filter(function (c) { return companyProjects(c).indexOf(p) !== -1; }); }
   function contractAgency(k) { return (k.agency || "").split(/[ (/]/)[0]; }
   function viewContracts() {
     var cos = CONTRACTS.companies;
@@ -1097,7 +1120,7 @@
       delayPanel(p) +
       '<section class="panel"><h3>Who’s running it</h3><div class="people" style="margin:0">' +
       '<div class="person"><div class="role">Implementing agency</div><div class="name">' + esc(p.agency) + "</div>" + (heads.length ? heads.map(function (h) { return '<div class="detail">' + esc(h.name) + ", " + esc(h.role) + (h.confidence === "low" ? '<span class="flag">unconfirmed</span>' : "") + "</div>"; }).join("") : '<div class="detail muted">Head not on file</div>') + "</div>" +
-      '<div class="person"><div class="role">Builds it</div><div class="name" style="font-weight:600">' + esc(p.contractor || "Not published") + "</div></div></div></section>" +
+      '<div class="person"><div class="role">Builds it</div><div class="name" style="font-weight:600">' + esc(p.contractor || "Not published") + "</div>" + projectCompanies(p).map(function (c) { return '<div class="detail"><a href="#co-' + esc(c.slug) + '">' + esc(c.name) + " · company record →</a></div>"; }).join("") + "</div></div></section>" +
       '<section class="panel"><h3>Which part is in which ward</h3>' + (p.citywide ? '<p class="muted" style="margin:0">Citywide: covers every ward.</p>' : wardKeys.length ? '<div class="table-scroll"><table class="data"><tbody>' + wardKeys.map(function (w) {
         return "<tr><td style=\"width:1%\">" + (w === "outside" ? '<span class="muted" style="white-space:nowrap">Outside BMC</span>' : '<a href="#ward-' + wardSlug(w) + '" style="text-decoration:none">' + wcode(w) + "</a>") + "</td><td>" + esc(wp[w].join(", ")) + '</td><td class="sub" style="white-space:nowrap">' + (w === "outside" ? "" : esc((WARD_INFO[w] || {}).assistantCommissioner || "")) + "</td></tr>";
       }).join("") + "</tbody></table></div>" : '<p class="muted" style="margin:0">Not mapped to wards yet.</p>') + "</section>" +
@@ -1330,7 +1353,7 @@
 
     app.innerHTML = '<section class="lead"><div class="eyebrow">Your area' + (aw ? " · " + esc(wardTitle(aw)) : "") + (ews.length ? " · electoral ward " + esc(ews.join(", ")) : "") + '</div><h2>' + esc(label || "This spot") + '</h2><p>Who to ask, what is being built nearby, and the air you are breathing. <a href="#area">Pick another place</a></p></section>' +
       '<div class="people people-4">' +
-      (ews.length ? ews.map(function (n) { var c = CORP_BY_WARD[n] || {}; return '<div class="person"><div class="role">' + gl("Corporator") + ' · ward ' + esc(n) + '</div><div class="name">' + (c.vacant ? "Seat vacant" : esc(c.name || "—")) + '</div><div class="detail">' + esc(c.vacant ? c.statusNote : (c.party || "") + (c.area ? " · " + c.area : "")) + "</div></div>"; }).join("") : "") +
+      (ews.length ? ews.map(function (n) { var c = CORP_BY_WARD[n] || {}; return '<a class="person" style="text-decoration:none;color:inherit" href="#cor-' + esc(n) + '"><div class="role">' + gl("Corporator") + ' · ward ' + esc(n) + '</div><div class="name">' + (c.vacant ? "Seat vacant" : esc(c.name || "—")) + '</div><div class="detail">' + esc(c.vacant ? c.statusNote : (c.party || "") + (c.area ? " · " + c.area : "")) + " · profile →</div></a>"; }).join("") : "") +
       (mlaConst.length ? mlaConst.map(function (cn) { var mm = mlaByConst[cn] || {}; return '<a class="person" style="text-decoration:none;color:inherit" href="#mla-' + esc(mm.no) + '"><div class="role">' + gl("MLA") + ' · ' + esc(cn) + (splitNote ? " · " + acShare[cn] + "% of voters" : "") + '</div><div class="name">' + esc(mm.name || "—") + '</div><div class="detail">' + esc(mm.party || "") + " · profile →</div></a>"; }).join("")
         : '<a class="person" style="text-decoration:none;color:inherit" href="#mlas"><div class="role">MLA</div><div class="name" style="font-weight:500">Not mapped for this spot yet</div><div class="detail">Find your constituency on the MLAs tab →</div></a>') +
       (aw ? '<a class="person" style="text-decoration:none;color:inherit" href="#ward-' + wardSlug(aw) + '"><div class="role">' + gl("Ward officer") + ' · ' + esc(wardTitle(aw)) + '</div><div class="name">' + esc(info.assistantCommissioner || "Not confirmed") + '</div><div class="detail">' + esc(info.phone || "") + " · ward page →</div></a>" : "") +
@@ -1443,8 +1466,8 @@
   function viewReps() {
     app.innerHTML = '<section class="lead"><div class="eyebrow">Your representatives</div><h2>Learn about the people you elect</h2><p>Who represents each part of Mumbai in the BMC, the state Assembly and Parliament: what they declared under oath, the work they have done, the issues they raise, and the controversies and legal matters reported about them. Everything links to its source.</p></section>' +
       ((CORP.office || []).length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">In charge</div><h3>City and state office-holders</h3></div></div><div class="people" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin:0">' +
-        CORP.office.map(function (o) { return '<a class="person" style="text-decoration:none;color:inherit" href="#cor-' + esc(o.ward) + '"><div class="role">BMC · ' + esc(o.role) + '</div><div class="name">' + esc(o.name) + '</div><div class="detail">' + esc(o.party) + " · ward " + esc(o.ward) + "</div></a>"; }).join("") +
-        OFFICIALS.filter(function (o) { return !/Mayor/.test(o.role); }).map(function (o) { return '<div class="person"><div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + "</div></div>"; }).join("") + "</div></section>" : "") +
+        CORP.office.map(function (o) { return officeCard(o, "BMC · "); }).join("") +
+        OFFICIALS.filter(function (o) { return !/Mayor/.test(o.role); }).map(officialCard).join("") + "</div></section>" : "") +
       '<section class="panel"><div class="toolbar" style="margin-top:0"><span class="seg" role="tablist" aria-label="Which representatives">' +
       [["mlas", "MLAs", MLAS.length], ["corporators", "Corporators", CORP.corporators.length], ["mps", "MPs", MPS.length]].map(function (g) { return '<button type="button" role="tab" data-g="' + g[0] + '" aria-pressed="' + (repGroup === g[0]) + '">' + g[1] + " " + g[2] + "</button>"; }).join("") +
       '</span><span class="actions"><div class="field search" style="width:min(320px,100%)">' + ICON_SEARCH + '<input type="search" id="rep-q" placeholder="Name, area, ward or party" aria-label="Search representatives" value="' + esc(repQ) + '"></div></span></div><div id="rep-list"></div></section>';
@@ -2052,7 +2075,7 @@
     var tab = VIEWS[name] ? name : "overview";
     setTab(tab);
     if (tab !== "map" && leafletMap) { leafletMap.remove(); leafletMap = null; }
-    ui.limit = 48;
+    ui.limit = PAGE_N;
     VIEWS[tab]();
     if (MONEY[tab]) app.insertAdjacentHTML("afterbegin", moneyTabs(tab));
     window.scrollTo(0, 0);
@@ -2305,7 +2328,71 @@
     gs.onload = function () { gcReady = true; gcQueue.splice(0).forEach(function (p) { try { window.goatcounter.count({ path: p, event: false }); } catch (e) {} }); };
     document.head.appendChild(gs);
   }
-  function routeAll() { route(); decorate(); gcCount(); if (LANG !== "en") applyLang(); }
+  // ---- phone layout: fold very long sections and add an "On this page" jump bar (phones only)
+  var PHONE_MQ = window.matchMedia ? window.matchMedia("(max-width: 640px)") : null;
+  var jumpPanels = [];
+  function topPanels() {
+    return [].slice.call(app.querySelectorAll("section.panel")).filter(function (el) {
+      return !el.parentNode.closest("section.panel") && !el.closest(".map-layout");
+    });
+  }
+  function panelLabel(el) {
+    var h = el.querySelector(".section-head h3, .section-head h2, h3, h2"), e = el.querySelector(".eyebrow");
+    var t = (el.dataset.jump || (h && h.textContent) || (e && e.textContent) || "").replace(/\s+/g, " ").trim();
+    if (/^(G\/S|[A-Z](\/[A-Z])?)Ward /.test(t)) t = t.replace(/^\S+/, "").trim();
+    return t.length > 34 ? t.slice(0, 32).replace(/\s+\S*$/, "") + "…" : t;
+  }
+  function phoneLayout() {
+    if (!PHONE_MQ || !PHONE_MQ.matches || EMBED) return;
+    var hdr = document.querySelector("header.site"), vh = window.innerHeight || 800;
+    document.documentElement.style.setProperty("--hdr-h", (hdr ? hdr.offsetHeight : 0) + "px");
+    document.documentElement.style.setProperty("--fold-h", Math.round(vh * 0.9) + "px");
+    var panels = topPanels();
+    panels.forEach(function (el) {
+      if (!el.dataset.foldChecked && el.id !== "explorer" && el.offsetHeight > vh * 1.5) { el.classList.add("fold"); }
+      if (el.offsetHeight) el.dataset.foldChecked = "1";
+      if (el.classList.contains("fold") && !el.querySelector(":scope > .fold-btn")) {
+        el.insertAdjacentHTML("beforeend", '<button type="button" class="btn fold-btn" aria-expanded="' + el.classList.contains("open") + '">' + (el.classList.contains("open") ? "Show less" : "Show the whole section") + "</button>");
+      }
+    });
+    var labelled = panels.filter(function (el) { return panelLabel(el); });
+    var bar = app.querySelector(":scope > .jumpbar");
+    if (labelled.length < 3) { if (bar) bar.remove(); jumpPanels = []; return; }
+    if (bar && bar.dataset.n === String(labelled.length)) return;
+    if (bar) bar.remove();
+    labelled.forEach(function (el, i) { if (!el.id) el.id = "sec-" + (i + 1); el.classList.add("jump-target"); });
+    jumpPanels = labelled;
+    var html = '<nav class="jumpbar" aria-label="On this page" data-n="' + labelled.length + '"><div class="jb-in">' + labelled.map(function (el) {
+      return '<a href="#' + esc(location.hash.slice(1)) + '" data-jump="' + esc(el.id) + '">' + esc(panelLabel(el)) + "</a>";
+    }).join("") + "</div></nav>";
+    var lead = app.querySelector(":scope > .lead, :scope > .hero");
+    if (lead) lead.insertAdjacentHTML("afterend", html); else app.insertAdjacentHTML("afterbegin", html);
+    spy();
+  }
+  function spy() {
+    var bar = app.querySelector(":scope > .jumpbar"); if (!bar || !jumpPanels.length) return;
+    var line = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--hdr-h")) || 0) + bar.offsetHeight + 12, cur = null;
+    jumpPanels.forEach(function (el) { if (el.getBoundingClientRect().top <= line) cur = el.id; });
+    bar.querySelectorAll("[data-jump]").forEach(function (a) {
+      var on = a.dataset.jump === cur;
+      if (on && a.getAttribute("aria-current") !== "true") { var box = bar.firstChild; box.scrollTo({ left: a.offsetLeft - 16, behavior: "smooth" }); }
+      if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    });
+  }
+  var spyPending = false;
+  window.addEventListener("scroll", function () { if (spyPending || !jumpPanels.length) return; spyPending = true; requestAnimationFrame(function () { spyPending = false; spy(); }); }, { passive: true });
+  document.addEventListener("click", function (e) {
+    var j = e.target.closest && e.target.closest(".jumpbar [data-jump]");
+    if (j) { e.preventDefault(); var t = document.getElementById(j.dataset.jump); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    var b = e.target.closest && e.target.closest(".fold-btn");
+    if (!b) return;
+    var p = b.parentNode, open = !p.classList.contains("open");
+    p.classList.toggle("open", open); b.setAttribute("aria-expanded", String(open)); b.textContent = open ? "Show less" : "Show the whole section";
+    if (!open) p.scrollIntoView({ block: "start" });
+  });
+  var plPending = false;
+  if (window.MutationObserver && PHONE_MQ) new MutationObserver(function () { if (plPending || !PHONE_MQ.matches) return; plPending = true; requestAnimationFrame(function () { plPending = false; phoneLayout(); }); }).observe(app, { childList: true, subtree: true });
+  function routeAll() { route(); decorate(); gcCount(); if (LANG !== "en") applyLang(); phoneLayout(); }
   if (!EMBED && "serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
   }
