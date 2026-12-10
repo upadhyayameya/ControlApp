@@ -16,15 +16,17 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: public-works-pages
-  cancel-in-progress: true
-
 jobs:
   publish:
     # Publish only what is on main: never an unmerged branch.
     if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion != 'cancelled' && github.event.workflow_run.head_branch == 'main'))
     runs-on: ubuntu-latest
+    # Set on the job, not the workflow, so a run that is skipped (anything not on
+    # main) never cancels a real publish. A running publish is never cancelled;
+    # queued ones collapse to the latest, which always publishes main as it is.
+    concurrency:
+      group: public-works-pages
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
