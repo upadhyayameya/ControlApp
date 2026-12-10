@@ -2272,18 +2272,6 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "note": "Elected unopposed as the committee's 81st chairman after the 2026 civic polls. FPJ, 21 Feb 2026: https://www.freepressjournal.in/mumbai/who-is-prabhakar-shinde-bjp-leader-elected-unopposed-as-bmc-standing-committee-chair-creates-civic-history"
     },
     {
-     "body": "Administrator (Municipal Commissioner exercising corporation and committee powers)",
-     "chair": "Iqbal Singh Chahal",
-     "asOf": "2022-04",
-     "note": "Took all powers after corporators' terms ended on 8 Mar 2022. His circular of 7 Apr 2022 told departments to send every proposal to him. FPJ, 10 Apr 2022: https://www.freepressjournal.in/amp/mumbai/mumbai-bmc-commissioner-iqbal-singh-chahal-asks-civic-depts-to-submit-proposals-to-him"
-    },
-    {
-     "body": "Administrator / Municipal Commissioner",
-     "chair": "Bhushan Gagrani",
-     "asOf": "2025-06",
-     "note": "Named as BMC Commissioner in June 2025 coverage. Retired 31 Mar 2026. His start date was not confirmed from an opened source."
-    },
-    {
      "body": "Municipal Commissioner",
      "chair": "Ashwini Bhide",
      "asOf": "2026-03",
@@ -2799,13 +2787,13 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "body": "MSRDC Board of Directors",
      "chair": null,
      "asOf": null,
-     "note": "Chair and MD could not be confirmed from an opened source."
+     "note": "Board chair not confirmed from an opened source."
     },
     {
-     "body": "Mumbai Pune Expressway Ltd board (MSRDC subsidiary)",
-     "chair": null,
-     "asOf": "2020-04",
-     "note": "Approved the Rs 71.07 crore Covid compensation to IRB on 20 Apr 2020 (CAG)."
+     "body": "Vice Chairman & Managing Director",
+     "chair": "Dr. Anilkumar Gaikwad",
+     "asOf": "2026-05",
+     "note": "Named as MSRDC Vice Chairman & MD. FPJ, 11 May 2026: https://www.freepressjournal.in/mumbai/msrdcs-anilkumar-gaikwad-elected-unanimously-as-president-of-international-road-federation-india-chapter"
     }
    ],
    "repeatWinners": [],
@@ -2837,8 +2825,8 @@ window.PUBLIC_WORKS_CONTRACTS = {
     {
      "body": "Vice-President & CEO",
      "chair": "Sanjeev Jaiswal",
-     "asOf": null,
-     "note": "Listed on MHADA's site as VP & CEO; reportedly in post since June 2023 (not confirmed from an opened source)."
+     "asOf": "2026-11",
+     "note": "Listed as Vice President & CEO on MHADA's contacts page (accessed 20 Nov 2026): https://mhada.gov.in/en/contacts"
     }
    ],
    "repeatWinners": [],
@@ -2915,8 +2903,8 @@ window.PUBLIC_WORKS_CONTRACTS = {
     {
      "body": "Chief Executive Officer",
      "chair": "Dr Mahendra Kalyankar",
-     "asOf": "2024-04",
-     "note": "Appointed Apr 2024, succeeding Satish Lokhande. FPJ: https://www.freepressjournal.in/amp/mumbai/mumbai-news-waiting-for-clean-up-sra-gets-new-ceo. Not confirmed as current in 2026."
+     "asOf": "2026-10",
+     "note": "Appointed Apr 2024, succeeding Satish Lokhande (FPJ: https://www.freepressjournal.in/amp/mumbai/mumbai-news-waiting-for-clean-up-sra-gets-new-ceo). Still named as SRA CEO in October 2026: https://www.adani.com/newsroom/media-releases/puja-performed-for-dharavi-rehabilitation-homes"
     }
    ],
    "repeatWinners": [],
