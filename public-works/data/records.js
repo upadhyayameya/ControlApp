@@ -36,7 +36,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "prsindia.org/mptrack/18th-lok-sabha/piyush-goyal (opened)",
     "mplads.mospi.gov.in dashboard (opened)"
    ],
-   "verified": "2026-11-17"
+   "verified": "2026-12-10"
   },
   "mp-mumbai-north-central": {
    "record": [
@@ -75,6 +75,30 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-20",
+     "category": "Raised an issue",
+     "what": "Welcomed the proposed renaming of Dadar Metro station as Chaityabhoomi but said the station should not carry corporate branding alongside the new name, and repeated her party's demand to rename Dadar railway station.",
+     "source": {
+      "url": "https://www.mumbailive.com/en/civic/dadar-metro-station-to-be-renamed-chaityabhoomi-clarifies-maharashtra-cm-devendra-fadnavis-95086",
+      "title": "Dadar Metro Station to Be Renamed Chaityabhoomi, Not Dadar Railway Station: Maharashtra CM Devendra Fadnavis",
+      "date": "2026-11-20",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-29",
+     "category": "Raised an issue",
+     "what": "Was among the leaders of the 'Dhadak Morcha' rally in Dharavi, organised by opposition parties and the Dharavi Bachao Andolan on 28 November against the Adani Group-led Dharavi Redevelopment Project.",
+     "source": {
+      "url": "https://www.thehindu.com/news/cities/mumbai/shiv-sena-ubt-congress-join-protest-rally-against-adani-led-dharavi-redevelopment-project/article71755664.ece",
+      "title": "Shiv Sena (UBT), Congress join protest rally against Adani-led Dharavi redevelopment project",
+      "date": "2026-11-29",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -83,7 +107,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Varsha Gaikwad Mumbai Congress president 2026 BMC election result",
     "prsindia.org/mptrack/18th-lok-sabha/gaikwad-varsha-eknath (opened)"
    ],
-   "verified": "2026-11-17"
+   "verified": "2026-12-10"
   },
   "mp-mumbai-north-east": {
    "record": [
@@ -134,7 +158,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Speaker Om Birla approves merger six Shiv Sena UBT MPs July 2026 Sanjay Dina Patil",
     "prsindia.org/mptrack/18th-lok-sabha/sanjay-dina-patil (opened)"
    ],
-   "verified": "2026-11-17"
+   "verified": "2026-12-10"
   },
   "mp-mumbai-north-west": {
    "record": [
@@ -209,6 +233,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-03",
+     "category": "Raised an issue",
+     "what": "In reply to Waikar's Rule 377 demand (Lok Sabha, 6 Feb 2026) for a Namami Gange-style revival of the Mithi, Dahisar, Poisar and Oshiwara rivers, Union Environment Minister Bhupender Yadav wrote (27 Nov 2026) that the Centre had received no proposal from Maharashtra for these rivers.",
+     "source": {
+      "url": "https://www.mumbailive.com/en/civic/mumbais-four-major-rivers-await-rejuvenation-as-centre-receives-no-pollution-control-proposal-under-national-river-conservation-plan-95206",
+      "title": "Mumbai Rivers Revival: Centre Awaits Maharashtra Proposal for Mithi, Dahisar, Poisar and Oshiwara",
+      "date": "2026-12-03",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -217,7 +253,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Mumbai MP inaugurates 2026 Waikar Jogeshwari Andheri work",
     "prsindia.org/mptrack/18th-lok-sabha/ravindra-dattaram-waikar (opened)"
    ],
-   "verified": "2026-11-17"
+   "verified": "2026-12-10"
   },
   "mp-mumbai-south": {
    "record": [
@@ -256,6 +292,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Politics",
+     "what": "Speaking in the Lok Sabha debate on the delimitation bill, opposed it, alleging it was an extension of 'vote chori' and a pretext for gerrymandering, and said the exercise should wait until after the 2027 Census.",
+     "source": {
+      "url": "https://telanganatoday.com/sena-ubt-calls-delimitation-an-extension-of-vote-chori-in-lok-sabha",
+      "title": "Sena (UBT) calls delimitation an extension of ‘vote chori’ in Lok Sabha",
+      "date": "2026-12-01",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -266,10 +314,22 @@ window.PUBLIC_WORKS_RECORDS = {
     "Arvind Sawant Shiv Sena UBT Lok Sabha group leader 2026 Speaker letter rebel MPs",
     "prsindia.org/mptrack/18th-lok-sabha/arvind-sawant (opened)"
    ],
-   "verified": "2026-11-17"
+   "verified": "2026-12-10"
   },
   "mp-mumbai-south-central": {
    "record": [
+    {
+     "date": "2026-11-29",
+     "category": "Raised an issue",
+     "what": "At the 'Dhadak Morcha' in Dharavi against the Adani Group-led redevelopment project, said the project had given no clarity on rehabilitation of Dharavi's poor, small entrepreneurs and traditional industries.",
+     "source": {
+      "url": "https://www.thehindu.com/news/cities/mumbai/shiv-sena-ubt-congress-join-protest-rally-against-adani-led-dharavi-redevelopment-project/article71755664.ece",
+      "title": "Shiv Sena (UBT), Congress join protest rally against Adani-led Dharavi redevelopment project",
+      "date": "2026-11-29",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
     {
      "date": "2026-06-24",
      "category": "Politics",
@@ -291,7 +351,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "\"Anil Desai\" Shiv Sena UBT MP demands 2025 Mumbai railway OR Dharavi OR BMC",
     "prsindia.org/mptrack/18th-lok-sabha/anil-yeshwant-desai (opened)"
    ],
-   "verified": "2026-11-17"
+   "verified": "2026-12-10"
   },
   "cor-115": {
    "record": [
@@ -313,7 +373,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "नगरसेविका ज्योती राजभोज भांडुप",
     "Loksatta site search (wp-json posts, search='ज्योती राजभोज', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-116": {
@@ -336,7 +396,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "नगरसेविका जागृती पाटील भांडुप",
     "Loksatta site search (wp-json posts, search='जागृती पाटील', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-117": {
@@ -360,7 +420,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='श्वेता पावसकर', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: पावस्कर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-118": {
@@ -382,7 +442,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Sunita Jadhav corporator Kannamwar Nagar Vikhroli ward 118",
     "Loksatta site search (wp-json posts, search='सुनीता जाधव', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-119": {
@@ -392,7 +452,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "नगरसेवक राजेश सोनावणे विक्रोळी टागोर नगर",
     "Loksatta site search (wp-json posts, search='राजेश सोनावणे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-120": {
@@ -402,7 +462,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "नगरसेवक विश्वास शिंदे विक्रोळी",
     "Loksatta site search (wp-json posts, search='विश्वास शिंदे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-121": {
@@ -425,7 +485,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "प्रियदर्शिनी ठाकरे नगरसेविका पवई",
     "Loksatta site search (wp-json posts, search='प्रियदर्शिनी ठाकरे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-122": {
@@ -453,6 +513,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "Raised an issue",
+     "what": "Powai police registered a case against members of a housing society committee and flat owners over the alleged illegal felling of three trees; the BMC S Ward garden department had acted on a complaint from Sharma, the Ward 122 corporator.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-powai-society-members-flat-owners-face-legal-action-over-alleged-illegal-felling-of-3-trees",
+      "title": "Mumbai: Powai Society Members, Flat Owners Face Legal Action Over Alleged Illegal Felling Of 3 Trees",
+      "date": "2026-12-08",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -460,7 +532,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "नगरसेवक चंदन शर्मा पवई",
     "Loksatta site search (wp-json posts, search='चंदन शर्मा', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-123": {
@@ -469,7 +541,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Sunil More Shiv Sena UBT corporator Vikhroli ward 123 BMC",
     "Loksatta site search (wp-json posts, search='सुनील मोरे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-124": {
@@ -479,7 +551,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='सकिना शेख', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: सकीना शेख"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-125": {
@@ -501,7 +573,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Suresh Awale corporator Ramabai Colony Ghatkopar ward 125",
     "Loksatta site search (wp-json posts, search='सुरेश आवळे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-126": {
@@ -535,7 +607,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Archana Bhalerao corporator Ghatkopar ward 126 BJP",
     "Loksatta site search (wp-json posts, search='अर्चना भालेराव', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-127": {
@@ -544,7 +616,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Swaroopa Patil corporator Ghatkopar ward 127 Shiv Sena UBT",
     "Loksatta site search (wp-json posts, search='स्वरूपा पाटील', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-128": {
@@ -566,7 +638,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Saee Shirke MNS corporator Ghatkopar ward 128",
     "Loksatta site search (wp-json posts, search='सई शिर्के', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-129": {
@@ -601,7 +673,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='अश्विनी माटे', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: अश्विनी मते"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-130": {
@@ -610,7 +682,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Dharmesh Giri BJP corporator Ghatkopar ward 130",
     "Loksatta site search (wp-json posts, search='धर्मेश गिरी', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-131": {
@@ -656,7 +728,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Rakhi Jadhav corporator Ghatkopar ward 131 BJP NCP",
     "Loksatta site search (wp-json posts, search='राखी जाधव', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-132": {
@@ -744,6 +816,54 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-19",
+     "category": "Work for the area",
+     "what": "As Mayor, directed the BMC to install an eco-friendly tall chimney at the Gujarati Hindu Crematorium in Bhandup (West) using municipal funds and to improve facilities there.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-mayor-ritu-tawde-directs-bmc-to-install-eco-friendly-chimney-at-bhandup-crematorium-improve-facilities",
+      "title": "Mumbai Mayor Ritu Tawde Directs BMC To Install Eco-Friendly Chimney At Bhandup Crematorium, Improve Facilities",
+      "date": "2026-11-19",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-24",
+     "category": "Controversy",
+     "what": "Her remarks on the alleged assault of a couple at Kurla's Pramod Mahajan Garden, including that couples were welcome in gardens but 'if they are behaving in a wrong way, then it is wrong', drew online criticism as victim-blaming; she said the remarks were taken out of context and that her stand from the beginning was that strict legal action must be taken against those responsible.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-mayor-ritu-tawde-faces-backlash-over-kurla-couple-assault-remarks-says-comments-taken-out-of-context",
+      "title": "Mumbai Mayor Ritu Tawde Faces Backlash Over Kurla Couple Assault Remarks, Says Comments Taken Out Of Context",
+      "date": "2026-11-24",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "Work for the area",
+     "what": "After a General Body debate, gave the BMC administration a 60-day deadline to frame a new Open Spaces Policy.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-mayor-ritu-tawde-gives-bmc-60-day-deadline-to-frame-new-open-spaces-policy-after-over-a-decade-of-delay",
+      "title": "Mumbai Mayor Ritu Tawde Gives BMC 60-Day Deadline To Frame New Open Spaces Policy After Over A Decade Of Delay",
+      "date": "2026-12-01",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-24",
+     "category": "Work for the area",
+     "what": "Pudhari reported that two pairs of Asiatic lions from Gujarat's Sakkarbaug zoo are due at the Rani Baug zoo in January 2027, the first lions there in 12 years; as Mayor she had met Gujarat Chief Minister Bhupendra Patel and asked for the process to be speeded up.",
+     "source": {
+      "url": "https://pudhari.news/maharashtra/mumbai/mumbai-rani-baug-zoo-lions-return-after-12-years-january-sb97",
+      "title": "राणीबागेत १२ वर्षांनंतर पुन्हा सिंहाचे दर्शन; जानेवारीत गुजरातमधून सिंहांच्या जोड्या येणार (Pudhari)",
+      "date": "2026-11-24",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -751,7 +871,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='ऋतू तावडे', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: रितू तावडे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-133": {
@@ -760,7 +880,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Nirmiti Kanade corporator Ghatkopar ward 133 Shiv Sena",
     "Loksatta site search (wp-json posts, search='निर्मिती कानडे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-134": {
@@ -783,7 +903,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='मेहजबीन खान', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: मेहजबीन"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-135": {
@@ -817,7 +937,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "(covered by FPJ ward-135 result article found via Dharmesh Giri query)",
     "Loksatta site search (wp-json posts, search='नवनाथ बन', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-136": {
@@ -881,13 +1001,25 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-22",
+     "category": "Raised an issue",
+     "what": "At the Standing Committee meeting on a proposal for mobile high-mast lights at the Deonar dumping ground, alleged that the eight lights the proposal said had been deployed were not available on the ground, and submitted GPS-tagged photographs.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-corporators-question-deonar-dumping-grounds-mobile-high-mast-lights-flag-800-hike-in-contractor-rates",
+      "title": "BMC Corporators Question Deonar Dumping Ground’s Mobile High-Mast Lights, Flag ₹800 Hike In Contractor",
+      "date": "2026-11-22",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "Jameer Qureshi AIMIM corporator Shivaji Nagar ward 136 BMC",
     "Loksatta site search (wp-json posts, search='जमीर कुरेशी', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-137": {
@@ -922,7 +1054,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='शमीर पटेल', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: समीर पटेल"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-138": {
@@ -956,7 +1088,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "(covered by FPJ/Loksatta AIMIM and disqualification articles)",
     "Loksatta site search (wp-json posts, search='रोशन शेख', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-139": {
@@ -978,7 +1110,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Shabana Shaikh AIMIM corporator ward 139 Lotus Colony Govandi",
     "Loksatta site search (wp-json posts, search='शबाना शेख', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-140": {
@@ -1018,13 +1150,25 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-29",
+     "category": "Raised an issue",
+     "what": "As AIMIM group leader, walked out of the BMC Tree Authority meeting, objecting to tree-felling proposals linked to Dharavi redevelopment and alleging members were not allowed to raise environmental issues.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/controversy-over-tree-felling-escalates-for-dharavi-redevelopment-mim-takes-an-aggressive-stance-at-authority-meeting-mvk02",
+      "title": "झाडे तोडण्याचा वाद चिघळला! प्राधिकरणाच्या बैठकीत एमआयएम आक्रमक",
+      "date": "2026-11-29",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "(covered by FPJ AIMIM articles)",
     "Loksatta site search (wp-json posts, search='विजय उबाळे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-141": {
@@ -1070,7 +1214,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Vitthal Lokare corporator Mankhurd ward 141",
     "Loksatta site search (wp-json posts, search='विठ्ठल लोकरे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-142": {
@@ -1092,7 +1236,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Apeksha Khandekar Shiv Sena corporator ward 142 Lalubhai Compound Mankhurd",
     "Loksatta site search (wp-json posts, search='अपेक्षा खांडेकर', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-143": {
@@ -1102,7 +1246,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='शबाना काझी', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: शबाना काजी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-144": {
@@ -1136,7 +1280,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Dinesh Panchal Bablu Panchal BJP corporator Deonar ward 144",
     "Loksatta site search (wp-json posts, search='दिनेश पांचाळ', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-145": {
@@ -1171,7 +1315,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='खैरुनिसा हुसेन', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: खैरुन्निसा / खैरनुसा"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-146": {
@@ -1218,7 +1362,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='समृद्धी काटे', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: समृद्धी काते"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-147": {
@@ -1240,7 +1384,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Pragya Sadaphule Shiv Sena corporator ward 147 RCF Colony Chembur",
     "Loksatta site search (wp-json posts, search='प्रज्ञा सदाफुले', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-148": {
@@ -1286,7 +1430,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Anjali Naik Shiv Sena corporator Chembur ward 148 standing committee",
     "Loksatta site search (wp-json posts, search='अंजली नाईक', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-149": {
@@ -1307,7 +1451,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='सुषम सावंत', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-150": {
@@ -1315,7 +1459,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='वैशाली शेंडकर', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-151": {
@@ -1324,7 +1468,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='काशिश फुलवारिया', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: कशिश फुलवारिया"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-152": {
@@ -1357,7 +1501,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='आशा मराठे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-153": {
@@ -1414,7 +1558,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='मीनाक्षी पाटणकर', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-154": {
@@ -1435,7 +1579,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='महादेव शिवगण', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-155": {
@@ -1456,7 +1600,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='स्नेहल शिवकर', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-156": {
@@ -1464,7 +1608,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='अश्विनी मातेकर', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-157": {
@@ -1486,7 +1630,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "(FPJ Mhaske articles surfaced in earlier queries)",
     "Loksatta site search (wp-json posts, search='सरिता म्हस्के', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-158": {
@@ -1494,7 +1638,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='चित्रा सांगळे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-159": {
@@ -1502,7 +1646,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='प्रकाश मोरे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-160": {
@@ -1523,7 +1667,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='किरण लांडगे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-161": {
@@ -1557,7 +1701,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='विजयेंद्र शिंदे', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: विजेंद्र शिंदे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-162": {
@@ -1566,7 +1710,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search (wp-json posts, search='अमीर खान', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: आमिर खान"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-163": {
@@ -1574,7 +1718,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='शैला लांडे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-164": {
@@ -1602,12 +1746,36 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-17",
+     "category": "Raised an issue",
+     "what": "As Public Health Committee chairman, moved a notice of motion in the BMC House proposing a WhatsApp office and a monitoring cell to tackle medicine shortages in civic hospitals.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-plans-whatsapp-office-to-address-medicine-shortages-in-civic-hospitals-4-hospitals-to-get-3-tesla-mri-machines",
+      "title": "BMC Plans WhatsApp Office To Address Medicine Shortages In Civic Hospitals; 4 Hospitals To Get 3-Tesla MRI",
+      "date": "2026-11-17",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-26",
+     "category": "Raised an issue",
+     "what": "With Market and Gardens Committee chairperson Hetal Gala, carried out a joint inspection of Kurla's Pramod Mahajan Garden after the assault on a couple there, which found garbage, encroachments and broken fencing; he pointed out that children were entering through a damaged section of the protective fencing.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-kurlas-pramod-mahajan-garden-inspection-reveals-civic-neglect-bmc-moves-to-blacklist-contractor",
+      "title": "Kurla Garden Where Couple Was Assaulted Comes Under Inspection; Garbage, Encroachment, Broken Fencing Found",
+      "date": "2026-11-26",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "Loksatta site search (wp-json posts, search='हरीश भांदिर्गे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-165": {
@@ -1659,13 +1827,73 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-22",
+     "category": "Raised an issue",
+     "what": "As Congress group leader, visited Versova's Nana Nani Park after 44 trees were felled, met protesting residents and said he would raise the issue at the Standing Committee; questioned the Coastal Road alignment.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/44-trees-felled-at-versovas-nana-nani-park-in-a-week-congress-leader-ashraf-azmi-questions-coastal-road-alignment",
+      "title": "44 Trees Felled At Versova’s Nana Nani Park In A Week, Congress Leader Ashraf Azmi Questions Coastal Road",
+      "date": "2026-11-22",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-25",
+     "category": "Raised an issue",
+     "what": "With Shiv Sena (UBT) corporator Ankit Prabhu, wrote to Municipal Commissioner Ashwini Bhide seeking financial penalties, withholding of further payments and blacklisting of suppliers in the Rs 37 crore digital classroom project, whose panels were reported to lack educational content. The BMC has ordered a vigilance probe into the project.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-orders-vigilance-probe-into-37-crore-digital-classroom-project-over-missing-educational-content-mumbai-news",
+      "title": "Mumbai: BMC Orders Vigilance Probe Into ₹37 Crore Digital Classroom Project Over Missing Educational Content",
+      "date": "2026-11-25",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-27",
+     "category": "Raised an issue",
+     "what": "Opposed a proposal to lease a 750 sq m Worli waterfront plot to Raymond for a jetty-helipad at Rs 1 lakh a month, asking that it be developed as a public Water Metro terminal.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-congress-opposes-raymonds-worli-jetty-helipad-plan-demands-water-metro-terminal",
+      "title": "Mumbai: Congress Opposes Raymond’s Worli Jetty Helipad Plan, Demands Water Metro Terminal",
+      "date": "2026-11-27",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee debate on the Rs 9,500 crore green bond plan, questioned the BMC's environmental commitment given tree loss linked to the Gargai Dam and Coastal Road projects.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmcs-9500-crore-green-bond-plan-gets-standing-committee-nod-amid-opposition-over-tree-felling",
+      "title": "Mumbai: BMC’s ₹9,500-Crore Green Bond Plan Gets Standing Committee Nod Amid Opposition Over Tree Felling",
+      "date": "2026-12-09",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-24",
+     "category": "Raised an issue",
+     "what": "As Congress group leader, wrote to Municipal Commissioner Ashwini Bhide demanding a white paper on the BMC's fixed deposits and asking where Rs 30,000 crore of interest had gone; Pudhari reported the deposits fell from Rs 91,690 crore in 2021 to Rs 79,873 crore in October 2026.",
+     "source": {
+      "url": "https://pudhari.news/maharashtra/mumbai/mumbai-bmc-fixed-deposits-decline-2021-to-2026-sb97",
+      "title": "मुंबई महापालिकेच्या ठेवी ११ हजार कोटींनी घटल्या, भाजपची सत्ता येताच तिजोरीला गळती; काॅंग्रेसचा आरोप (Pudhari)",
+      "date": "2026-11-24",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "Loksatta site search (wp-json posts, search='अश्रफ आझमी', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: अशरफ आजमी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-166": {
@@ -1686,16 +1914,29 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='मीनल तुर्डे', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-167": {
-   "record": [],
+   "record": [
+    {
+     "date": "2026-11-18",
+     "category": "Raised an issue",
+     "what": "Moved a Notice of Motion seeking a ward-wise digital survey and online registration of all public toilets in Mumbai, with a digital monitoring system for inspections and repairs.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-public-toilets-may-get-digital-mapping-qr-codes-for-complaints-under-bmc-proposal",
+      "title": "Mumbai Public Toilets May Get Digital Mapping, QR Codes For Complaints Under BMC Proposal",
+      "date": "2026-11-18",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    }
+   ],
    "searched": [
     "Loksatta site search (wp-json posts, search='समन आझमी', 2016-06 onward), results filtered for corporator/ward context",
     "Loksatta site search: सामन आजमी / समन आझमी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-168": {
@@ -1747,12 +1988,60 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-22",
+     "category": "Raised an issue",
+     "what": "Flagged a Rs 800 increase in the selected contractor's rates for Deonar dumping ground high-mast lights since 2023, against Rs 100-200 by rival bidders, and demanded an inquiry.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-corporators-question-deonar-dumping-grounds-mobile-high-mast-lights-flag-800-hike-in-contractor-rates",
+      "title": "BMC Corporators Question Deonar Dumping Ground’s Mobile High-Mast Lights, Flag ₹800 Hike In Contractor",
+      "date": "2026-11-22",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-29",
+     "category": "Raised an issue",
+     "what": "Moved a proposal for a special committee to carry out regular and surprise inspections of PPP-run health facilities to check free and subsidised treatment commitments.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-to-monitor-ppp-hospitals-over-free-treatment-commitments-surprise-inspections-proposed",
+      "title": "BMC To Monitor PPP Hospitals Over Free Treatment Commitments; Surprise Inspections Proposed",
+      "date": "2026-11-29",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee, flagged the condition of six Coastal Road bio-toilets and raised concerns over the tendering for their Rs 2.32 crore annual upkeep; the proposal was sent back.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-bmcs-232-crore-annual-upkeep-plan-for-6-bio-toilets-sent-back-after-corporators-object",
+      "title": "Mumbai Coastal Road: BMCs ₹2.32 Crore Annual Upkeep Plan For 6 Bio-Toilets Sent Back After Corporators",
+      "date": "2026-12-04",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-03",
+     "category": "Raised an issue",
+     "what": "Questioned gaps in the proposal, the repeated extensions (this was the fourth) and the details of added work in a proposal that raised the cost of water-leak and pipeline repair works from Rs 24 crore to Rs 27 crore; the committee filed the proposal for re-examination.",
+     "source": {
+      "url": "https://pudhari.news/maharashtra/mumbai/mumbai-water-pipeline-repair-cost-increased-from-24-crore-to-27-crore-sb97",
+      "title": "मुंबईतील जलवाहिनी दुरुस्तीचा खर्च २७ कोटींवर; वाढीव निधीवरून समितीत खडाजंगी (Pudhari)",
+      "date": "2026-12-03",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "Loksatta site search (wp-json posts, search='सईदा खान', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-169": {
@@ -1773,7 +2062,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='प्रवीणा मोरजकर', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-170": {
@@ -1794,7 +2083,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='बुशरा मलिक', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-171": {
@@ -1802,7 +2091,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "Loksatta site search (wp-json posts, search='राणी येरुणकर', 2016-06 onward), results filtered for corporator/ward context"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-1": {
@@ -1837,7 +2126,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: नगरसेविका रेखा यादव दहिसर प्रभाग १",
     "loksatta site search: रेखा यादव"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-2": {
@@ -1896,7 +2185,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: तेजस्वी घोसाळकर नगरसेविका दहिसर",
     "loksatta site search: तेजस्वी घोसाळकर; घोसाळकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-3": {
@@ -1924,6 +2213,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-03",
+     "category": "Raised an issue",
+     "what": "In a BMC committee, questioned lapses, repeated extensions (this was the fourth) and the cost of extra work on a water-pipeline repair proposal whose cost had risen from Rs 24 crore to Rs 27 crore. The proposal was not approved; it was filed for re-examination.",
+     "source": {
+      "url": "https://pudhari.news/maharashtra/mumbai/mumbai-water-pipeline-repair-cost-increased-from-24-crore-to-27-crore-sb97",
+      "title": "Mumbai water pipeline repair cost: मुंबईतील जलवाहिनी दुरुस्तीचा खर्च २७ कोटींवर; वाढीव निधीवरून समितीत खडाजंगी",
+      "date": "2026-12-03",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -1931,7 +2232,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: प्रकाश दरेकर नगरसेवक दहिसर",
     "loksatta site search: प्रकाश दरेकर; दरेकर नगरसेवक"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-4": {
@@ -1954,7 +2255,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: नगरसेवक मंगेश पांगारे दहिसर",
     "loksatta site search: मंगेश पांगारे; पांगरे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-5": {
@@ -2036,7 +2337,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: Sanjay Ghadi corporator Dahisar ward 5",
     "loksatta site search: संजय घाडी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-6": {
@@ -2076,6 +2377,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "Work for the area",
+     "what": "As chairperson of the BMC Law Committee, directed officials to extend the drive against illegal handcarts, earlier run in Dahisar and Borivali, across Mumbai from 6 December.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-to-launch-citywide-crackdown-on-illegal-handcarts-from-december-6-seized-carts-to-be-crushed-in-january",
+      "title": "Mumbai: BMC To Launch Citywide Crackdown On Illegal Handcarts From December 6; Seized Carts To Be Crushed In January",
+      "date": "2026-12-01",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -2083,7 +2396,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: नगरसेविका दीक्षा कारकर दहिसर विधी समिती",
     "loksatta site search: दीक्षा कारकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-7": {
@@ -2159,13 +2472,73 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-21",
+     "category": "Raised an issue",
+     "what": "As Leader of the House, alleged in the Standing Committee that contractors' bills were being cleared without adequate verification that the sanctioned work had been completed.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-standing-committee-chairman-prabhakar-shinde-alleges-contractors-paid-before-execution-of-works-sparks-heated-debate",
+      "title": "BMC Standing Committee Chairman Prabhakar Shinde Alleges Contractors Paid Before Execution Of Works, Sparks Heated Debate",
+      "date": "2026-11-21",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-26",
+     "category": "Raised an issue",
+     "what": "Raised alleged mangrove destruction and creek-land reclamation in the Borivali-Gorai and Dahisar belt at the Standing Committee, sought a probe and a 10-year satellite-imagery audit, and said he would approach court if the administration did not act.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-leader-of-house-ganesh-khankar-warns-of-environmental-disaster-over-alleged-mangrove-destruction-in-gorai-dahisar",
+      "title": "Mumbai: BMC Leader Of House Ganesh Khankar Warns Of Environmental Disaster Over Alleged Mangrove Destruction In Gorai, Dahisar",
+      "date": "2026-11-26",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-27",
+     "category": "Raised an issue",
+     "what": "At the Tree Authority, sought accountability for Rs 90 lakh the BMC allocated for compensatory plantation in Beed district, asking how many trees were planted and survived, and demanded a site inspection by committee members.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbais-green-politics-bjp-questions-survival-of-compensatory-plantations-under-shiv-senas-civic-rule",
+      "title": "Mumbai's Green Politics: BJP Questions Survival Of Compensatory Plantations Under Shiv Sena's Civic Rule",
+      "date": "2026-11-27",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "Raised an issue",
+     "what": "In the general body debate on open spaces, demanded that all BMC-owned playgrounds and open spaces stay under direct civic control and proposed about 100 international-standard playgrounds, two to three per administrative ward.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-mayor-ritu-tawde-gives-bmc-60-day-deadline-to-frame-new-open-spaces-policy-after-over-a-decade-of-delay",
+      "title": "Mumbai Mayor Ritu Tawde Gives BMC 60-Day Deadline To Frame New Open Spaces Policy After Over A Decade Of Delay",
+      "date": "2026-12-01",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "Politics",
+     "what": "Defended the Rs 9,500-crore green bond plan in the Standing Committee, saying tree felling was an unavoidable consequence of infrastructure development.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmcs-9500-crore-green-bond-plan-gets-standing-committee-nod-amid-opposition-over-tree-felling",
+      "title": "Mumbai: BMC’s ₹9,500-Crore Green Bond Plan Gets Standing Committee Nod Amid Opposition Over Tree Felling",
+      "date": "2026-12-09",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "web: Ganesh Khankar BMC group leader corporator demand OR raised OR protest 2026",
     "loksatta site search: गणेश खणकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-8": {
@@ -2175,7 +2548,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: नगरसेविका योगिता पाटील बोरिवली मंडपेश्वर",
     "loksatta site search: योगिता पाटील"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-9": {
@@ -2197,7 +2570,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: Shivanand Shetty corporator ward 9 Borivali BJP",
     "loksatta site search: शिवानंद शेट्टी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-10": {
@@ -2219,7 +2592,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: Jitendra Patel corporator ward 10 Borivali BJP Govind Nagar",
     "loksatta site search: जितेंद्र पटेल नगरसेवक"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-11": {
@@ -2229,7 +2602,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: अदिती खुरसंगे नगरसेविका मागाठाणे",
     "loksatta site search: खुरसंगे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-12": {
@@ -2239,7 +2612,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: सारिका झोरे नगरसेविका बोरिवली प्रभाग १२",
     "loksatta site search: सारिका झोरे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-13": {
@@ -2248,7 +2621,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: Rani Dwivedi corporator ward 13 Borivali BJP",
     "loksatta site search: राणी द्विवेदी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-14": {
@@ -2257,7 +2630,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "web: Seema Shinde corporator ward 14 Borivali Rajendra Nagar BJP",
     "loksatta site search: सीमा शिंदे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-15": {
@@ -2265,7 +2638,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: जिज्ञासा शाह; जिग्नासा"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-16": {
@@ -2273,7 +2646,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: श्वेता कोरगावकर; कोरगांवकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-17": {
@@ -2281,7 +2654,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: सांगोरे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-18": {
@@ -2338,7 +2711,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: संध्या दोशी; संध्या दोषी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-19": {
@@ -2346,7 +2719,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: कवठणकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-20": {
@@ -2379,7 +2752,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: दीपक तावडे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-21": {
@@ -2424,7 +2797,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: देहेरकर; डेहेरकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-22": {
@@ -2432,7 +2805,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: हिमांशू पारेख"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-23": {
@@ -2489,7 +2862,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: शिवकुमार झा"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-24": {
@@ -2497,7 +2870,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: स्वाती जयस्वाल; स्वाती जैस्वाल"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-25": {
@@ -2518,7 +2891,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: परुळेकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-26": {
@@ -2539,7 +2912,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: धर्मेंद्र काळे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-27": {
@@ -2547,7 +2920,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: नीलम गुरव"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-28": {
@@ -2592,7 +2965,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: अजंता यादव"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-29": {
@@ -2613,15 +2986,28 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: सचिन पाटील"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-30": {
-   "record": [],
+   "record": [
+    {
+     "date": "2026-11-18",
+     "category": "Work for the area",
+     "what": "BMC removed 27 structures for road widening near the Mathuradas Road-S.V. Road junction in Kandivali; the report says local corporator Dhaval Vora had held repeated meetings with officials and affected traders over nine months for the widening.",
+     "source": {
+      "url": "https://pudhari.news/maharashtra/mumbai/bmc-removes-27-structures-kandivali-road-widening-mathuradas-road-sv-road-junction-ab96",
+      "title": "Mumbai Road Development : कांदिवलीतील वाहतूक कोंडी फुटणार!",
+      "date": "2026-11-18",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
+    }
+   ],
    "searched": [
     "loksatta site search: धवल वोरा; धवल व्होरा"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-31": {
@@ -2629,7 +3015,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: मनीषा यादव"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-32": {
@@ -2662,7 +3048,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: गीता भंडारी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-33": {
@@ -2685,7 +3071,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: सिद्दीकी; कमरजहाँ; मोईन सिद्दीकी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-34": {
@@ -2730,7 +3116,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: हैदर; अस्लम शेख यांचे पुत्र"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-35": {
@@ -2751,7 +3137,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: योगेश वर्मा"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-36": {
@@ -2759,7 +3145,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: सिद्धार्थ शर्मा; सिद्धार्थ शर्मा नगरसेवक"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-37": {
@@ -2767,7 +3153,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: योगिता कदम"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-38": {
@@ -2788,7 +3174,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: सुरेखा परब; सुरेखा लोके"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-39": {
@@ -2796,7 +3182,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: पुष्पा कळंबे; पुष्पा कलंबे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-40": {
@@ -2817,7 +3203,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: तुळशीराम शिंदे; तुलसीराम शिंदे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-41": {
@@ -2850,7 +3236,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: सुहास वाडकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-42": {
@@ -2883,7 +3269,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: भरडकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-43": {
@@ -2935,12 +3321,24 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-18",
+     "category": "Raised an issue",
+     "what": "In the debate on a proposed BMC health facility in Aarey, stressed the need for prompt treatment, including for snakebite, for residents of tribal hamlets.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mbi26b39489-txt-mumbai-20261118030517",
+      "title": "आरेतील आरोग्य केंद्राचा खर्च पालिकेच्या माथी!",
+      "date": "2026-11-18",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "loksatta site search: अजित रावराणे; रावराणे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-44": {
@@ -2973,7 +3371,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: संगीता शर्मा"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-45": {
@@ -2981,7 +3379,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: संजय कांबळे"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-46": {
@@ -3026,7 +3424,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: योगिता कोळी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-47": {
@@ -3078,12 +3476,36 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-23",
+     "category": "Raised an issue",
+     "what": "Alleged that some BMC officials were undermining the Commissioner's 'Mission Pedestrian First', citing footpaths in P West ward that were re-occupied after clearance drives.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmcs-pedestrian-first-drive-faces-setback-as-hawkers-and-encroachments-return-to-footpaths",
+      "title": "Mumbai: BMC’s ‘Pedestrian First’ Drive Faces Setback As Hawkers And Encroachments Return To Footpaths",
+      "date": "2026-11-23",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee, asked how much the six Coastal Road bio-toilets were actually used and what revenue they earned, during debate on a Rs 2.33-crore one-year maintenance proposal.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/bmc-proposes-rs-2-33-crore-for-one-year-maintenance-of-six-modular-bio-toilets-installed-at-coastal-road-mvk02",
+      "title": "Mumbai News: सहा शौचालयांसाठी तब्बल २.३३ कोटी, महापालिकेच्या प्रस्तावाला विरोध",
+      "date": "2026-12-04",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "loksatta site search: तिवाना"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-48": {
@@ -3091,7 +3513,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: रफिक शेख; रफीक शेख"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-49": {
@@ -3112,7 +3534,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: संगीता कोळी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-50": {
@@ -3133,7 +3555,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: विक्रम राजपूत; राजपूत नगरसेवक"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-51": {
@@ -3166,7 +3588,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: टेंबवलकर; टेंबवळकर"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-52": {
@@ -3247,11 +3669,23 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: प्रीती साटम; प्रीती सातम; प्रिती सातम"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-53": {
    "record": [
+    {
+     "date": "2026-11-18",
+     "category": "Raised an issue",
+     "what": "In the debate on a proposed health facility in Aarey, pointed out that tribal hamlets had no hospital nearby and sought an accident department, trauma centre and snakebite treatment.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mbi26b39489-txt-mumbai-20261118030517",
+      "title": "आरेतील आरोग्य केंद्राचा खर्च पालिकेच्या माथी!",
+      "date": "2026-11-18",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
+    },
     {
      "date": "2026-06-25",
      "category": "Raised an issue",
@@ -3268,7 +3702,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: जितेंद्र वळवी; वळवी"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-54": {
@@ -3320,12 +3754,24 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-17",
+     "category": "Raised an issue",
+     "what": "Alleged that digital panels installed in about 1,300 BMC classrooms under a Rs 37-crore project lay unused for lack of educational e-content, and sought a high-level inquiry, penalties on suppliers and the withholding of remaining payments. With Congress group leader Ashraf Azmi he later also sought blacklisting of the suppliers. FPJ, citing The Times of India, reported on 25 Nov that the BMC had sent the project files to its vigilance department.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mbi26b39463-txt-mumbai-20261117021805",
+      "title": "पालिकेच्या डिजिटल शिक्षणाचा फज्जा!",
+      "date": "2026-11-17",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
     "loksatta site search: अंकित प्रभू"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-55": {
@@ -3358,7 +3804,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: हर्ष पटेल"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-56": {
@@ -3391,7 +3837,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: लक्ष्मी भाटिया"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-57": {
@@ -3424,7 +3870,7 @@ window.PUBLIC_WORKS_RECORDS = {
    "searched": [
     "loksatta site search: श्रीकला पिल्ले; श्रीकला पिल्लई; श्रीकला"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-58": {
@@ -3473,7 +3919,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-59": {
@@ -3561,6 +4007,42 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-22",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee debate on hired mobile high-mast lights at Deonar dumping ground, said the BMC should buy its own vehicles instead of repeatedly hiring them.",
+     "source": {
+      "url": "https://pudhari.news/maharashtra/mumbai/deonar-dumping-ground-mobile-high-mast-lights-contract-controversy-sb97",
+      "title": "Deonar Dumping Ground Lighting: देवनार डम्पिंग ग्राऊंडच्या दिव्यांवर तब्बल १२ कोटी रुपयांची उधळपट्टी",
+      "date": "2026-11-22",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-27",
+     "category": "Raised an issue",
+     "what": "With Ramakant Rahate, asked in the Standing Committee why the Mazgaon textile museum proposal had been pending for 17 years and why the BMC should pay the metro cess.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/mumbai-mazgaon-textile-museum-approval-bmc-standing-committee-metro-cess-mill-workers-rehabilitation-housing-demand-jsw-csr-news-today-marathi-2026-vsw03",
+      "title": "Mumbai Textile Museum Mazgaon : गिरणी कामगारांच्या घरांचा अन् मुलांच्या नोकऱ्यांचा प्रश्न पेटला! माझगावच्या 'टेक्स्टाइल म्युझियम'ला स्थायी समितीची मंजुरी",
+      "date": "2026-11-27",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "Raised an issue",
+     "what": "Moved an amendment in the Standing Committee seeking that the Rs 9,500-crore green bond proposal be referred back for a special meeting, arguing the borrowing would create an indirect liability, and sought the Mayor or committee chairman on the oversight panel.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmcs-9500-crore-green-bond-plan-gets-standing-committee-nod-amid-opposition-over-tree-felling",
+      "title": "Mumbai: BMC’s ₹9,500-Crore Green Bond Plan Gets Standing Committee Nod Amid Opposition Over Tree Felling",
+      "date": "2026-12-09",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -3572,7 +4054,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-60": {
@@ -3598,7 +4080,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-61": {
@@ -3611,7 +4093,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-62": {
@@ -3638,7 +4120,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-63": {
@@ -3663,7 +4145,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-64": {
@@ -3677,7 +4159,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-65": {
@@ -3692,7 +4174,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-66": {
@@ -3755,7 +4237,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-67": {
@@ -3780,7 +4262,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-68": {
@@ -3841,7 +4323,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-69": {
@@ -3867,7 +4349,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-70": {
@@ -3905,7 +4387,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-71": {
@@ -3931,7 +4413,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-72": {
@@ -3943,7 +4425,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-73": {
@@ -3980,7 +4462,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-74": {
@@ -3994,7 +4476,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-75": {
@@ -4067,7 +4549,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-76": {
@@ -4092,7 +4574,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-77": {
@@ -4104,7 +4586,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-78": {
@@ -4118,7 +4600,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-79": {
@@ -4132,7 +4614,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-80": {
@@ -4157,7 +4639,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-81": {
@@ -4196,7 +4678,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-82": {
@@ -4209,7 +4691,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-83": {
@@ -4234,7 +4716,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-84": {
@@ -4246,7 +4728,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-85": {
@@ -4258,7 +4740,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-86": {
@@ -4298,6 +4780,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Raised an issue",
+     "what": "Gave Bharat Tin Works in Marol a 10-day ultimatum and a formal notice to shut by 7 December over residents' complaints of fumes affecting Vasant Oasis and nearby societies, warning of a 'Shiv Sena-style' dharna from 8 December. FPJ notes the allegations were not independently established; the company cited a valid MPCB consent and emission reports.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-shiv-sena-style-protest-if-marol-tin-factory-fails-to-shut-by-dec-7-warns-shinde-sena-corporator-over-toxic-fumes-nearly-5000-lives-affected-mumbai-news",
+      "title": "'Shiv Sena Style' Protest If Marol Tin Factory Fails To Shut By Dec 7, Warns Corporator Over Toxic Fumes Affecting Vasant Oasis, Neighbouring Societies",
+      "date": "2026-11-30",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -4307,7 +4801,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-87": {
@@ -4344,7 +4838,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-88": {
@@ -4356,7 +4850,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-89": {
@@ -4369,7 +4863,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-90": {
@@ -4469,6 +4963,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee debate on the Rs 2.33-crore maintenance of six Coastal Road bio-toilets, asked why simple toilets were not built instead of modern ones.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/bmc-proposes-rs-2-33-crore-for-one-year-maintenance-of-six-modular-bio-toilets-installed-at-coastal-road-mvk02",
+      "title": "Mumbai News: सहा शौचालयांसाठी तब्बल २.३३ कोटी, महापालिकेच्या प्रस्तावाला विरोध",
+      "date": "2026-12-04",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -4479,7 +4985,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-91": {
@@ -4516,7 +5022,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-92": {
@@ -4529,7 +5035,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-93": {
@@ -4566,7 +5072,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-94": {
@@ -4580,7 +5086,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-95": {
@@ -4604,7 +5110,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-96": {
@@ -4629,7 +5135,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-97": {
@@ -4669,6 +5175,30 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-23",
+     "category": "Raised an issue",
+     "what": "After an assault on a couple in a Kurla garden, as chairperson of the Markets and Gardens Committee criticised delay in garden security, saying her March 2026 letter seeking CCTV in all gardens had not been acted on.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-kurla-garden-assault-bmc-plans-cctv-surveillance-across-public-gardens-amid-2379-vacant-security-guard-posts",
+      "title": "Kurla Garden Assault: BMC Plans CCTV Surveillance Across Public Gardens Amid 2,379 Vacant Security Guard Posts",
+      "date": "2026-11-23",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-26",
+     "category": "Work for the area",
+     "what": "Inspected Kurla's Pramod Mahajan Garden with Health Committee chairman Harish Bhandirge after the assault and directed the process to permanently blacklist the maintenance contractor.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-kurlas-pramod-mahajan-garden-inspection-reveals-civic-neglect-bmc-moves-to-blacklist-contractor",
+      "title": "Kurla Garden Where Couple Was Assaulted Comes Under Inspection; Garbage, Encroachment, Broken Fencing Found",
+      "date": "2026-11-26",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -4677,7 +5207,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-98": {
@@ -4725,7 +5255,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-99": {
@@ -4762,7 +5292,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-100": {
@@ -4822,7 +5352,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-101": {
@@ -4834,7 +5364,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-102": {
@@ -4870,7 +5400,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-103": {
@@ -4882,7 +5412,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-104": {
@@ -4934,6 +5464,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-18",
+     "category": "Raised an issue",
+     "what": "In the debate on a proposed health facility in Aarey, demanded that a maternity home be started there.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mbi26b39489-txt-mumbai-20261118030517",
+      "title": "आरेतील आरोग्य केंद्राचा खर्च पालिकेच्या माथी!",
+      "date": "2026-11-18",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -4942,7 +5484,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-105": {
@@ -4953,7 +5495,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-106": {
@@ -5005,6 +5547,54 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "mr"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-21",
+     "category": "Raised an issue",
+     "what": "As Standing Committee chairman, alleged that contractors were paid before works were executed, while proposals of Rs 5 lakh to Rs 75 lakh were tabled only for information.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-standing-committee-chairman-prabhakar-shinde-alleges-contractors-paid-before-execution-of-works-sparks-heated-debate",
+      "title": "BMC Standing Committee Chairman Prabhakar Shinde Alleges Contractors Paid Before Execution Of Works, Sparks Heated Debate",
+      "date": "2026-11-21",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-26",
+     "category": "Controversy",
+     "what": "FPJ reported that the Worli jetty helipad operator proposal (Raymond Ltd), circulated the previous night as a last-minute item, was cleared by him as chairman before the opposition could raise questions.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-approves-raymond-ltd-as-operator-for-15-year-worli-jetty-helipad-project",
+      "title": "Mumbai: BMC Approves Raymond Ltd As Operator For 15-Year Worli Jetty Helipad Project",
+      "date": "2026-11-26",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "Raised an issue",
+     "what": "Sent the Rs 2.32-crore annual maintenance proposal for six Coastal Road bio-toilets back to the administration after objections, seeking detailed information.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-bmcs-232-crore-annual-upkeep-plan-for-6-bio-toilets-sent-back-after-corporators-object",
+      "title": "Mumbai Coastal Road: BMC's ₹2.32 Crore Annual Upkeep Plan For 6 Bio-Toilets Sent Back After Corporators Object",
+      "date": "2026-12-04",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-10",
+     "category": "Raised an issue",
+     "what": "Directed the administration to impose heavy penalties on builders repeatedly violating dust-control norms, as the Standing Committee cleared an Rs 8-crore road-washing plan.",
+     "source": {
+      "url": "https://www.mumbailive.com/en/civic/mumbai-bmc-standing-committee-clears-8-crore-road-washing-plan-demands-crackdown-on-dust-violating-construction-sites-95272",
+      "title": "\"It Is Not Enough to Fight Mumbai Dust Pollution,\" Corporators Tell BMC As Standing Committee Clears ₹8-Crore Road-Washing Plan",
+      "date": "2026-12-10",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -5013,7 +5603,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-107": {
@@ -5074,7 +5664,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-108": {
@@ -5098,7 +5688,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-109": {
@@ -5135,7 +5725,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-110": {
@@ -5159,7 +5749,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-111": {
@@ -5195,7 +5785,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-112": {
@@ -5231,7 +5821,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-113": {
@@ -5291,7 +5881,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-114": {
@@ -5354,7 +5944,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "shared web: BMC ward committee chairperson elected K West K East H East H West P South March 2026",
     "shared fetch: FPJ committee, ward-committee, youngest/oldest/educated corporators, election-petition and disqualification articles"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-172": {
@@ -5425,7 +6015,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: राजश्री शिरवाडकर / शिरवाडकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-173": {
@@ -5460,7 +6050,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: शिल्पा केळुसकर / केळुसकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-174": {
@@ -5483,7 +6073,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: साक्षी कनोजिया / कनोजिया",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-175": {
@@ -5518,7 +6108,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: मानसी सातमकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-176": {
@@ -5541,7 +6131,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: रेखा यादव धारावी",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-177": {
@@ -5564,7 +6154,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: कल्पेशा कोठारी / कल्पेशा",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-178": {
@@ -5616,6 +6206,30 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "Raised an issue",
+     "what": "As Shiv Sena group leader, suggested CSR funding for the upkeep of six Coastal Road bio-toilets instead of the Rs 2.32 crore municipal proposal.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-bmcs-232-crore-annual-upkeep-plan-for-6-bio-toilets-sent-back-after-corporators-object",
+      "title": "Mumbai Coastal Road: BMCs ₹2.32 Crore Annual Upkeep Plan For 6 Bio-Toilets Sent Back After Corporators",
+      "date": "2026-12-04",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "Politics",
+     "what": "Opposed a mandatory 100-mark Marathi test for corporators, arguing that love for Marathi could not be measured in marks.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-corporators-resist-mandatory-100-mark-marathi-test-congress-offers-to-take-examination",
+      "title": "Mumbai: BMC Corporators Resist Mandatory 100-Mark Marathi Test; Congress Offers To Take Examination",
+      "date": "2026-12-04",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -5623,7 +6237,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: अमेय घोले",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-179": {
@@ -5660,7 +6274,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: आयशा वनू / आयशा वनू काँग्रेस",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-180": {
@@ -5700,6 +6314,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "Work for the area",
+     "what": "As BEST Committee chairperson, confirmed BEST's planned safety measures for wet-lease bus drivers, including mandatory breathalyser tests, police verification and surprise checks, and warned that contractors failing to follow them could face legal and penal action.",
+     "source": {
+      "url": "https://www.mumbailive.com/en/civic/best-tightens-safety-rules-for-bus-drivers-after-accidents-95222",
+      "title": "BEST's Zero Accident Push: Mandatory Breathalyser Tests, Police Verifications, Surprise Checks for Bus Drivers",
+      "date": "2026-12-04",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -5707,7 +6333,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: तृष्णा विश्वासराव",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-181": {
@@ -5730,7 +6356,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: अनिल कदम / अनिल कदम शिवसेना",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-182": {
@@ -5789,7 +6415,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: मिलिंद वैद्य",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-183": {
@@ -5824,7 +6450,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: आशा काळे",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-184": {
@@ -5847,7 +6473,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: बब्बू खान / सजिदाबी",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-185": {
@@ -5906,7 +6532,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: टी.एम. जगदीश / जगदीश धारावी",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-186": {
@@ -5929,7 +6555,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: अर्चना शिंदे",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-187": {
@@ -5969,6 +6595,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "Raised an issue",
+     "what": "Moved a Notice of Motion demanding a citywide security overhaul for civic gardens, beaches and other public places, including trained guards, regular patrolling and coordination with Mumbai Police.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-plans-cctv-surveillance-in-5-gardens-after-kurlas-pramod-mahajan-garden-assault-2379-security-posts-vacant",
+      "title": "Mumbai: BMC Plans CCTV Surveillance In 5 Gardens After Kurlas Pramod Mahajan Garden Assault; 2,379 Security",
+      "date": "2026-12-08",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -5976,7 +6614,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: जोसेफ कोळी",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-188": {
@@ -6011,7 +6649,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: भास्कर शेट्टी",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-189": {
@@ -6034,7 +6672,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: हर्षला मोरे / हर्षला",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-190": {
@@ -6081,7 +6719,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: शितल गंभीर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-191": {
@@ -6140,7 +6778,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: विशाखा राऊत",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-192": {
@@ -6192,6 +6830,42 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-22",
+     "category": "Raised an issue",
+     "what": "Questioned the need for mobile high-mast lights at the Deonar dumping ground and sought a deadline for completing biomining.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-corporators-question-deonar-dumping-grounds-mobile-high-mast-lights-flag-800-hike-in-contractor-rates",
+      "title": "BMC Corporators Question Deonar Dumping Ground’s Mobile High-Mast Lights, Flag ₹800 Hike In Contractor",
+      "date": "2026-11-22",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-28",
+     "category": "Raised an issue",
+     "what": "As G North ward committee chairperson, said open spaces for residents should not be sacrificed for a planned 124-vehicle underground parking facility beneath Prabhadevi Maidan.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/bmc-plans-124-vehicle-underground-parking-facility-beneath-prabhadevi-maidan-residents-raise-concerns-over-prolonged-construction",
+      "title": "BMC Plans 124-Vehicle Underground Parking Facility Beneath Prabhadevi Maidan, Residents Raise Concerns Over",
+      "date": "2026-11-28",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee debate on the road-washing plan, called for shutting construction sites that are major sources of dust pollution and warned about summer water shortages.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-standing-committee-clears-8-crore-road-washing-plan-demands-crackdown-on-dust-violating-construction-sites",
+      "title": "Mumbai: BMC Standing Committee Clears ₹8-Crore Road-Washing Plan, Demands Crackdown On Dust-Violating",
+      "date": "2026-12-09",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -6199,7 +6873,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: यशवंत किल्लेदार",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-193": {
@@ -6234,7 +6908,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: हेमांगी वरळीकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-194": {
@@ -6269,7 +6943,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: निशिकांत शिंदे",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-195": {
@@ -6292,7 +6966,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: विजय बाणगे / विजय भणगे",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-196": {
@@ -6339,7 +7013,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: पद्मजा चेंबूरकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-197": {
@@ -6362,7 +7036,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: वनिता नरवणकर / नरवणकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-198": {
@@ -6385,7 +7059,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: खाड्ये",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-199": {
@@ -6485,6 +7159,42 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-17",
+     "category": "Raised an issue",
+     "what": "As Leader of the Opposition, questioned the plan to deploy 213 water tankers to wash roads while Mumbai faces a water shortage.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mbi26b39442-txt-mumbai-today-20261117122631",
+      "title": "रस्ते धुण्यासाठी २१३ टँकर!",
+      "date": "2026-11-17",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Raised an issue",
+     "what": "Wrote to Municipal Commissioner Ashwini Bhide seeking an inquiry into an activist's complaint that one contractor was given 59 works in the BMC's E ward between May and August 2026; the officer named in the complaint denied the allegations.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/bmc-59-works-to-single-contractor-kishori-pednekar-letter-to-commissioner-demands-high-level-inquiry-mvk02",
+      "title": "एकाच कंत्राटदाराला ५९ कामे, पेडणेकर यांचे आयुक्तांना पत्र; उच्चस्तरीय चौकशीची मागणी",
+      "date": "2026-11-30",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "Raised an issue",
+     "what": "At a review meeting on Mahaparinirvan Diwas arrangements at Chaityabhoomi, demanded increased funding and adequate provision in the BMC budget.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-promises-enhanced-facilities-at-chaityabhoomi-in-dadar-ahead-of-mahaparinirvan-diwas-2026",
+      "title": "Mumbai: BMC Promises Enhanced Facilities At Chaityabhoomi In Dadar Ahead Of Mahaparinirvan Diwas 2026",
+      "date": "2026-12-01",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -6492,7 +7202,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: (Loksatta items reached via अमेय घोले / श्रद्धा जाधव searches)",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-200": {
@@ -6515,7 +7225,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: उर्मिला पांचाळ / पांचाळ",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-201": {
@@ -6574,7 +7284,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: इरम सिद्दीकी",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-202": {
@@ -6626,6 +7336,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee debate on the Rs 9,500 crore green bond plan, asked how the BMC planned to repay the proposed debt.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmcs-9500-crore-green-bond-plan-gets-standing-committee-nod-amid-opposition-over-tree-felling",
+      "title": "Mumbai: BMC’s ₹9,500-Crore Green Bond Plan Gets Standing Committee Nod Amid Opposition Over Tree Felling",
+      "date": "2026-12-09",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -6633,7 +7355,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: श्रद्धा जाधव",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-203": {
@@ -6656,7 +7378,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: श्रद्धा पेडणेकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-204": {
@@ -6691,7 +7413,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: किरण तावडे / किरण तावडे लालबाग",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-205": {
@@ -6714,11 +7436,23 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: सुप्रिया दळवी / दळवी मनसे",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-206": {
    "record": [
+    {
+     "date": "2026-11-18",
+     "category": "Raised an issue",
+     "what": "In the Improvement Committee, on a proposal for the BMC to bear the full cost of a health centre at Aarey, criticised the state government's health system as ineffective and moved an amendment asking that the state bear 50% of the cost; the ruling side rejected the demand by majority.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mbi26b39489-txt-mumbai-20261118030517",
+      "title": "आरेतील आरोग्य केंद्राचा खर्च पालिकेच्या माथी!",
+      "date": "2026-11-18",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
+    },
     {
      "date": "2026-01-16",
      "category": "Politics",
@@ -6749,7 +7483,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: सचिन पडवळ",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-207": {
@@ -6796,7 +7530,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: रोहिदास लोखंडे / लोखंडे भाजप",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-208": {
@@ -6824,6 +7558,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-27",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee, asked why the Mazgaon textile museum proposal had been stalled for 17 years and why the BMC should pay the metro cess for it.",
+     "source": {
+      "url": "https://www.esakal.com/mumbai/mumbai-mazgaon-textile-museum-approval-bmc-standing-committee-metro-cess-mill-workers-rehabilitation-housing-demand-jsw-csr-news-today-marathi-2026-vsw03",
+      "title": "Mumbai Mazgaon Textile Museum Approval Mill Workers Rehabilitation News",
+      "date": "2026-11-27",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -6831,7 +7577,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: रमाकांत रहाटे",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-209": {
@@ -6907,6 +7653,18 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "Raised an issue",
+     "what": "In the Standing Committee debate on road washing, asked why construction sites causing dust pollution were not shut for 15 days and demanded mandatory use of treated sewage water at all sites.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-standing-committee-clears-8-crore-road-washing-plan-demands-crackdown-on-dust-violating-construction-sites",
+      "title": "Mumbai: BMC Standing Committee Clears ₹8-Crore Road-Washing Plan, Demands Crackdown On Dust-Violating",
+      "date": "2026-12-09",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -6914,7 +7672,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: यामिनी जाधव (via श्रद्धा जाधव / पद्मजा चेंबूरकर searches)",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-210": {
@@ -6937,7 +7695,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: सोनम जामसूतकर / जामसूतकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-211": {
@@ -6972,7 +7730,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: वकार खान",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-212": {
@@ -7019,7 +7777,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: अमरीन",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-213": {
@@ -7042,7 +7800,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: नसीमा जुनेजा",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-214": {
@@ -7079,7 +7837,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: अजय पाटील",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-215": {
@@ -7102,7 +7860,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: संतोष ढाले",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-216": {
@@ -7125,7 +7883,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: राजेश्री भाटणकर / भाटणकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-217": {
@@ -7148,7 +7906,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: गौरांग झवेरी / झवेरी",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": "Searched with fewer sources than most corporators."
   },
   "cor-218": {
@@ -7183,7 +7941,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: स्नेहल तेंडुलकर / तेंडुलकर नगरसेविका",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-219": {
@@ -7206,7 +7964,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: सन्नी सानप / सानप",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-220": {
@@ -7229,7 +7987,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: संपदा मयेकर / मयेकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-221": {
@@ -7264,7 +8022,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: आकाश पुरोहित",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-222": {
@@ -7299,7 +8057,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: रिटा मकवाना / मकवाना",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-223": {
@@ -7346,7 +8104,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: ज्ञानराज निकम",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-224": {
@@ -7370,7 +8128,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: रुक्साना",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-225": {
@@ -7405,7 +8163,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: हर्षिता नार्वेकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-226": {
@@ -7469,6 +8227,42 @@ window.PUBLIC_WORKS_RECORDS = {
       "language": "en"
      },
      "verified": "2026-11-17"
+    },
+    {
+     "date": "2026-11-18",
+     "category": "Work for the area",
+     "what": "The BMC gave in-principle approval to a Rs 24 crore underground toilet-cum-art gallery at Kala Ghoda after he had sought removal of the toilet structure opposite Lion Gate, Colaba, to free the footpath.",
+     "source": {
+      "url": "https://www.mumbailive.com/en/civic/bmc-plans-first-ever-underground-toilet-cum-art-gallery-to-ease-congestion-pedestrian-space-to-be-restored-95062",
+      "title": "Mumbai’s First Underground Toilet-Cum-Art Gallery Planned at Kala Ghoda; BMC Approves ₹24-Crore Project",
+      "date": "2026-11-18",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-29",
+     "category": "Raised an issue",
+     "what": "Wrote to the Municipal Commissioner seeking a temporary halt to non-essential construction in A Ward and a dedicated task force as air quality worsened in Colaba and Cuffe Parade.",
+     "source": {
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bjp-corporator-makarand-narwekar-seeks-halt-on-non-essential-construction-in-colaba-cuffe-parade-amid-rising-aqi",
+      "title": "Mumbai: BJP Corporator Makarand Narwekar Seeks Halt On Non-Essential Construction In Colaba, Cuffe Parade Amid",
+      "date": "2026-11-29",
+      "language": "en"
+     },
+     "verified": "2026-12-10"
+    },
+    {
+     "date": "2026-11-18",
+     "category": "Raised an issue",
+     "what": "Opposed the Rs 8,614 crore tender for the third phase of road works, saying south Mumbai should be left out given contractor failures and stalled works since 2023, and wrote to Municipal Commissioner Ashwini Bhide asking for smaller contracts for each ward instead of one large tender.",
+     "source": {
+      "url": "https://pudhari.news/maharashtra/mumbai/mumbai-8614-crore-road-tender-1261-roads-controversy-ab96",
+      "title": "मुंबईतील रस्त्‍यांच्या ८ हजार ६१४ कोटींच्या निविदा वादात! (Pudhari)",
+      "date": "2026-11-18",
+      "language": "mr"
+     },
+     "verified": "2026-12-10"
     }
    ],
    "searched": [
@@ -7476,7 +8270,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: मकरंद नार्वेकर",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   },
   "cor-227": {
@@ -7511,7 +8305,7 @@ window.PUBLIC_WORKS_RECORDS = {
     "Loksatta site search: गौरवी",
     "shared fetch: FPJ committee/ward-committee/results round-ups, Loksatta per-ward result pages (wp-json by post id), Loksatta committee, DRP and General Body reports"
    ],
-   "verified": "2026-11-17",
+   "verified": "2026-12-10",
    "coverageNote": null
   }
  },
