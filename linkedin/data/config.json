@@ -1,0 +1,168 @@
+{
+  "$comment": "What the Energy LinkedIn Studio watches. Edit freely: add a theme or query, change countries. Run `node linkedin/tools/refresh.mjs` (or the GitHub Action) to pull fresh data.",
+  "countries": [
+    "India",
+    "World",
+    "China",
+    "United States",
+    "European Union (27)"
+  ],
+  "statsFromYear": 2000,
+  "news": {
+    "lookbackDays": 10,
+    "perThemeMax": 12,
+    "feeds": [
+      {
+        "name": "ETEnergyWorld",
+        "url": "https://energy.economictimes.indiatimes.com/rss/topstories",
+        "theme": "india-power"
+      },
+      {
+        "name": "Utility Dive",
+        "url": "https://www.utilitydive.com/feeds/news/",
+        "theme": "global"
+      },
+      {
+        "name": "Carbon Brief",
+        "url": "https://www.carbonbrief.org/feed/",
+        "theme": "carbon"
+      },
+      {
+        "name": "Mongabay-India",
+        "url": "https://india.mongabay.com/feed/",
+        "theme": "india-power"
+      },
+      {
+        "name": "pv magazine India",
+        "url": "https://www.pv-magazine-india.com/feed/",
+        "theme": "renewables"
+      }
+    ],
+    "themes": [
+      {
+        "id": "india-power",
+        "label": "India power sector",
+        "queries": [
+          "India power sector",
+          "India electricity demand peak",
+          "discom India"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "label": "Energy efficiency & BEE",
+        "queries": [
+          "BEE energy efficiency India",
+          "energy audit India mandatory",
+          "ECBC building energy code India"
+        ]
+      },
+      {
+        "id": "carbon",
+        "label": "Carbon markets, CBAM & BRSR",
+        "queries": [
+          "CCTS carbon market India",
+          "CBAM India exporters",
+          "BRSR sustainability reporting"
+        ]
+      },
+      {
+        "id": "hvac",
+        "label": "HVAC, cooling & buildings",
+        "queries": [
+          "HVAC energy efficiency",
+          "district cooling India",
+          "building automation energy savings",
+          "chiller efficiency"
+        ]
+      },
+      {
+        "id": "datacenters",
+        "label": "Data centres & AI power",
+        "queries": [
+          "data center cooling energy",
+          "data centre power demand India"
+        ]
+      },
+      {
+        "id": "renewables",
+        "label": "Solar, wind & storage",
+        "queries": [
+          "India solar capacity addition",
+          "battery energy storage India",
+          "green hydrogen India"
+        ]
+      },
+      {
+        "id": "global",
+        "label": "Global energy",
+        "queries": [
+          "IEA report energy",
+          "global electricity demand"
+        ]
+      }
+    ],
+    "keywords": [
+      "energy",
+      "power",
+      "electricity",
+      "grid",
+      "solar",
+      "wind",
+      "renewable",
+      "coal",
+      "carbon",
+      "emission",
+      "CBAM",
+      "CCTS",
+      "BRSR",
+      "BEE",
+      "efficien",
+      "HVAC",
+      "cooling",
+      "chiller",
+      "building",
+      "data cent",
+      "data centre",
+      "storage",
+      "battery",
+      "hydrogen",
+      "discom",
+      "tariff",
+      "demand",
+      "net zero",
+      "decarbon",
+      "ECBC",
+      "audit",
+      "heat pump",
+      "nuclear",
+      "gas",
+      "oil",
+      "LNG"
+    ],
+    "exclude": [
+      "stocks?\\b",
+      "best .* stocks",
+      "market (size|to reach|outlook)",
+      "CAGR",
+      "openPR",
+      "earnings call",
+      "launches .* (water heater|geyser)",
+      "geysers?",
+      "top \\d+ "
+    ],
+    "excludeSources": [
+      "openPR.com",
+      "Samco",
+      "Kalkine India",
+      "IndexBox",
+      "The Globe and Mail",
+      "PR Newswire UK",
+      "Macau Business",
+      "The Motley Fool",
+      "EIN News",
+      "scanx.trade",
+      "Multibagg AI"
+    ]
+  }
+}
