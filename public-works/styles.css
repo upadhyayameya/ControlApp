@@ -746,3 +746,14 @@ a.src { font-size: 0.75rem; color: var(--ink-3); text-decoration: underline; tex
 .cspend { padding: 10px 0; border-top: 1px solid var(--line); }
 .cspend:first-of-type { border-top: 0; }
 @media (max-width: 640px) { .bl-top { flex-direction: column; gap: 2px; } }
+
+/* v14: promises vs reality */
+.promises { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+.promises .pr { position: relative; margin: 0 0 12px; padding: 0 0 0 14px; }
+.promises .pr::before { content: ""; position: absolute; left: -6px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--surface); border: 2px solid var(--ink-3); }
+.promises .pr.passed::before { border-color: var(--st-delayed); background: var(--st-delayed-fill); }
+.promises .pr.done::before, .promises .pr.met::before { border-color: var(--st-completed); background: var(--st-completed); }
+.promises .pr-top { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.promises .pr-st { font-size: .75rem; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); }
+.promises .pr.passed .pr-st { border-color: var(--st-delayed); color: var(--st-delayed); }
+.promises .pr .sub { font-size: .82rem; margin-top: 2px; }

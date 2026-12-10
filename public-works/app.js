@@ -1005,6 +1005,45 @@
       "</section>";
   }
 
+  // ---------------------------------------------------------------- promises vs reality
+  var DEADLINES = (window.PUBLIC_WORKS_DEADLINES || {}).projects || {};
+  function fmtTarget(t) {
+    var m = /^(\d{4})-H([12])$/.exec(String(t || ""));
+    if (m) return (m[2] === "1" ? "first half of " : "second half of ") + m[1];
+    return fmtDate(t);
+  }
+  function targetEnd(t) { // last moment a promised date could still be met
+    var s = String(t || ""), m;
+    if ((m = /^(\d{4})-H([12])$/.exec(s))) return Date.UTC(+m[1], m[2] === "1" ? 6 : 12, 1) - 1;
+    var p = s.split("-").map(Number);
+    if (p.length === 1) return Date.UTC(p[0] + 1, 0, 1) - 1;
+    if (p.length === 2) return Date.UTC(p[0], p[1], 1) - 1;
+    return Date.UTC(p[0], p[1] - 1, p[2] + 1) - 1;
+  }
+  function promiseState(p, m) {
+    if (m.kind === "opened") return ["done", "Happened"];
+    var end = targetEnd(m.target);
+    if (end >= TODAY) return ["soon", "Still ahead"];
+    var C = p.completedDate ? toTime(p.completedDate) : null;
+    if (m.kind === "target" && C != null && C <= end) return ["met", "Met"];
+    return ["passed", "Date passed"];
+  }
+  function promiseKey(m) { return String((m.retrospective || m.kind === "opened" ? m.target : m.announced) || ""); }
+  function promisesPanel(p) {
+    var list = (DEADLINES[p.id] || []).slice().sort(function (a, b) { return promiseKey(a).localeCompare(promiseKey(b)); });
+    if (!list.length) return "";
+    var past = list.filter(function (m) { return m.kind !== "opened" && promiseState(p, m)[0] === "passed"; }).length;
+    var head = list.length > 1 ? '<p class="sub" style="margin:0 0 10px">' + plural(list.length, "dated entry", "dated entries") + " on record" + (past ? "; " + past + " of the promised dates " + (past === 1 ? "has" : "have") + " now gone by" : "") + ".</p>" : "";
+    return '<section class="panel"><h3>Promises vs reality</h3>' + head + '<ol class="promises">' + list.map(function (m) {
+      var st = promiseState(p, m);
+      var when = m.kind === "opened" ? "Opened " + fmtTarget(m.target) : (m.kind === "partial" ? "Part due " : "Due ") + (m.targetText ? esc(m.targetText) : esc(fmtTarget(m.target)));
+      return '<li class="pr ' + st[0] + '"><div class="pr-top"><b>' + (m.kind === "opened" ? esc(when) : when) + '</b><span class="pr-st">' + st[1] + "</span></div>" +
+        "<div>" + esc(m.text) + "</div>" +
+        '<div class="sub">' + (m.kind === "opened" ? (m.by ? esc(m.by) : "Reported") : /^as reported/i.test(m.by || "") ? esc(m.by.replace(/^as reported/i, "Reported")) : "Said" + (m.by ? " by " + esc(m.by) : "")) + (m.announced ? " · " + esc(fmtDate(m.announced)) : "") +
+        (m.retrospective ? " (reported after the date, not announced in advance)" : "") + (m.source ? " · " + srcLinks([m.source]) : "") + "</div></li>";
+    }).join("") + '</ol><p class="axis-note">“Date passed” means the promised date has gone by; later entries show what was said or done after it. Some dates cover one phase, not the whole project. Each entry links to the report it comes from.</p></section>';
+  }
+
   // ---------------------------------------------------------------- funding
   function viewFunding() {
     var byFunder = {}, byType = {}, undisclosed = 0;
@@ -1123,6 +1162,7 @@
       "<div><dt>" + (p.completedDate ? "Opened" : pastDue(p) ? "Was due" : "Due") + "</dt><dd>" + esc(fmtDate(p.completedDate || p.revisedTargetDate || p.targetDate)) + "<small>" + (pastDue(p) ? "deadline passed; no new date found" : p.revisedTargetDate && p.targetDate && !p.completedDate ? "originally " + esc(fmtDate(p.targetDate)) : p.completedDate && p.targetDate ? "was due " + esc(fmtDate(p.targetDate)) : "&nbsp;") + "</small></dd></div></dl>" +
       (timeline(p) ? '<section class="panel"><h3>Timeline</h3>' + timeline(p) + "</section>" : "") +
       delayPanel(p) +
+      promisesPanel(p) +
       '<section class="panel"><h3>Who’s running it</h3><div class="people" style="margin:0">' +
       '<div class="person"><div class="role">Implementing agency</div><div class="name">' + esc(p.agency) + "</div>" + (heads.length ? heads.map(function (h) { return '<div class="detail">' + esc(h.name) + ", " + esc(h.role) + (h.confidence === "low" ? '<span class="flag">unconfirmed</span>' : "") + "</div>"; }).join("") : '<div class="detail muted">Head not on file</div>') + "</div>" +
       '<div class="person"><div class="role">Builds it</div><div class="name" style="font-weight:600">' + esc(p.contractor || "Not published") + "</div>" + projectCompanies(p).map(function (c) { return '<div class="detail"><a href="#co-' + esc(c.slug) + '">' + esc(c.name) + " · company record →</a></div>"; }).join("") + "</div></div></section>" +
