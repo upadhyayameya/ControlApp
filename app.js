@@ -711,15 +711,18 @@
     var nm = bareName(o.name);
     var cor = (CORP.office || []).find(function (x) { return bareName(x.name) === nm; });
     var mla = MLAS.find(function (x) { return bareName(x.name) === nm; });
+    var off = officialByName(o.name);
     var head = '<div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + "</div>";
     var link = 'class="person" style="text-decoration:none;color:inherit" ';
     if (cor) return "<a " + link + 'href="#cor-' + esc(cor.ward) + '">' + head + '<div class="detail">Corporator, ward ' + esc(cor.ward) + " · profile →</div></a>";
+    if (off) return "<a " + link + 'href="#' + esc(off.id) + '">' + head + '<div class="detail">' + esc(off.party || "Civil servant") + " · profile →</div></a>";
     if (mla) return "<a " + link + 'href="#mla-' + esc(mla.no) + '">' + head + '<div class="detail">MLA, ' + esc(mla.constituency) + " · profile →</div></a>";
     var isGov = function (x) { return /^https?:\/\/([^/]+\.)?(gov\.in|nic\.in)\//i.test((x || {}).url || ""); };
     var src = [o.currentAsOfSource, o.source].find(isGov) || o.source || {}, u = safeUrl(src.url), gov = isGov(src);
     if (!u) return '<div class="person">' + head + "</div>";
     return "<a " + link + 'href="' + esc(u) + '" target="_blank" rel="noopener" title="' + esc(src.title || "") + '">' + head + '<div class="detail">' + (gov ? "Official page" : "Source") + " ↗</div></a>";
   }
+  function officialByName(n) { var nm = bareName(n); return Object.keys(OFFS).map(function (k) { return OFFS[k]; }).find(function (x) { return bareName(x.name) === nm || (x.aka || []).some(function (a) { return bareName(a) === nm; }); }); }
   function officeCard(o, prefix) {
     return '<a class="person" style="text-decoration:none;color:inherit" href="#cor-' + esc(o.ward) + '"><div class="role">' + (prefix || "") + esc(o.role) + '</div><div class="name">' + esc(o.name) + '</div><div class="detail">' + esc(o.party) + " · ward " + esc(o.ward) + " · profile →</div></a>";
   }
@@ -1247,6 +1250,7 @@
     PLACES.forEach(function (pl) { items.push({ group: "Areas", label: pl.name, sub: pl.kind, href: "#" + placeSlug(pl.lat, pl.lng) + "-" + slug(pl.name), hay: pl.name }); });
     PROJECTS.forEach(function (p) { items.push({ group: "Projects", label: p.shortName || p.name, sub: p.agency + " · " + p.status, href: "#p-" + p.id, hay: [p.name, p.shortName, p.agency, p.id, p.sector, (p.areas || []).join(" ")].join(" ") }); });
     (window.PUBLIC_WORKS_MPS || { mps: [] }).mps.forEach(function (m) { items.push({ group: "Representatives", label: m.name, sub: "MP · " + m.constituency + " · " + m.party, href: "#" + m.id, hay: m.name + " " + m.nameOnAffidavit + " MP " + m.constituency + " " + m.segments.join(" ") }); });
+    var offP = (window.PUBLIC_WORKS_OFFICIALS || { people: {} }).people; Object.keys(offP).forEach(function (k) { var o = offP[k], p0 = (o.posts || [])[0] || {}; items.push({ group: "Representatives", label: o.name, sub: p0.post || "", href: "#" + o.id, hay: [o.name].concat(o.aka || []).join(" ") + " " + (o.posts || []).map(function (x) { return x.post; }).join(" ") }); });
     MLAS.forEach(function (m) { items.push({ group: "Representatives", label: m.name, sub: "MLA · " + m.constituency + " · " + m.party, href: "#mla-" + m.no, hay: m.name + " MLA " + m.constituency + " " + m.party }); });
     CORP.corporators.forEach(function (c) { items.push({ group: "Representatives", label: c.vacant ? "Ward " + c.ward + " (vacant)" : c.name, sub: "Corporator · ward " + c.ward + " · " + (c.area || "") + " · " + c.party, href: "#cor-" + c.ward, hay: c.name + " corporator " + (c.area || "") + " ward " + c.ward + " " + c.party }); });
     WARD_NAMES.forEach(function (w) { var i = WARD_INFO[w] || {}; items.push({ group: "BMC wards", label: wardTitle(w), sub: (i.localities || []).slice(0, 4).join(", "), href: "#ward-" + wardSlug(w), hay: wardTitle(w) + " " + w + " " + (i.localities || []).join(" ") + " " + (i.assistantCommissioner || "") }); });
@@ -1446,7 +1450,7 @@
     html += '<div class="legend" id="' + id + '-f"><button type="button" class="chip" data-cat="" aria-pressed="true">All <b>' + items.length + "</b></button>" +
       CATS.filter(function (c) { return counts[c.key]; }).map(function (c) { return '<button type="button" class="chip" data-cat="' + esc(c.key) + '" aria-pressed="false"><span class="swatch" style="background:var(' + c.css + ')"></span>' + esc(c.key) + " <b>" + counts[c.key] + "</b></button>"; }).join("") + "</div>";
     html += '<ol class="events" id="' + id + '" style="margin-top:10px">' + items.slice().sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); }).map(function (it) {
-      return '<li data-c="' + esc(it.category) + '"><div class="ev-head">' + catPill(it.category) + '<span class="ev-date">' + esc(fmtDate(it.date)) + "</span></div><div>" + esc(it.text) + (it.projectId && PROJECTS.some(function (q) { return q.id === it.projectId; }) ? ' <a href="#p-' + esc(it.projectId) + '">project →</a>' : "") + '</div><div class="sub">' + srcLinks([it.source]) + (it.verified ? " · source re-checked " + esc(fmtDate(it.verified)) : "") + "</div></li>";
+      return '<li data-c="' + esc(it.category) + '"><div class="ev-head">' + catPill(it.category) + '<span class="ev-date">' + esc(fmtDate(it.date)) + "</span></div><div>" + esc(it.text) + (it.projectId && PROJECTS.some(function (q) { return q.id === it.projectId; }) ? ' <a href="#p-' + esc(it.projectId) + '">project →</a>' : "") + '</div><div class="sub">' + srcLinks(it.sources || [it.source]) + (it.verified ? " · source re-checked " + esc(fmtDate(it.verified)) : "") + "</div></li>";
     }).join("") + "</ol>" + (opts.note ? '<p class="axis-note">' + opts.note + "</p>" : "") + "</section>";
     setTimeout(function () {
       var f = document.getElementById(id + "-f"); if (!f) return;
@@ -1462,6 +1466,29 @@
     return r ? (r.record || []).map(function (x) { return { date: x.date, category: x.category, text: x.what, source: x.source, verified: x.verified }; }) : null;
   }
 
+  var OFFS = (window.PUBLIC_WORKS_OFFICIALS || { people: {} }).people;
+  function viewOfficial(id) {
+    var o = OFFS[id]; if (!o) { viewReps(); return; }
+    var a = o.affidavit, seat = o.seat, posts = o.posts || [], main = posts[0] || {};
+    var since = function (d) { return d ? (/^\d{4}$/.test(d) ? d : fmtDate(d)) : "date not reported"; };
+    var srcOf = function (x) { return srcLinks(x.sources || [x.source]) + (x.verified ? ' · source re-checked ' + esc(fmtDate(x.verified)) : ""); };
+    var rec = (o.record || []).map(function (x) { return { date: x.date, category: x.category, text: x.what, source: x.source, sources: x.sources, verified: x.verified }; });
+    app.innerHTML = '<p style="margin:0"><a href="#mlas">← All representatives</a></p>' +
+      '<section class="lead"><div class="eyebrow">' + esc(a ? "State leadership" : "Civil servant") + " · " + esc(main.post || "") + "</div><h2>" + esc(o.name) + '</h2><p style="margin-top:6px">' + esc(o.party || "Indian Administrative Service") + (seat ? " · " + (seat.house === "Maharashtra Legislative Assembly" ? "MLA for " : esc(seat.house) + ", ") + esc(seat.constituency) + (seat.district ? " (" + esc(seat.district) + ")" : "") : "") + "</p></section>" +
+      '<section class="stats"><div class="stat"><span class="label">In this post since</span><span class="value" style="font-size:1.5rem">' + esc(since(main.since)) + '</span><span class="sub">' + esc(main.post || "") + "</span></div>" +
+      (a ? '<div class="stat' + (a.pendingCases ? " alert" : "") + '"><span class="label">Cases declared pending</span><span class="value">' + a.pendingCases + '</span><span class="sub">sworn in the ' + esc(a.election) + " affidavit; not convictions</span></div>" +
+        '<div class="stat"><span class="label">Declared assets</span><span class="value">' + (a.totalAssetsCr != null ? a.totalAssetsCr.toLocaleString("en-IN") : "—") + '<small>cr</small></span><span class="sub">liabilities ' + crore(a.liabilitiesCr) + "</span></div>" :
+        '<div class="stat"><span class="label">Election affidavit</span><span class="value" style="font-size:1.1rem">None</span><span class="sub">appointed officer, not elected</span></div><div class="stat"><span class="label">Earlier posts</span><span class="value">' + (o.career || []).length + '</span><span class="sub">listed below with sources</span></div>') +
+      '<div class="stat"><span class="label">Record items</span><span class="value">' + rec.length + '</span><span class="sub">each re-checked against its source</span></div></section>' +
+      '<section class="panel"><div class="section-head"><div><div class="eyebrow">Now</div><h3>Current posts</h3></div></div><ol class="events" style="margin:0">' +
+      posts.map(function (x) { return '<li><div class="ev-head"><b>' + esc(x.post) + '</b><span class="ev-date">since ' + esc(since(x.since)) + "</span></div>" + (x.note ? "<div>" + esc(x.note) + "</div>" : "") + '<div class="sub">' + srcOf(x) + "</div></li>"; }).join("") + "</ol></section>" +
+      recordSection(rec, { note: "Covers January 2025 onward and focuses on what they did or decided about Mumbai, plus reported controversies and legal matters about them." }) +
+      '<div class="grid-2"><section class="panel"><div class="section-head"><div><div class="eyebrow">Before this</div><h3>Earlier posts</h3></div></div><ol class="events" style="margin:0">' +
+      (o.career || []).map(function (x) { return '<li><div class="ev-head"><b>' + esc(x.what) + '</b><span class="ev-date">' + esc(x.year || "") + '</span></div><div class="sub">' + srcOf(x) + "</div></li>"; }).join("") + "</ol></section>" +
+      '<section class="panel"><div class="section-head"><div><div class="eyebrow">' + (a ? "Election affidavit, " + esc(a.election) : "Election affidavit") + "</div><h3>" + (a ? "Declared cases and assets" : "Not applicable") + "</h3></div></div>" +
+      (a ? affidavitBlock(a) : '<p class="muted" style="margin:0">' + esc(o.name) + " is an IAS officer appointed by the state government, so there is no election affidavit declaring cases or assets.</p>") +
+      (seat ? '<p class="axis-note">Seat: ' + esc(seat.constituency) + ", held since " + esc(seat.since) + ". " + srcLinks([seat.source]) + "</p>" : "") + "</section></div>";
+  }
   var repGroup = "mlas", repQ = "", repParty = "";
   function viewReps() {
     app.innerHTML = '<section class="lead"><div class="eyebrow">Your representatives</div><h2>Learn about the people you elect</h2><p>Who represents each part of Mumbai in the BMC, the state Assembly and Parliament: what they declared under oath, the work they have done, the issues they raise, and the controversies and legal matters reported about them. Everything links to its source.</p></section>' +
@@ -2059,6 +2086,7 @@
       return;
     }
     if (/^at-\d+-\d+/.test(name)) { setTab("area"); if (leafletMap) { leafletMap.remove(); leafletMap = null; } viewArea(name); window.scrollTo(0, 0); return; }
+    if (/^off-[a-z-]+$/.test(name)) { setTab("mlas"); if (leafletMap) { leafletMap.remove(); leafletMap = null; } viewOfficial(name); window.scrollTo(0, 0); return; }
     var rm = name.match(/^(cor-(\d+)|mp-[a-z-]+)$/);
     if (rm) { setTab("mlas"); if (leafletMap) { leafletMap.remove(); leafletMap = null; } if (rm[2]) viewCorporator(rm[2]); else viewMp(name); window.scrollTo(0, 0); return; }
     var sub = name.match(/^(mla|co)-(.+)$/);
@@ -2267,7 +2295,7 @@
   function decorate() {
     var h = location.hash;
     if (/^#p-/.test(h)) { var db = drawer.querySelector(".d-body"); if (db && !db.querySelector("[data-actions]")) db.insertAdjacentHTML("afterbegin", actionBar()); return; }
-    if (/^#(ward-|mla-\d|cor-\d|mp-|at-\d|co-)/.test(h)) {
+    if (/^#(ward-|mla-\d|cor-\d|mp-|off-|at-\d|co-)/.test(h)) {
       var target = /^#ward-/.test(h) ? document.querySelector("#ward-detail .ward-hero > div") : app.querySelector(".lead");
       if (target && !target.querySelector("[data-actions]")) target.insertAdjacentHTML("beforeend", actionBar());
     }
