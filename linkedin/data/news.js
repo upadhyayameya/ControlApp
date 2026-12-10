@@ -7,45 +7,51 @@ window.NEWS = {
    "label": "India power sector"
   },
   {
+   "id": "usa",
+   "label": "USA"
+  },
+  {
+   "id": "world",
+   "label": "World energy"
+  },
+  {
+   "id": "ai",
+   "label": "AI & data centres"
+  },
+  {
+   "id": "regulation",
+   "label": "Regulations"
+  },
+  {
+   "id": "tariffs",
+   "label": "Electricity tariffs & prices"
+  },
+  {
    "id": "efficiency",
-   "label": "Energy efficiency & BEE"
+   "label": "Energy efficiency & audits"
   },
   {
    "id": "carbon",
-   "label": "Carbon markets, CBAM & BRSR"
-  },
-  {
-   "id": "hvac",
-   "label": "HVAC, cooling & buildings"
-  },
-  {
-   "id": "datacenters",
-   "label": "Data centres & AI power"
+   "label": "Carbon & compliance"
   },
   {
    "id": "renewables",
-   "label": "Solar, wind & storage"
-  },
-  {
-   "id": "global",
-   "label": "Global energy"
+   "label": "Power & renewables"
   }
  ],
  "items": [
   {
-   "title": "Power sector coal demand to rise to 935 mt",
-   "source": "The New Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeFFIVzgzSklDbWlyTlIyY1p1WGdYTmx1bU1pNlhOaEpDd3AtSFgtb0d1czhWcVpFTWM0bGZVWmpkcXdBa0J2U3dxcEtyVkNnZ01jNlZHMlJBR3BRUU5SbktxeG83NW5HSmlsTnJjYTU3YldtNHJhVDQ1bWk4S1hrdnN3a2RlM1BDTFoxM2FJZUIyVWRhYVpuRXp2RFbSAaoBQVVfeXFMT0w3TGZuVXhsX2RHdW9FdGROcTF5VXhqcVdpZGE5dUVoMEQ1VDRpMGZCQ1NDMTN6eWNCODFnNVBaOS0yaUozeG00Y2pyZ3JlNkRnWHNVWURQQ0liNVU3WXU1YVExSHRDdEo2M2lmNjlvV24wYVM3NFBNYVpXNzM2Umt6bGpza1F1NTEyOFdMSkQtNHdrYmttc0w1N3VZTHplUVlQRlBfWDVpR3c?oc=5",
+   "title": "Coal India receives LoA for 975 MW solar project with 2,540 MWh battery storage in Rajasthan",
+   "source": "pv magazine India",
+   "url": "https://www.pv-magazine-india.com/2026/12/10/coal-india-receives-loa-for-975-mw-solar-project-with-2540-mwh-battery-storage-in-rajasthan/",
    "date": "2026-12-10",
-   "snippet": "",
    "theme": "india-power"
   },
   {
-   "title": "India: IGX gas volumes fall 55% in November as power-sector buying eases; prices rise",
-   "source": "BigMint",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbEl0dkZlSmw0S3VrN2I2cmhuREVsSXlGZUxVTGI4TFJuSzhJbHp2aElvakZmT1RqNHJzVU1qV2FRam02QUtWRmFyS2NBQVp5ajNwVHNINXJQaFh6d1FISVVKN1Y1XzVvMW5HRG1FWEI3UDEyWldPbC1rVVhvN25DQ1lmckt3LUVuekNYOU9hdm1JWWFmS2lqQUp2aWxkelhXRHhveXlfTEZZUTRHSDRxZzNPR2l5OWRDMFJtN2MtbXZ6dVZJcHZV?oc=5",
+   "title": "NTPC explores commercial availability of ammonia-fired engines and hydrogen fuel cells for stationary power generation in India",
+   "source": "pv magazine India",
+   "url": "https://www.pv-magazine-india.com/2026/12/10/ntpc-explores-commercial-availability-of-ammonia-fired-engines-and-hydrogen-fuel-cells-for-stationary-power-generation-in-india/",
    "date": "2026-12-10",
-   "snippet": "",
    "theme": "india-power"
   },
   {
@@ -53,7 +59,6 @@ window.NEWS = {
    "source": "S&P Global",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkNLTE5Gc19QMXZBdEJ5U0pla085Tk93c3p1M1VCaGNBYng4dktRaDJvMkJVdHRKdGVldnBnc1IwN2pSNldiMzVqOGF3NlVvNE16S0wtXzdkbGNIRVRzU1FsdHRzeFdVNzlZRUdULWFJZUw3U1BWZTFXV2pWMnpLQzVBMVFNOUtKOFJfd2NEZVJVS0YtOHB2YzlrZnIwU3hIYklQOW1NS2g0TGlJeE1mbWxySmkzY2ZlVlBGYXRENlVQRzA1WU5UbFRPVXl6MzhqS0lhT3RCYVpVRkpZYmdielhPVF9YX2hNUWRvdEhn?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
    "theme": "india-power"
   },
   {
@@ -61,63 +66,6 @@ window.NEWS = {
    "source": "ET EnergyWorld",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOUJXUFQ2UmRsTWhNcURFN1lINzJocTdqOGNxZ1lTbXg4OEhuT1hha0V3S0lUVHR4YzVLOEhaeVhlUDhDN3liRXlIN0Z1VnFySUw2bDJIZUQ0Y1hrMU1ZUjB5dHV2X3hTSEJjSnhzaDF2N29yWVRQQWNFVVZrYjdLN0FEVUZLY3Q0akxqU3hHM09Bc2xvSnByTUJQZmw2TnhRMzV4VDU4ZTl4Rjg2WmttXzFFNl9ScE0yTm1NX2c2MHV4Q1BNcW5pczZYd1dyM1pfajN5QzZYOEHSAd4BQVVfeXFMTy0tbktETGhXSTNOYVNTaVZNazg2dHpmLUh1ZnpPQ3AzT3pCMFRoZS1GdGZHSXhtUVJkWGlpWTdXWTljZ2JROElwUUNORW9yRU1JUG1vaHdLLTRqbnFTeWE5VEtBU202OGFuNzFKUU9ZTkxDRDVLU0hLSy1KRnU1NHhXajVQbWNpODAycjBJY00tYnVnNFpPVDJuR1NFeFNJNThVU2o5RzViZk10b3RnQ2JZaUowQkdJa0lhcW9JSVRYWjVaWk0yeVFfY3VfY0UzUDRrOVh4QXAxNkJGMGNR?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
-   "theme": "india-power"
-  },
-  {
-   "title": "Coal Demand From Power Sector Expected to Reach 935 Million Tonnes in FY28",
-   "source": "KNN India",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb1RYd3U3Q3RZdkkzYXN0WktkSlIyMXhRM3M1b1VWYVNQamVBLVBiYUJQbUtNdENBdlB2XzZaQjdpTThERWx2bDRtamhZM0VGVkQ1TzRRc09oVy0zdTc5N204UzdKbXZZZmk5Vk9EaWlCU2hjRkZYV3lIQXM2aDVxS19GV2IzTy1RXzQ2WjE1dzNidzRXV05SUnR0VlhwWlZvUEF5S3EzTUdpcDJQSUF3UDcwOWduQ2pBTTl4bS15UQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "india-power"
-  },
-  {
-   "title": "Powering Change: New regulations bring cybersecurity to the forefront of grid modernisation",
-   "source": "Powerline Magazine",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeVRSMXJGcGd3cUs1S3UxVXlJMzFOa3FGY3A0YTlWWmpWckUtR3VFYmV5TGJNTUY4WU4zRlJIOUZGTmphM3AyUGxZdkNzc19qMTRHYXBaY29GV0FxUVVCdlhCQ2g0N080ZzBsQllWSzI3c3FJdEE2bDB2blN1Zl9hdXoyZjJGaUhnSXlSWS1xZzRnU0VqMzJOTm9KVTBRSGZIMV9DVEw3Y21WaTMzSlZPd21TT0x2WWpVck5KdXlpUXczSGZqUUE3cERIbzBXWlozVzEtSkVn?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "india-power"
-  },
-  {
-   "title": "Smart Metering, Grid Upgrades to Drive Rs 4-6 Lakh Crore Distribution Investment: Crisil",
-   "source": "Saur Energy",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOc2ZWUUVQMVdiMjB0MmV5YlNKSjNBSlJ3TWlINXVpNllCUURVSFpMUjZ5UFZkcVB3WUVUVE5BSmY3S1JTUnJFRU0yeS16ckVwSFo2YzdubnFfb0NMSFNzYnUxMFZxenhvRnpsa19XUFpRY1Nfb0xtajZsdXhUTFYwUlNkc0RrakxZSFhQbGtrZnpOcVRGalQ0LUV4aG9ablZhMkdyZmFEVktLUFAza3dnT3phYmgxQ3lHUU5qUnZZT3ZEX0R5V1NHZkQya2UzVEF6M19iUS1SVQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "india-power"
-  },
-  {
-   "title": "Bioenergy: India's missing piece in the net-zero puzzle",
-   "source": "THE WEEK",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDlnaEswN2dCMXhEQXc0UFFfenFkOEVFdm5HQ2kwOXFXc3h5eS1hZ09PT25KUEZhRUh6WWNsV3V6NDlYVVJCczB5cU5NeF9vdzMyN096TXlXLXZ4V0FhUWtmNzM2TTdXcklyWEJTR2oyZ0k3enVaMl8xU2hFSEZ3UjZWWk5OdWNJRXg5UEtmY1ZlbnVkVTFvdy1RZTQ5dmtsOHVFTlJMVFBwdw?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "india-power"
-  },
-  {
-   "title": "NLC India Subsidiary Gets Approval For 1,000 MW Solar Project In Rajasthan",
-   "source": "Sahi",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdEV0QmdGUGdfRWZlOEhReUZkOWtuMUhSTTl6M3F4ZTNpLTBlN05jcWdhbFFYZ2lBVHg1Y0g2QkJnNWJfeWVpeVpWZy1JUDZRMHRDYzNmNms3OFE3TnZMbWpUWlpya3NWMlBFMTNwcWtxSEtKdmtFSFdIVWdfSnpBdWhPSDZ5c1A0UzBxSUR1Nmt0NHFBWldSaWxodEhXelNHRGc?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "india-power"
-  },
-  {
-   "title": "POWERGRID and Nepal's NEA Incorporate Joint Venture for Two 400 kV India-Nepal Power Lines",
-   "source": "PSU Connect News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHNWaVNXY0FDUW1qaFFIQnFzelFVUlhaYzQ2ZDFmYXRfZTYzbFFMUUxMcDRVX2ZyUlgybGN4WlNuSE9xcWVpcjZqTHR2aGhsZURxLTlQTGtHTVBvNC1DM0FLeUJZeFAyU3E5RGxMQ2JwRU80b0FtdTJJX0x1MW5MZDM0dEpKdzNzLV9YcE5CSjEzVFFoRUE5ZzlBdHlKeVZ0S1BsdFVB?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "india-power"
-  },
-  {
-   "title": "India can meet peak demand for now | Hindustan Times",
-   "source": "Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQXp0NF9KY1BMUW9ublV2RHEtLW51UndScEdub0hKdTZCR19HRGZaS1RPLTdhcTNVWF9sRW0ydllSeThmZHN3VGhJUjhscGNaRzZ6VUpKTVhjbmNiYWNwT05mdDU3T3o4QkVGZXRibFQ1SVVybjhKV2VpMGVTcW9qMnhPLXVIWHJaOFFiU1JqRzlhY05EcGhDbmJ1U29hYTZ5ekVtb25XdWnSAa4BQVVfeXFMTUNfM0RteTBBa2FMTmJSTkZYb3U2eXZUeU1NVm9mWUp5V3hjUGgzWVZ2eHdPYkl3N1NkOUNhenNtcks4NjRQRWJwaloyajlWQ19ObWNRMjJUNnZLRHp4WlFPZ25aOE05OGEzNnEtZEZxYVBnZ0tBYUtRdERKWDVKYnFBQUtocjVjcVp2bVJCaVhvVVVSTk12MXZDTC1KblJDMkt3ck94TGs5V0JpTG9n?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
    "theme": "india-power"
   },
   {
@@ -125,111 +73,475 @@ window.NEWS = {
    "source": "Rediff MoneyWiz",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFg3RkRkNzlPR3hfRk16Z1N3bDVjQVVLN2NJVkRLQkM0cm4yNC1RRTRGQ2pJaDg3WW05RmhNZFFLdXoyNjRrMDJHNzhqQ080Q2xKVkR5elJPUDZnSTFkX0dEbmpkR1VGRFJtQmlJUW9DS3ZGMlhObWQwUHJSQkFKUkIyeTFKU3ZDMlAyY1JwMTc3N0lUZlFrdjU3XzdRaXMwandyd2ZxN3hkRmtQRWZ3SQ?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
    "theme": "india-power"
   },
   {
-   "title": "Octopus Energy secures majority stake in Flock Energy to bring cheaper and cleaner energy to India",
-   "source": "Renewable Energy Magazine",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQUVETkpSSFhna1hZOXh6YzJJMVBYRl9PRlhwVGozUTZfSHVFbFV2VEpQSGVUYlJXcF9HendxSjBJUFEzUkprMGg1aVZRdFlrbVU5VVFXZHk2WjVwRldFZEhkOTlJRmt6bEcyZWhhVDhDSm8xbERIdk1NVkM5dDBKMDZwV3BvNXRsbWRFWVhZd2JyR0VQUDloSS1wbm5kd1Q0ZC1fSEZuX0Jla2ptQXc?oc=5",
+   "title": "India: Power demand rebounds in early Dec'26 despite winter cooling",
+   "source": "BigMint",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLU1iTS05aGJZRXV1azltaTBKNm9JYVpNcmU5b3VVSXU3ZERWcmV1bjR3bXAzdXRMVGs2bDZraG5vUWN6c2xZX2xfU3VfMC05YkFSdUVUdVVjUVBUNmwtUmNVMmUzbkZhSUp4QUFYODFKQmdXbnNGQkJjYWxGV2M5WGNGVjBiRkxMcGowUkp0TzY2Q1NkZ1I4MFJPUlZRc1cyc1o3azFad05WaHBwRU54ck5R?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
-   "theme": "efficiency"
+   "theme": "india-power"
   },
   {
-   "title": "No safety audit at Moshi waste depot even after fatal collapse, govt tells Assembly",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNzJoVGdFbVhiM3diM1VYTWJIUmY0dzZjdGFPTGp0WVh3R3huZ1luVVF0UmJJSHhuSzRPS3hjbml3bjhpTHdZOHZ6QmdXWnQxWHFjcWxuMkVJMFZ1bWlHRHF2SmY4ZjdGRU5neUZfdWV5Nk5RTllZMzhSM2ktSXN3OTExalJoY2VHS0drejFrSzQxVUh6eTZMaGE4eDJmS0k5OF9tVmVRSFZFQnN5NnczTk5FZExrME54S2l0bGY0N0JiUmtNa1VCaUYzbU84M0YxUEZRX1VmZndQM1lEbnFSVVJweklDNl9xb0HSAe8BQVVfeXFMTVhJN1dMbi0yMlhYamFRZ1JOS3B6bkFsTXhnUzVUdzhMVEZOaWRzSWlhSi1KamxNLW1Ed2JrTEtRWGhVYkhFUW5udHVaRWdaM0VJZEhrVTM5anl2TGRrX0Flbjc0Z1U3eGJpSnpxc2Q1cDliajh5TEhDaGd4dGV3bGpNQ2lPMlo2QVFJcUhJQW9QZHpXRUpHTS11WjhTZkFLRG1FLU9ZYUswQXVUYUpFckFOS3R6anRjbVhiYWNwNFN4N0NDTTdaYzdPRlpkeVhRcnFFZVRjNVlrRFJwS0tWUVpLUDJPOUlhekx6VzdMelk?oc=5",
+   "title": "Coal India Wins 975 MW Solar Project With 2,540 MWh BESS in Rajasthan",
+   "source": "Saur Energy",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLW1fbnpKNFpBVlNoVVN3TUU4dlhmd1JNTGl0cXMwWm12cWh2RTF3Ui0wbnppZ2RDakdBVGd2U2lEVzI2MEZhOW03WnBSZjQzR3BpUUo3ZjBoUDFoSUMzM2lFZVl1bzRVQVBoRUgtV0w2YnY3ZVM2MlB6cTBCMFY4YW93YmFESk1KR0YwZmFNZzZ2OUJ3YU5uQmtBam5jYldTUXRjYl8xc2RGaU02MkhZdUI5ejRfRUR0a3UwU3M2QQ?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
-   "theme": "efficiency"
+   "theme": "india-power"
   },
   {
-   "title": "Valmet to Enhance the Operating Performance of BEE’s Biomass CHP Plant in Belgium",
-   "source": "Renewable Energy Magazine",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXZkeXpsRXNwSVpMMmdSTnQtNm82bjFvTHEzZDZwdHd5bmx5TktCSWFoNVBCeWYxUkZtRS1adFM1cnBzb2JHOUp5X0M4QUgwX2djUnFRcGlFYjNTMG5XMnF2alRWaHpJVnVBZm5vNGZXUXpEMjU0OUM0QW9zZFh4c0NHak1SMjBrWXRRUktjQ2JHY2kwdE9xQlU0d3A4emNzY281NXRn?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "efficiency"
-  },
-  {
-   "title": "North Central Railway launches National Energy Conservation Week with Energy Awareness Walkathon",
-   "source": "The Impressive Times",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmxSOFFaN01ILUxjWkY0dW11d0F0ZVJOWjFTbDgycDVNZ1E3eGg2Vk90Nmo2SmtaMy1peDB3dzNnZk0yVlZ4VlpqNUVWd3E5WDMtOEZkNUpQS0hJYWxCMHVRdlQ5MHdNcDFvMDRGcDdpVWg2bTRCdjhYUFRRSWZIUkV5dXhmU3R1UnlNZnB2am8?oc=5",
-   "date": "2026-12-08",
-   "snippet": "",
-   "theme": "efficiency"
-  },
-  {
-   "title": "MNRE Grants Wind Turbine Manufacturers Two-Year Window For Mandatory Domestic Prototype Testing",
+   "title": "Coal India Secures 975 MW Solar Project With 2,540 MWh Battery Storage In Rajasthan",
    "source": "SolarQuarter",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmFkNWlZQWNWbll4QmNfRjZad1NWWkpubm5yVDliQ2pvM0hkSGRMd3hQdmlTTDVTTDBDNy05N1pINVpDX196VFlGZ1M1TFFma3RHcmdNV1lDN0N3SGRkU1BDQVFtRWVNRnFva2lRdnIwNjVEeWd6TjVCeUp0OVRlTjZQWUw4bzR4Vlo4TFJneU9IUzlFSkxhZElYQTZ4WktZc3l3UGNlaHphUWl4bGZmSUwwZlcxclhVZDFIMHE0bzV3WXpQN3pjdi1LS2s?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzNmVWN5Ty1URmR4SU5FN1Q0b2U3TWdEQmpzb3RkaDVfRU1KZ01nemoxYXNZQ25WOHQ0YnRxdVJ6TVI2TmwtbEFhZnJkMDZyTEh5SGlKVnJnbVNwSVJNM3ZyRml5U1JWcGx4NmtSMzFianhzcDRUUzRVQV9hSFZtQ2xrS0ZFeWFrMjZ2ZFU5VlFHU1RDY0xDOE1KS2ZSWXBMaXRwdWhvTWtWVnhFbkVZTjVxb3QtazVZT0Jj?oc=5",
+   "date": "2026-12-10",
+   "theme": "india-power"
+  },
+  {
+   "title": "India, US launch energy security partnership; critical minerals, nuclear power and oil cooperation in focus",
+   "source": "Business Today",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRmZnSEk4aHJCdl92WFlZTnZhTWJpU1U2T1hremJjTExlcHRkcXJDOVVkTGNuWkNSVnUtTFRHaDRoX3llWG43MWcwcHNBQ3RMUzJzYXRSVG9RTWpHU29NbmUzRkhlSDhSV1dhU0ZteWN4RC1MU2VvaElUaWJPNHJ4c01LZ0dKVnkzYk9SZzB5bUQ5b1pSV2tHRVlyVGRKQzF6cmV1RDVlN3dyOWo3NkY0QXRaaEwzQXkxY1M1ZVZfR3pSQ255QjNWT3pNVENUdk1TTnhaelVJaW9nRVNoVmpVVFNscjRROEZTOEgwTnZYWVhndzFGRGFYQWhfengtbTdUb1HSAYcCQVVfeXFMTzlMQkVZWHNFbFMtY3NzcjFGS1dvZ1d2TjFCdlZhQ1dScm9lZlFQeWlnTTRSel9zOGJ3WndtQ0x1QTQwT3o1WExDeE5hZjJvZU84RXIxYVFUNm5QZkFjbVhyYkxiOWlic05XbkY1LXRIY3NuTGU2WWxLY05xbW93aDNUcmd2enlyenF1Zm1BS0RXRjc2Q2I1azh6Vy1aVnhBcTF6RWtRenpGZWNvUU1yVkZoTHlpX2N0OTRrdlZGV2lFMTZpSmt6VVVLNUVUaHVod3RzbEJFUUt0SHNpSDdDNGl1VzNRb0pCeWdMbExrXzFXbkp1SEdlb01TYXVSNXd3UTh3MndSZDg?oc=5",
+   "date": "2026-12-10",
+   "theme": "india-power"
+  },
+  {
+   "title": "POWERGRID and Nepal's NEA Incorporate Joint Venture for Two 400 kV India-Nepal Power Lines",
+   "source": "PSU Connect News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHNWaVNXY0FDUW1qaFFIQnFzelFVUlhaYzQ2ZDFmYXRfZTYzbFFMUUxMcDRVX2ZyUlgybGN4WlNuSE9xcWVpcjZqTHR2aGhsZURxLTlQTGtHTVBvNC1DM0FLeUJZeFAyU3E5RGxMQ2JwRU80b0FtdTJJX0x1MW5MZDM0dEpKdzNzLV9YcE5CSjEzVFFoRUE5ZzlBdHlKeVZ0S1BsdFVB?oc=5",
+   "date": "2026-12-10",
+   "theme": "india-power"
+  },
+  {
+   "title": "‘The most detailed utility data ever made public’ could change everything",
+   "source": "Utility Dive",
+   "url": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "A surge in demand in the US is fueling a series of new gas-fired power projects, paving the way for a breakthrough.",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXNPTk5DRUFPeUZnbV96NUZNTTU3dHl0US0zRDg3anhtZmZZbE5rQmk0ZWw0SVhFZ3gyT1RJczBDdnhOVDByaHNaaVNmWEVmT1dwQnFJUDh5MGZmMUtCSEV1aXN5MHB3REU0bFlldTJOd0lWektGdEtBTUxzWkhHSDNhcENybWVTeWtmQ0FKSzh2d09Kb20w?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "US Grid’s $1 Trillion Problem Could Equal a $1 Billion Payout for Power CEOs",
+   "source": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWFYRC1zQUR3TWNZREZGazVtOWpIYmtBc0NrVUNTNjJEU3VQUEt4MWRHWjhkTGhleTY2WnJmNGczWEFLdmRwZXNpSlZRX19tSEtDa2tGcTV2bE9vX1NxVmtJUnk3YzF0NmtlSjcxblVfYjFMbGx2dmdybzhjWGhQRm5tNm1RckVJT1VnLWpBVF91dF85TlMxbkpHMnc1Nm5zNkI4em1mZw?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "Utility-scale project roundup: Michigan grid additions, Illinois solar, Texas corporate procurement and more",
+   "source": "pv magazine USA",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTFQxZzhHNHFQR19IcjljRkQwaDdjdGFFWE00SDJuM0pHZjJXdV9KRjhNTFJ3N3pHeDdNYTNtUGRhWVdnS3o5dEJJOUZlTEw2cllFUWNid195TXp0S1V4OEU2R3pGelNLYWpFazE1N0dQV1F1WmFOQVBFR0RuSzZzaDdEaDhDNGdZZERjRkx0VVlodF8ySmd6Q1lWc2tRZlBIYXRLQTJVZjRxVWxURGpUYmt0dm55bUdRSGllWDhWaWFBZlhpalRqcG5mYWFjeDNzazRTeTU4bXFwOHNvZXc?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "FERC issues 2026 demand response and metering assessment for U.S. power sector",
+   "source": "Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1VUVFZRMVN4ZTAtN0tiUlAwYzgxNDlJamktbUc0R3EzVy1tbUxiM2g5bGlvczhITkNMQVBjcFZJLVF2ZGxlV0ZqdFcwQWxlZ1ROXzBHblNISHI0M01wUkgyYS16cXJpamk5OC1od1JsUzAtQlRqdUFuUlJXVUxBTUd1YzNlMzgxdi0wVEpxVFRIdmVic1pFRUhBaDJjNzZCWVE?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "Wind and Solar Supply More Than 84% of New US Power Capacity in 2026",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqcWZOWEdCajlBMlU3U2xhUG5oOWF3VThnQUZmOUM2eng5TmNPWC1XbG5mNzhvOHZaMDF6N0tSdHIxQWIyUlB5WXQ0QmNEdjFMWDlHbFhoM1lOSGxjcFhpbXNLMGxDYnBwLS1DYkx2VVVEYVhXVmcxeG52V1dEZw?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "EIA: Wood biomass consumption to expand by 6% in 2027, waste biomass consumption to fall slightly",
+   "source": "Biomass Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaGhGT0h1LWlFbDR6b01VMi1JTm5sUTI0QVluNm9XM2UxZnliNU5vbnpWempaUWZQUGxhYXJpYjhEWjl0THhaOWZfT0xMS2s3cW5OWmItQUFhUklEZGJteWNOLTdTRjg3cjBiNjhKZG1tX2FBM0twX0gzV3lySWpjM1RCU2NXUnJaWktkakZZRGxWNS00djVyTFktZjZES2o1NjlYMXVXUzB6eXpyUXljYzZDUFFmVW5WWVc1NURZeEw5bGc2T0dQTkczQQ?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "Solar and wind were 84% of new US capacity through October",
+   "source": "Renewables Now",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3BRc0x4dE5vLTlHUGUyQUtlTmdmb1JzbC1DbnF1Y0VSUGJpNkk0RWcydVJYYUVabGtlMEI1S1dMYlJnOGd2NnVlNktablNLOVRjMHBsN1BaUzRBb1RUTGJ3UWU3YVZSUk9jSzBPSGl4RkdaQ0pzLTZCMHdfN3RIVXR6eTQ4bHRkNUdFUDhGNC1lSWR1d0pWbFgtdWVKQ3NsRGRhSGZjcFQ?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "US Energy Prices Expected to Fall in 2027",
+   "source": "Farms.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWklqeXBLYVh1S1BqcE4yek1QTkczd2F3a1NtX0t1N08wUjZFMlZ0YXFZeGYwZFA1VjZqR2xpQ0FTRHJ4YnBOTk1yN295THk0LWZUXzhaYllPeDFTYzZoZmVNclZ1X3RnWlB1RGZfeEplZFlKTDhuRmtZVmprNUczZjloTVEwampPWTctUnhLRUJsSlU?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "EIA Forecasts Lower Natural Gas Bills for Winter 2026",
+   "source": "Limapagi",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11S3A5VlhZdHlyRkE3Zksyakp5Rm51cUZtak05TlhzUmtrcmZmMG90STFOOWtpV0NLTjQ2U05JbFdYVnNWOG51eWd3ZzlQMmN5dWVZTlg4MzBfcHk5SmhZSFdCRGxjVHNZQmM4?oc=5",
+   "date": "2026-12-10",
+   "theme": "usa"
+  },
+  {
+   "title": "IEA's Laura Cozzi: a century of grid build-out must happen in ten years",
+   "source": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmpsVmFnUlpXZ0V0cEQ5b2dVTVNGZ2JkQzN1SEFOYlZ4c1BKZG5JTXVmbkZzLUNqeHA5Mk5OTHZUVzVGZVhjNENELXhSU2l0Q2djbFVGQUoyc0k3ZzAweUQzakt2bXJDMTk4Y0w0YVp2c3hqWFVkXzJoSW42cEVGY2l5Y3FJbl9JRTZ0R2Z6RkV1QjNYSFItTEFYMXo4LU53YW1yaWJUbw?oc=5",
+   "date": "2026-12-10",
+   "theme": "world"
+  },
+  {
+   "title": "The Fed Raised Rates in What the IEA Calls the Largest Energy Supply Shock the World Has Faced, and Energy Builders Could Pay More to Borrow",
+   "source": "Energy News Beat",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxObG1iNUVzZG5ZM1ROQjg5T0lYbXd5ZW1xZHlNVy1xZHpUNlBaZmRESXVwVTVVb1pud3ljeEtDeGF4V3dTa1dKRVFrbGd0ejhSdHhtODJEYVdmSzVZM2l4Q0JOcHk2VGsybmF4ZVFuSjBna0FWTW5BcjBZVnM3dzRCWUNjOWVaTFpkeFkwc3d3Y1JYSVJSeEtySVBWc1Z0SVQxWlpZdWJkNVRWajFaSkZDa2pHSGc3MkZqWFZQSzZaanAtbzZGV3dvc1NVX0ROaGFlVzBZVnRxbGw2TEdiX3ZHdUpOYXh3alZiaHotNkxCVS04SHdVVDNlZndRVWk0Z0VGczd2azZ3MWU3bzZ3a0dBUmJRazY?oc=5",
+   "date": "2026-12-10",
+   "theme": "world"
+  },
+  {
+   "title": "Renewables overtake coal with 33.4% of global electricity, but CO₂ emissions keep rising",
+   "source": "CEO Magazyn",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xRk0tUkV2czYwVkZqQV9SclJfdnlPQXJacnNyYVlHOHczcDd1ckI2NFVEQU1jbm9pMnd4R25wRHBhM2FlUTl4aVR0OGY1c0RvUnZmUGpYR2FQSWtxV2VDTUxScW95TU5TLVFTWUl2dXZ1TTMyM3Q0SjZmcHg?oc=5",
+   "date": "2026-12-10",
+   "theme": "world"
+  },
+  {
+   "title": "New bushing plant in Türkiye: Trench Group accelerates capacity expansion for global grid build-out",
+   "source": "BeBeez International",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1NxcFFNekFFd2FEOGxwa0h1NlhzUVZGWHZXNEVPcVlaVkNBRG5DenM1eFpGWnFKR0c1RnpyYXM5Q0UyUlZvME9FSGZHdnkyOFFjdXV4Mm9UTFJpTGNEckkwNFdrbDJCWUxhMld1a2kzTndfVGVPWmd6eGNMV2RnZjZ2ZWdVbE5ENjhhWkZQUEd6WUFOaW9xQjBPa2xFcldOb2hJNUlaTVJfd3FWcDc4eGlScEx5S0xEXzB2bHVMUHZzQjBpSzJJ?oc=5",
+   "date": "2026-12-10",
+   "theme": "world"
+  },
+  {
+   "title": "Electrified energy system could cut global energy losses by 61%, analysis finds",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnVWN3hYeS1UNkZiMUlBZ2p3LXVwTnp6WDhaZmduRHdmYnNjWFhjUno4TEtLVUQ1eVFwVXZCTUEtLUhuR3ZKbjhlQ1QtdVdBYmUtTlJLYXZJYXpZVm9HbzdYOFUyWThia2RESldSQ2F0b0dpVzdvdUxhM0p5WEZNOWUwTjZrR3hwVU5PUjNDLVcxY2NRbnJOTFRReGVpOE51SjlUQQ?oc=5",
+   "date": "2026-12-10",
+   "theme": "world"
+  },
+  {
+   "title": "Scotland's first-ever Global Energy Investment Summit to be held in Aberdeen",
+   "source": "Aberdeen & Grampian Chamber of Commerce",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHdXMDA3Y203THRTN0JWMFFqMERrUUlSQ0x0RlMwSDhmN0dpYi1zeVJHM1Z6YWx4Uk81cDJiQXFoRWlkNmtDYkdrT0c5dzVJZzdiWWJZZm1ka2lCaE90aUp3UW15RXZNRDZjNE55dGlFTW54SGU4X05PbUxRbXJDcXh2SVlLbUNUei04bjNvV0xINlN5eUgxZExIOUdqXzBncGY1T25YeElTMk5BM2dwcQ?oc=5",
+   "date": "2026-12-10",
+   "theme": "world"
+  },
+  {
+   "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+   "source": "Carbon Brief",
+   "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+   "date": "2026-12-09",
+   "theme": "world"
+  },
+  {
+   "title": "Electrification and Renewables Advance but Not Fast Enough: Key Findings from the IEA's World Energy Outlook 2026 | Column | Renewable Energy Institute",
+   "source": "自然エネルギー財団",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iTEVDZlp4aVlaSDVYZ2xlejNEaTlVZWR1OGI4cHBXTWhPUEJFV1pGYkN3WGpQa0RJcUk2d1BsRlRFMEJSYWhkd3VIS0hqQjJpLWtuWGhVVEthc3Jyb0c1ZzJUUkxQZE9LMGtWNFJlVzRSbjd2bFM0SGRXUQ?oc=5",
+   "date": "2026-12-09",
+   "theme": "world"
+  },
+  {
+   "title": "IEA report shows 49 countries mandate biofuels",
+   "source": "Oils & Fats International",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOEFxSGhfWE1oWVcyNkwwdXFyV2JoYnk4V0dTMzA0RTM2Ni1pVlNqYm9jQ0JBQUt6dXA4NkhmamNORUR4UDhaN1dyQ3MwSEVWWVF3aUVBaUpMV0pXclNyTzEtVGNGYTZCbkc4Tk9LRjEwVUFlNGtzbTktbGFJZmlMMG5kWFF3QQ?oc=5",
+   "date": "2026-12-09",
+   "theme": "world"
+  },
+  {
+   "title": "$8.6 Trillion Of Expected Energy Sector Investment To Strengthen Global System Resilience",
+   "source": "MENAFN.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3c0eERlN0dmY3RpYUdMbjNfZHA0SUFIUjBUZklWaHBtby1CZE8zcktHWHppNFgyTnVDMDI0SjlqZEQ1N01mR2U1UEYtWExIZ2tac1p5VkhNZ1h4S21iVU9LblJNWUxoUGZjdDM0azNaZEh3RE1zdk5fZHdVdEtLTFhaVTgweGYxcXR6bS1Za285WkppbnM1d1BVSmhldEpQb2NrUGFMMVFYNmhKUDBXd1RNbUlLYTU4?oc=5",
+   "date": "2026-12-09",
+   "theme": "world"
+  },
+  {
+   "title": "CleanArc Data Centers on AI Power, Cooling and Energy",
+   "source": "Data Centre Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHVkY0VLeFdHN2RLM1hjaWh6d2NTU095aDIzQmhBNFowaUxlcHBKN2kxWUJ4V05HR1owTlBER29EUkM4a3c4dVNtTFlhdDFPYm9zNUtObXlaUTgyQm03ZHpPZXpmZnp3amlwYUVNNmdFZHVxUTRpWkRnR2plMmJOaDYwWE81am5WNWY3RDF2SzhaQVZlZ2dSNHZob2ZCN1FFVW42ZlNFblI?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid",
+   "source": "ET Telecom",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTZHcHJoVU9id3RKTXdQWWtpbmR3bDhLNjkyVXdpVDA0N25qMHBuTzdWS20yb2dFbi1sTkRuQlphNjVoMXpPTWdoek1EeXlnYVlQOVFVZkhCSDJDR3VGWlVEd2hwVmZhamhlRm8wSkhXRmgtekpndDZvME5kdWdkcVNxYWM2cEYxcXdQSGdHSVVGeFV3Qzd3OE9WUUVoc19QMVI2VEdXQU5wdlZYQjI0UklfYzNiY0c0VjRpV0JuNS0zTHZRUkR4LURSYlQ0X0d1eEk1VDRNSEVwQdIB3wFBVV95cUxNMmRDMFJ4bUtrbVR5ZW1fTnllMk1hVEJzMndrMEVOeExfY1VBRnY5ZF9GcjR5ZUNfdFJJNmVkLTRPWTlHcWw5dHo0MzlycUJ5WGJoaUJqemlSc2NSTXEyOERWQ3RkejFlN2w4ZFNRZi1iYXkwcVNVOHp2Y0VRY1FqbmxpU2licUV5bEt5U0RLaUxEY1Y0ODN1YmlybmFYOW8wbUMyZTdWZkNtTzljOUFvQzZaWEg3X2dxc2podHlLMnA4U0c4cC1kZE9WS0YwSEZPMi1CZXUwTW1sLVRmc3RV?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "From Gridlock to Growth: How AI Data Centers and Utilities Will Unlock Hidden Grid Capacity to Lower Bills in 2027",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNTdXOUFoeFg0MnVkakFCVGR3SHRXcDV2dEpuTFh6VnFZQ0o4dUZwc1R6RmZRaEZ2LTFqT0xQY3RDU3BlOUhRMGd6V0NTVGRaVmw0LXEzelZpa3Jvb3dxVEZjSWxZVDl0VW5HT193MjBEcTF0VEpuT1ViNEZRdTNIWjQzOVNxdW5nRU9KSHNVUnZMdw?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "What data centers really do to the environment | The Vergecast｜The Verge",
+   "source": "finance.biggo.com",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VZVVUSGNDWUhDTGtJU0RlaFY4bnE2eVJHSUVkZHZpb2FJN3FhbWFsMzg2UVlPTmNSMXc5M251dXcxUm1UOUZzbXRDZTRSOVo0cXl4MEZ0VVNYemlMeGZ3?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "Latin America’s Data Center Growth Hits Power Limits",
+   "source": "Data Center Knowledge",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLThhczBHWGFpZWtINjM3LTBxQnAxdXM4Z0dFbkwwaUVfZndPRmdXMHlVWGFsS2M1V1ZZWEg1OVVZY2ItcVdWWUxITjMtU3RtbzA2eFllY1VpaTNqYVNGVV9TTzBkVV9DLTJ1ZDkwNERYcU5ZWW9xVzlvYUdFZEFqVnRmamtJR2YyNzk3Q1BVcEt5cWtBX05Nekt5c0pxeHByLXMzdWp4aFl4WmpoOURRX1NkS3RZZw?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "Expansion of data centers could increase energy demand in Brazil 15 times by 2030.",
+   "source": "Canal Solar",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTURCUzJEaGItTzJjM0MybjM5Vmd6aFBhTTluV1hrU1RYYm5VVTU2dWJDbGhubjM4NFM1VHJOTlRMbThoa1JGUWtYY3BUOHk3MDhTVXJIQlV5TWxDOW42ZldHaEdGc3lndUlUelhGXzdNcnZva3Y5dTJjdGlNaTBlRzNKLVltRDg3R0t5X1hB?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "Supersonic Turbines Will Power AI Data Centers | Blake Scholl｜MTS",
+   "source": "finance.biggo.com",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xQW1tUkEtZGpqMDloQXVjQVYyMXpfcS1SU01WV0RfVy05V01fZmpOdF9WTWlYMU5oczZiVHdPWUU1aUk2MzBGMG9Cb3FuNWtWNGVDcjVIU2R5eW03Y0tr?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "Schneider Electric: \"AI Infrastructure Will Determine National Competitiveness... South Korea's Key Challenge Is Power and Cooling\"",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CWlI2UHZEUWp2TXlYUllubWVEME1BM29jS0NaUlI3Z0ZUcGtEM2lTN0E5QldKSUhqT0d2U19OTTBlazNtY0NWTkxfVlVaRTRISUdxb1JXQ180cjlQdVRfTk94MU1kVHpzOGlfQ3BuOEpSak1oX1E?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "Demand for cooling will rise in coming decades, outpacing data centers and electric vehicles",
+   "source": "oEnergetice.cz",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDRranRISTRIRzkyajZfcE1UWVRFY3djS2JJQkctMGYxOS0wWnp3MmlzR1VISUc2RmRMeTZVUlJqMDYtT0xzem5ta0Y2cE1sNUg5Y2pxc1RXdElpbHRyd0lxaXl1OExKdmdGSWE4TE50RlE0Q2UtdWY4UGJrWDZCN0VoRkpYTUJQRllhNHY2RXFfYjVWcHRxejBFbnNXay1kVGFGUlVPODQ0clM4MHNxVzZ5Mmxtdm0wamoxNWkzdnYwdWZEUzZiNQ?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "Need to Keep Pace: Managing data centre power demand in an AI era",
+   "source": "Powerline Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ08wN3hsMEplelpMOHgwcU14clNhdm5aTUVtN1J1b255cENLTldzQU0xN0tWcHhza0pfWWFkYUpSRTBaWFFoNXgwUGozRU5POTFkMmV3ZVVmSzR2NzR4eUNkSEswX2cwOGxVeWZPeklnS3VNVHMxcmpMQzVqc3h5bkJ3bDlhN2RsQlY2VXJUUHYzNlBVY1NpcUppTU0tMGpGbnNqaGN4enhEV0NKbDFvTHJONA?oc=5",
+   "date": "2026-12-10",
+   "theme": "ai"
+  },
+  {
+   "title": "CERC Extends 36.3 MW Wind Project Infirm Power Injection Deadline In Maharashtra",
+   "source": "SolarQuarter",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFo2YkE1Yng3eDg4bzgwelRJemdUT0pIWmVnODRGZHRsdkdkMDNWckJsRTVTRnU1X1U3NERxSnRJR3hUbjFTNVl5Z2t4Tnh2ejQ3MjVmM0VTN3pETU5Tc3haWkYtTEZ4VEdKRHlPbjNVRzF3QXg4N0p3Z0hBbklNWjQzbkFTZVU3dWIwTEVIN2EtYkpyS08wN3RtdDM0Y3J0b0N0SkRORlR4QUtYNWNocHdERlUwT3dl?oc=5",
+   "date": "2026-12-10",
+   "theme": "regulation"
+  },
+  {
+   "title": "Tribunal Quashes CERC’s Rejection of Wind Project’s Change-in-Law Claim",
+   "source": "Mercomindia.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGtEVXR1dFo1S1VZNVZ3RnlYdzdSSENwUWl6ZFFVTnY4UDh1QnlHS3QzandZV1c5ZWJfcXItT3oxZWJmR19zcjFuXy0yQ2pLV3BZSFpJVFZmcGpVN2hpMXhROFo5NVA0UnV0OXpqd0UyU29hN2RsOTU5dFYwa25OQzhoVWc2Q2p4RTZISi1CeFdDeV9qTkpHM0RfUy1xUQ?oc=5",
+   "date": "2026-12-09",
+   "theme": "regulation"
+  },
+  {
+   "title": "GERC Invites Consultancy Bids To Develop Gujarat’s Deviation Settlement Regulations 2026",
+   "source": "SolarQuarter",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWZzbzJuVEtMdHU4UTlyVzlCRUtiYmRGWkpYWGNoUE1hdzlpcm52VDlfeHNtX2hKVGtnaVFscnZXVW9BNzV2VWpsWjJoMHdPOENqOHY0M28zLXpPMHdCaTF2di1fUjFhR0xsaEV5c1JRSVBEUmk1c2RQckM3RTZRdjhwTm8wbFlsU2NGRkZ6a3hQd2RSbW9GNGtSOW50MjJRNDZya3dXTFBFMmlmcGtXMXJlbFBCTTVoaWtmTFNlSi1KUQ?oc=5",
+   "date": "2026-12-09",
+   "theme": "regulation"
+  },
+  {
+   "title": "CERC Upholds 100 MW Solar Project Connectivity In Rajasthan, Sets Aside CTUIL Revocation Notice",
+   "source": "SolarQuarter",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT3hHTnhpNTBpU2p2azd0d18ySGVlWDFyVUMwV0ZreHdxLU1EZmQ3UnZQcGd0MlM0SGMzSzRZTWo2alBCV3lvUWdxaEx5dHpMQWZPQVZ3S295V21NNXRnM09SdW5yUlFiMk9WNTJHU2tuVnBsNU93X0dDYWI5ZkFtcFNzcmY3M3pYTWZTS2tob1p4TFRvcDhRWHBudUJIMTFXYTRaWHJuV09ELU5kSjVva0xrZktEX3ZoS1JrWGFObUJCa0czMm9NYlIyRQ?oc=5",
+   "date": "2026-12-09",
+   "theme": "regulation"
+  },
+  {
+   "title": "Ministry of Power Approves Interstate Captive Power Verification Procedure",
+   "source": "Mercomindia.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa0dEWnFlMC1WVXhNeVVPSzhjWHBuSDNjbHFCTlNPaGFDSDAwLXlqb1N6ODlub2FoN0ZUODNqeGNDZE10cFE1bE9FeHpSYTZhQnRQOXF5cXZ6NW1YRGlLTDg2VmN5VkhGQnhlTmhSZXlVaXlwdXp0dTJ4aEd1MFRleWFtb3cwRmVaUzFuUTVoYjVSUTVHQWtJY1ZBUlZma1VPRW5Naw?oc=5",
+   "date": "2026-12-09",
+   "theme": "regulation"
+  },
+  {
+   "title": "Reforming Distribution: MoP’s draft rules seek to improve discom cost recovery and grid flexibility",
+   "source": "Powerline Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLUk1WUcyeF95TEZNNlV6U1pmVGZmZnlfaTZ4dm5SakprZ0lBRllZVmZ4RTV5WTEzLWM0Mms1UjhlcFI3VnJTYXhQcnd2N2FLSFgwZjdMOXZnV2pZQ0o0Zk50YUVkUU41WnJIb29hZHQ5MnM0QlByY1RmbDREQnFoRlVpNjhmdmVueHBQY0NOcXc0cmNsdjZrdGVsMnVSUXZEWFZVR0luRlVOQU9VaC1ER3VQTlZKYnlhalE4YTJ4ekJFR3I0VDg4d3g5emF6MUNYRWxKR0VXQQ?oc=5",
+   "date": "2026-12-09",
+   "theme": "regulation"
+  },
+  {
+   "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+   "source": "Utility Dive",
+   "url": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
    "date": "2026-12-08",
-   "snippet": "",
-   "theme": "efficiency"
+   "theme": "regulation"
   },
   {
-   "title": "India's carbon credibility test",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakVlOEMzUDBrdlN2RzhKOWwyQkxfWUZKVnRwMlZVeGJjVWZCZDlQR2ZrMHRsM19YYkh0RGs2a2x0WUhDV2NBbWdLNDBMZ0ZpRS0tbW56NXBWMElMbm82RFlDZm91eHMtYUw1d1lZendFMVFmYU80NHUtb2lEQ0sxRVpYZW1MWjdPM3M4ZDlTS0RlSWZCNHlmNzZ1eG40cG5EMVVOOElza1E4aUwtOGFVOUhZX01sQdIBuwFBVV95cUxOSUpaQ2RhV2tleGcyRUZUdGJhQXZ5U0luOHZkNzZaTHdnSklyZnYtbXJ4R2d1YW50MW5HU0ZUR0pJajB1SXptbFM4cVNzVDlVb0dsM1hrQk85eURpbjhJeEt6Y2FzWkI4cnRuN0I5MXJJQzVfdEV0LVh6bHF2QmVCcVlEWmR6LVlkdDlPczVSRnkwOUZqa3c2TnpHcHU5b0tPVmdtM0ZXS2trUURMMlg2Qy11Q3lhU3BJcU5J?oc=5",
+   "title": "Power Ministry proposes NLDC to carry out power market functions",
+   "source": "BusinessLine",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUNFOXU1UmpOQ1BxMlBYTm1zREhReURVX2NoZWluaVVMLTBlNVhmNk41Um9zanBLd0kwR1pkcjJnbkNzendQU1JEOXQxeGZJSzJVYzBjdU9Nd0tFYTdmRk1DQmF3SHRoZlZKNDQ3MzhyUkNWeGxOUFVoLWcxYzJMV1d6d01pOEdhSXhwUE1VQnpzcjk1SzFPdV9EV1NwQWNXSXFDcGZ0cXg5UUxQdGpaUG12TVRBNmJrTXhYVWhlbmpfdWptZXhpWjJzMFJEX0HSAc8BQVVfeXFMUG1DRTl1NVJqTkNQcTJQWE5tc0RIUXlEVV9jaGVpbmlVTC0wZTVYZjZONVJvc2pwS3dJMEdaZHIyZ25Dc3p3UFNSRDl0MXhmSUsyVWMwY3VPTXdLRWE3ZkZNQ0Jhd0h0aGZWSjQ0NzM4clJDVnhsTlBVaC1nMWMyTFdXendNaThHYUl4cFBNVUJ6c3I5NUsxT3VfRFdTcEFjV0lxQ3BmdHF4OVFMUHRqWlBtdk1UQTZia014WFVoZW5qX3VqbWV4aVoyczBSRF9B?oc=5",
    "date": "2026-12-07",
-   "snippet": "",
-   "theme": "efficiency"
+   "theme": "regulation"
   },
   {
-   "title": "India’s AI-driven Data Centre Growth Requires Integrated Water and Energy Planning, Finds TERI-Grundfos White Paper",
-   "source": "Global Agriculture",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdVhRdkcwYUs2cE9zRmNzMGxZbWFUU3M3bWFsdnZENFJwT3ZlMTBVcEMwWl9DVmF1cGpHQXBxNmx2Um02WDJ1bFV3c1Y0bVdEVDB3Y1ZNckJFdklKTFZDWllPckhzT19PWUhIMHM4ZkFmaktKb0hVNDI5QVQ1RDJGWjBpS3BnWXJMdjdkNXFPVjdHaHhUNFpUWEZoUGZrdzUzX0FMazQwS1FLdGo0WWQyYkQ3WVZ6Znp6VVM1czBqcDlYZFRTNGVlck9JUXNjdDM0aFFWNVVOYTZtN1YwT09nRE8tc3pVRHN6ME5NNl9qOE10ay1p?oc=5",
-   "date": "2026-12-07",
-   "snippet": "",
-   "theme": "efficiency"
-  },
-  {
-   "title": "Crompton Introduces Solarium Blaze - Dark Edition, Combines Distinctive Design for Everyday Functionality",
-   "source": "The Tribune",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRzk1ejBNclFTRU9Sd21YM0FOT2xFS0Y5M045NTRPQjRKNjdSZGVZMG5tU2JPUDRQLWVjeGdxa3dqUnRJdWNzTEhOb19VVE1xRXdtdy1ZbTFvVTBGUDJGOGhFRzc2N3RoWnU3TE9SRG5fOElrVFJTTVdGS0pPV3V2TUxadi1ZcHhwdkozcW54Vk9oRk45NjZYcjhCRlMwMmwxbmdhM1VwMUNNSFNTdmt0TjB5MGwta0JCMDVYS0J3UUsteWo4NzcxeE15T3REN0h1Tjg2aDFRSFM2WGpfc2ZV0gHjAUFVX3lxTFA2eGJBR19KMmtSeDdFQWduT09kbkFBakstWmJBejNDSFVBTWtpMFBRamlDRUNLN0U3cDZ5eWREQ0UzZUNRNzNLNll3R0lLX05vXzhEUEkzcUVsSWJkdFZBNTh2SlAzVE5MdFlHUjM2Vkl2cWhnOVozRGZLaWtKeWhRX3VXcU9SblJFMmplOFhVU1ZheEhaS2VRcVhWVVhUbVJydWR4OU5mOGJlTDgtQlZjUHRmMF9BWURsNlhoeTN2d3R4U1M2aDVQRzZuVmJ0S1lhMFh4eHQ3bTRyek90WC1kcXhr?oc=5",
-   "date": "2026-12-07",
-   "snippet": "",
-   "theme": "efficiency"
-  },
-  {
-   "title": "India's Carbon Market: How the Carbon Credit Trading Scheme Will Price Emissions",
-   "source": "IBEF",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOempIYVFFZUJLTklhc2ZxNFBud2RRUzV2MlEtanhvSVBvakdNcVcySnNfRXR4SWZ5Y0owZnNGdG5WdDIzS3RYbWppa3QwSkViU1F6S3hzSGpsWTl0LVRaMWdteDRWNzdpSkdyRU9MYVFHSERPbEFhVWJUdEMzZWlMa1dmYTUzdGdPZzRGb3R1TXl3UEZJNmxiUDJZV3N3NnF1TWx1RmFnRUxFZw?oc=5",
+   "title": "Ministry of Power proposes adding power market functions to NLDC's role",
+   "source": "PSU Watch",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjVNV1JWM1VjZjFMWU8zd21QaWFKdy1nSGYxcUl5NzFGbjNqejRVMy1CSDk5Wkh5TmtkOFRxMXA1Zkl4X1NqWFJLV0dJVHVseTFraldBRGlCYUdEX3VweUZCVW5aQWgzWExIUTljYmstVkhwOXdCVnhvRGpEYnhhRnVkamdRMVNLSkpUai01c1hwbll2UlhOd3lhMjl2LWp5cUxMWk5R0gGzAUFVX3lxTE05RFlKbkZITUo5cHFPcVJRTUVuWmxFOVBzOTFGQll6OUxhay1wOWdLYVFVNWN0M2hpUnBtbkUtcTJXMjZQVGVKVmJCYnBhZVctdzM1WkItUUk2clY1dC1PYThuVTlfZmJPQnZmQXpMVE5nclNFU2RCUDVKUjBnQXhOWDVLRzdoS043SFVmUVROZUVXOU1WUFVqYVJJRFVGcl9JX1dueWdOS015eVdtRjFmYzU4?oc=5",
    "date": "2026-12-04",
-   "snippet": "",
-   "theme": "efficiency"
+   "theme": "regulation"
   },
   {
-   "title": "Support Tool: NITI Aayog’s framework for sustainable data centre planning",
-   "source": "tele.net",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUJWdGdPSVBTTVFDcGtEWF9DRnY4WnlVYWtHV1VaUVVHNkNGVTJxMlltZmxtUVBKQWlsai1WUG0zM0JxUHI2emF0UjJ5TVpHUU9CdjNsMUpVNGhnVHVpQ1hqT2FVY3hwZS0wSkdpbTN0Z09iSEMycjlJR3BvbXJVcGwtUUtVd21SRVZydURTU3ZHYjhOWXJHQVhDWWFMd1RzOVlLY0RoNkR3NnI5Z3FzZF90aUhCZw?oc=5",
-   "date": "2026-12-04",
-   "snippet": "",
-   "theme": "efficiency"
-  },
-  {
-   "title": "HyFun bets on scale, supply-chain control and smart tech to build global frozen foods powerhouse",
-   "source": "AgroSpectrum India",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVpvN2FwOVJkX1BYMk1fb3ZQaDM4cHctMkxYallhQWZZS0dQOW1VeHR6Qzg5aHAwRnA5d3ZJRWZaX3k5eEZVTFBwOFBwaVhTMHZXb25ESHNvdDZNNVpGbXFUUHFxRVM2LW1YNk5jT2VDSFNRR0VCS3J6aVBzSVFsTHpST1BVVEFKMTJUWXB5X3B0T0JHU2ZINGtkV3lxQzA3MmJHSFRLcnExaDdjMXZSWnNLV01Kc1ZCdnM3VlRXMldUcGYxQ0dEM2w3ZFVISGRYajl1UXl0S1ZNcE45?oc=5",
+   "title": "Beyond connectivity: Decoding CERC’s fourth amendment to the GNA regulations",
+   "source": "Bar and Bench",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcU9neXZsNHBvT2w4c2pVUlFuVFM0ZWpjLTV2TkVNOFA2dlFZMzJyejk5cUU1c3g5N3hra2RldFh2TlEwQVhBV2tOZnRMazFZMGRGa0NHc3BTZTVPMjNuZnlJMkFRYU54SmFOTVc3LUpJTkhPWGRoVUMzOC12R090SUhvZmx0eC01cXExM3FTN2ZOT2tpVjVDa2dPZ09sNXkyMl9fOHMyczFYRDF0V3ZsUld4UVNJTU1rMVFwNDFjVTDSAc4BQVVfeXFMT1ppd2dod2NXWHgzSmtDT1NDYjlOTVhMLTd3YmhobUU5d0J4WWpBRUZYT2lzaWswQ1loelY5RUNfVUt4TU9mYVg2Z3dpQWpXbkxqNjBCVElpRTBodk1aX2F4cTQ0SHV1Y21jOXJvR0RsVGQtNV9ROHJoWHNOZEhuNTBMSFVpVnhSYURWYjhQZWRZbHA0SlN6VGx6RFpSZ3lkaEFHZzlXMWRORVRXSC1MQ0JKWFFhSWFDMTZFbzJUeVhDRVVZdE9uZHlTY2k0SGc?oc=5",
    "date": "2026-12-03",
-   "snippet": "",
+   "theme": "regulation"
+  },
+  {
+   "title": "NEPRA Approves Rs2.86 per Unit Power Tariff Hike Under New Quarterly Fuel Adjustment Mechanism",
+   "source": "Energy Update",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSk9tSkZUdUhGTDVZeUVqUUQ4Y0FoMXJrSjgyZW5KWGxjRlNDLUZOdW55RUFFTjJYQkhndHJ6aHlDMkdna0tzTWRDSkRWWUJpTVBmaXllWVZXUllJb1A1bXlYRXZzZkZJRkdCQWdwVlZBbWozN3lvZ2cya3ZYeENvY1p5UWI3UENyU3Nia28weVVFVFRJTE5saF9YRDRLYWpKYnBtTVNJQTdRSGtHTDZRX2hsSHY0QWNFZkRNUkVKY3ExVURMSkE?oc=5",
+   "date": "2026-12-10",
+   "theme": "tariffs"
+  },
+  {
+   "title": "110% electricity tariff increase catches South African residents by surprise",
+   "source": "Bona Magazine",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTdheExzU0MyM0tDMzVQb2FiZ0hoWGdDZ0QzWFlScTFxV2lvWTB4N1Zsam1sa0UwRGNUY296cUFDcEZuS1ZxeHJvMjBZUm9VOFRWVTNNb1JLZDQtbDRDc1Z2QmJHOFhCbnRyQmx2dmMtMU1uaXVjcmRYLU50V192bUxuTkh6Tmx6cVhfRUFsWi0zd05hSEg3dWFCclhWdFZtOU1HX2I3Snc0RlJwSEtRdHZDSl8?oc=5",
+   "date": "2026-12-10",
+   "theme": "tariffs"
+  },
+  {
+   "title": "NEPRA approves Rs2.9/unit power tariff hike",
+   "source": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzlPZUFURkltakpSNS1ZZkpDYVFLQkV5Z0pTdWxNbXI3VU9oQUhLWER0dnNNeEY4WmdBeFA2bFhzNlI4YkNXS1NILXdpVDg5ZFdkUTFNYnRuai10MHNYMjYyY2ZQTkVMQTlVOTE4WUpqbjBveDd3VmJ6NGRMZTFITlhzaEXSAYwBQVVfeXFMUGw2YXpLTGd0dm1xNXNfd3hkVTQtQ3pLV3ZYZWo3ck1wVEltclBrX25uRWQ3SEtWRGd5ZVpxSFZmR2MwRkpJMFVvNloxS3dOTWF0NjNYS0ZHcTN3T1o5VUJqZ2NrNkVHcWtPTVpsZ1l6ZnV5LUEwZEx1T09TUHlqdHNrWG9QZk5VZXZmTjA?oc=5",
+   "date": "2026-12-10",
+   "theme": "tariffs"
+  },
+  {
+   "title": "India: Daily average IEX prices rise 30% from Nov'26 as buying strengthens",
+   "source": "BigMint",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXEtaERmX0gzQXhOMWowQmRnLUlZRVZqX1ZoZ3htR2w4RHdkS050czNXZ1ZmcGNiN3VpcDNQZ1huX1dDNVhCYWlvcTlaWUdISkJSZ1BlRnN2S0x1cW1PYnVKaFR4U2xaNmxpakpwa05IN0NZY2hFQTdXdlYwMHV2SG1hUlRwWDdIekd3T3lxbWU0Z29UemZGdnIxNktkVTE2QTZsS20yYzVSZ3JRWUszWWJ5a084QkNnemc?oc=5",
+   "date": "2026-12-10",
+   "theme": "tariffs"
+  },
+  {
+   "title": "Trump Turns the Screws on Europe Over Energy Prices",
+   "source": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLTVIV01jRGVHWDhBaFlSN1BKVkJuQVpRNWk5elNpcDJqSTBhMHN3dy04Z1h6NDQzZjJqMEpSMUl0emFvVmZaOU40MEpVN0NfTDdzTUcwZHdRemdoczNJZ0JranA3MEV4eU1GeWt4aEYwNWVrX2hOVHVlTzZwdk41eFpfb3JsMFhtN3c?oc=5",
+   "date": "2026-12-10",
+   "theme": "tariffs"
+  },
+  {
+   "title": "News | US inflation cools to 3.7% as energy prices fall",
+   "source": "CoStar",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV09DZE5WcWtrcE43V2tqY3B1c0dwV09OUzFQQzNjY0N4OUtMWlVRSjNWQ2NaQzkzaDRiZ0w3R2hfZ1RtdnhYaEY3RUJQaW8tcHRiMndYWThibzNhTEhjZkhuVG5QWC16Y3VfY0wwTUFxMEY5ZVRBTEFjTVZoZXVFdUo3bmxRUWhDMG5ZTEtKN29SaE0?oc=5",
+   "date": "2026-12-10",
+   "theme": "tariffs"
+  },
+  {
+   "title": "US CPI falls for the first time since June as energy prices slide",
+   "source": "The Financial Express",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHU2SFNkaUMtenFwelNaSXVZWExlbmhLcEptZlhVbEVVR2VsT19KOUxVVDYtZ0pxR0ExeWJDTlNlV2hVdTRSMkIxV3NmVmpwQ1pueUx0N3RjdFNXZy11Nk1nZy1mWElnUjlEWDY5a3NUVU1pYUZnUU16cGlzUDVjMGVmOGNkT09qVjl5cVB0SFJCSm9zalZnMlhsUnRkVUdUdGR2aXVQUjhBOEVVVnJiOGs3N3RibktJdTc5NHFaMlFnMm_SAcoBQVVfeXFMTWt4a3d3eVg2Yl9tbFpfbzVObVRrcXltbWZQSjg5enVhcWZ0MkhkV0Vndzktam05SC0weGpVUVZkODh1WmViMVU3Q2VTVXV5MzR6cHh1N2hPWXNrQUFaSDZhbW5DaTJ0M3NJVDZfYnZFemdxbE8tNktDTDNrVFFqRkN3Y1RleXVaT2w5OF9FdEFrWHBQRHpYeWs3WTRsRVdHdDctNmZxcThpYjZVVGFTdUpScmZ2MGw4MTBUdl9EYlZZVTZMNUk3OHIydw?oc=5",
+   "date": "2026-12-10",
+   "theme": "tariffs"
+  },
+  {
+   "title": "Jharkhand utilities propose major power tariff hikes for FY 2027-28",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdlR1MFh3ZVc5VHQ0blNKdEttaWNvZzVnci1FWHpyS3R6cUt4S184bEhiSnZZbFRtdmRVM1pZay1FMWF2RDh2X2F4MDZGNUNhZXppQlNYaU45ZmtZdWlzZGEwVm55V0h3TV9sZHhmay1BalhGckVUS3N2RnFMNGxIUHVyT1BES0xmb2VwWEg1UnJSTjBQNnRMR18zbWFXSWNvcnU2MDFyaG5YV1paUlEyOEkzOXRzRkRzaWNyRVlsbThOZUVabDJFQXhUazRZeGJCcnJLQWYzcHo?oc=5",
+   "date": "2026-12-09",
+   "theme": "tariffs"
+  },
+  {
+   "title": "Ekurhuleni residents slapped with power tariff hike just before Christmas",
+   "source": "Freedom Front Plus",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXp6V1NreHhHNFZnbjV5X3FCOGl6Tk4zR1FRSmxkN3ozSWpCMjFlNHRxcjFIUUV4NlI3b1ZpSjdJTjQ5TkVMOXpIWWMxaFlZU2VSa1NyTDRUYlVtdktNb0Y4QVQ2STdJd0pqaGdZVUtnOWdwbU8wZWhJdkZZOXJ0S21rb3BDY2ZNeV80Yy1GS0VqZ3Z6am9NNzdWVi1Va0IwdHFOV3JwMHBZUFpfcnFzSFlqLXVTZw?oc=5",
+   "date": "2026-12-09",
+   "theme": "tariffs"
+  },
+  {
+   "title": "Nepra approves another hike in power tariffs under 'forward-looking fuel adjustment'",
+   "source": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWRXalNOdHRYemhUYU81bjA1RW9nT2NJdVowMmhWTjBCQVcxUjZrNkNwV0c1cHJJdVdDaU96eklBcHZmVXdTZkthWjliZFE1bm1HQzk2WUEtaUhQZl9KVzFXT1htblRiWG0zYU5PUXJlSWZJcXZOc0dRMU4tS0w3QVU1YXRHT1dDT2plb0ttTW00QTZPd3hPSkNmLXB4MGtDZC1HZmlrbktjN2loSzk1Q1R1aHNxZw?oc=5",
+   "date": "2026-12-09",
+   "theme": "tariffs"
+  },
+  {
+   "title": "Mitsubishi Electric Trane HVAC US Brings Established e-Chiller Technology to the U.S. Market",
+   "source": "Business Wire",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTVpQR0ZzdTA0a0UtSk1QeEsxUmpGMzMwT3YxS0Z4WTl3ZXdrbThKaTdrV3ExU0J1VEZPR0VCWTJGWWdRYS1XaDlHOTljWVRjV2pKUmtKVHpocTdfUmtyclE5M0JrQnY5a3ItR2NFY0tnbXRTU1hWVDZ4dVQtRnB2VU1VaTYydXBlR2o1MFVKSzVBb041emFzSDNPb3NpVjZHUHdFQ0V4SkVDVEdERVRKNlY4N0h0NkR6OXU0WVJVcy1rcVhfRnJMVF8tczhSLXowMWZHa2U2VW1OVm1nMzVFUjljNA?oc=5",
+   "date": "2026-12-10",
    "theme": "efficiency"
   },
   {
-   "title": "Data centres: The digital backbone powering India’s next phase of growth",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdFRpbm1aOXJfamVZeEltVm51Vmt6dVJ4OGRTekY5TTB4UDZsNGdQN0tVMlhpVTBDM2E4SVhNWFpnYW5NaVJ5NEFTVnJOQVh4TkFKZ0VzYi1IVWNZOFVIQ0JWSUw5LTFwa2o4ZTNGM2UwbmwwZTdYZk9fendvSnBVSUhqSkxYXzdNRzFva0l6dERkZ016SVk1anU2Rmw?oc=5",
-   "date": "2026-12-02",
-   "snippet": "",
+   "title": "Energy efficiency and accessibility on the chopping block in a massive government backstep",
+   "source": "The Fifth Estate",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVzBXaEUxaGdQZGZPeERpemZRRnZWMG1tc1p3MGp1SjRBa1V5VHRJLTl4VGMwVkVmWWVmbm4tWV9qV09qVTBNRXFDQ1FMc2ZGZktMbk5wTjV5YnR6a2NlNXp2OHR1MkxUa25oSkdQbnAxWE8wLTUxcV94ZWRockpHQU05aXpaN3lKUkU5dFJGV1I0dzJaLXNvOGI3dkxIcjVOWDJtTFRMWUlWdTF0MHdjRzF0Ulpzam1JdEJhMnd4RGo1dGd6ekhWQnJ2Z3FmUQ?oc=5",
+   "date": "2026-12-10",
    "theme": "efficiency"
+  },
+  {
+   "title": "Australians deserve better, more energy efficient houses – not hotter and more expensive ones | Philip Oldfield",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlNSMGNxWXFlZk5PYjRER3VHRjRQRVg3ZGpCbUhULWowblMxV0tRMkhRSk1tQXpxdjFMX19UUWsxRmVZclV0bEQ3d1RoSUdVU3FpRGNTdWlfMEhDMHVRZ1Y3LW9VRGV4cUNvTHdBcHBLTUpfSkVXZUZlNWMyb0dreHZmSXZBTGhZTVdOMm1FYy1sMURyNkg1R3dwRkhCQk5sMWJ2NU5HTkNfdEpnOG1mU2NrRlVCN0xjd0hkcDg3RlVKYzhxLTVCVw?oc=5",
+   "date": "2026-12-10",
+   "theme": "efficiency"
+  },
+  {
+   "title": "Siemens leverages industrial AI to enhance building efficiency, smart infrastructure in UAE",
+   "source": "www.wam.ae",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3pwR3Q0SHg4U0dEVkVIUW9BY3l5MjZ2V0Rfdm15YmJTMzVqQlhtam5fRWRvWDZxTEtmdTdCS0hTdFVJelRlOUtqb0ZEeVBERE1VUk9lX2xYa0tEMURzVENvVWpWZDdJZGhnU3JPMDdrUGRGT2pPa2VWY1BMbnJKMG1xLVU5SDlpa0FB?oc=5",
+   "date": "2026-12-10",
+   "theme": "efficiency"
+  },
+  {
+   "title": "Nearly 2,000 Costa del Sol homes benefit from energy-efficiency refurbishment",
+   "source": "Sur in English",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaFZib2FGZUphSXFCZE5ZX3NZWl9BSy1lcE9rUDZJSEFjUUVOYXpIZHZOYldFb2xCOWRSeU02TWVNYktiN3Y4MWI3dzhDUzAyamxkZzE1bnpzSnFFTHJfbklUblY3SGlsaTVTZTMzTVZyNnBWc3hybzVIbDZpX09ORkl3aGp1WFluYnJweXB3U2oyTE11ekpnSVFlWQ?oc=5",
+   "date": "2026-12-10",
+   "theme": "efficiency"
+  },
+  {
+   "title": "Ontario region recognizes energy efficient ‘greener’ public buildings",
+   "source": "insauga.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVJVYXFFcXJRc0lDc0hsaWZzcHdnNTVQQTZOa0p0a0dDaFZEa1lIMTNlZzlXWkhQcFVDWl96dFotWi11eVF4ektKR1ZuZGtsODNheGxDa3ZFSEFFXzJkWXdkVlBvLVhZSDQxS044UENsZ004MTd0Vl9ZaW05Qlk3MnNKQ3VydjE0amVMeDk2UGI2SExLRnBV?oc=5",
+   "date": "2026-12-10",
+   "theme": "efficiency"
+  },
+  {
+   "title": "Geothermal Heating and Cooling Can Cut Costs and Carbon in US Buildings",
+   "source": "TheCityFix",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZkR2M19nZE5LUmZZd0lGYlRfYzZlWHdVUGdha0pVTnlRY1VFRktybzdpZ1pFdVhuUW4yNEQzaDRKRDVEUWtVaUZhOHFpaG50aDcwa2RJN1oyc2k0ZXZBWkhzdVU5RW5jY244SUtCeElTN2tHallEa3I0VTVRbzNjSlloVkVCZGJRQ1Fwb2UwOEhnR2RXTEZLSmxYRnVlbEFESnc?oc=5",
+   "date": "2026-12-09",
+   "theme": "efficiency"
+  },
+  {
+   "title": "Balancing School Indoor Air Quality and Energy Efficiency in the Northeast/ Mid-Atlantic",
+   "source": "USGBC | U.S. Green Building Council",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVlXdnhRb3dINGJGNmpvRldYdDNNNDBNOEd0dzR2dUxUaVFXQ2Ywbk5xOFBvSElMVnlVenNMQWk3ZU1icllweXNPMVJZa0gzMzhMZWVtaExVajJ5OWZ4el9kTTljTlZITU14WDJGY25HR3hzRmpYV09RLWIxT0xTU1lkRHBDaC1TOF9yTGFGQzZobzhteW1yaGF4S1ZrOFVSWGE4VGlUcGhfWGph?oc=5",
+   "date": "2026-12-09",
+   "theme": "efficiency"
+  },
+  {
+   "title": "Carrier Launches WeatherMaker Residential HVAC Brand",
+   "source": "Refindustry",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNWduQ2VCZU1HdmpNcUpySjVWSFdyU0l1LTZ3Sjg1VkM0X2wwMW5hVlhqV3pZUW1jYWI5SVExX3ZoT3ByeU9fVzZEYWphcUkxNmJycHJJT2diV0tnVG5WZTVmdHpUZjktUkRPNnhLd3J4NTEwWlYyRWVKN0R4Ql9jRHI1UTdZTXgzekE?oc=5",
+   "date": "2026-12-09",
+   "theme": "efficiency"
+  },
+  {
+   "title": "16-Year Conservation Effort Keeps Greeneville City Schools Utility Costs Flat, Brings in $440,000 in Grants",
+   "source": "WGRV.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzVvZ3pRdXRDQmxyUjNqNkhXV18wM3JGS25HZ29Gc0lfazJIRDBXNVRpUWtQdVJiSF93Q3IzN2kzZ0U3ZjRsRVFPMjFqTzZTSXA3ZFp0dVMtTjZxN290YUFwTW5DSmhWbU9fTkxxWFJ1SjhjQkRNRW1TOUNhckhYTzhDRmFUYzBuZTRweXRJZmFSYUh1SHd5dWR5UzZIVkxoNVdFX3dPcWRCdlJXYUdIa0VLWDZSZEpjTm1aZzExZw?oc=5",
+   "date": "2026-12-09",
+   "theme": "efficiency"
+  },
+  {
+   "title": "UN land report: Five key takeaways for climate, food, nature and people",
+   "source": "Carbon Brief",
+   "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+   "date": "2026-12-10",
+   "theme": "carbon"
   },
   {
    "title": "India, EU agree to continue talks on CBAM issue",
    "source": "DD News",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQclViNTJlYkRNWnNMcHdzUUM3elZOYkRlNjlyUVotT1h4aUxTVkI1VXNGMlNSVmhKVFVRX0ZGeXdCRUk0OFhXU1RPVGNBOTdRYUpOMXNRVHd0MVBIVS0xQXJVSHdhQ2pob1JWNEd3QndPQWlzY09YcUstQW0?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
    "theme": "carbon"
   },
   {
@@ -237,15 +549,6 @@ window.NEWS = {
    "source": "ANI News",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWTAtbTJaRndCS1pZcFRTRXdpaWU3UWZvblNCVjdFeld1SEJ0RlhwT1pLVHpUX2FmT25fdTVscTdJVHJ5VkV4ejI2cGY1RU1IVkJ2N3MyUWR3MmVDclBVRXhFVmdFVnlfaWdnV19sbUJCUXpCMVVfUlJjc0dGV0FDUGVVb3dqeHZBeW1JY2tLTkVlQjd4WnpaTnlyQ09xaUN1RzhrZzlLZ0tqYk5kRG5GQzFIV0pTRzZTa1J0THVNZ1VFc2EwamxPRVFNczh1RkVjS05v0gHaAUFVX3lxTE1UX09WalZ5X256RlRUcGZwQnpsZmNpT3dYd2xRNlRuTDk1c0Q2em80bzE3V3dHUFh5X3llSjZDcU1nTmFrLWdicXM2OFBsTlptVUFtRTl6anRQN0JfbjU5TXlBck5Gak93UEh5UmtUTVlMRUN6Mldjc0pLanNFTlA1Y3FtTUFNdHd1NGlaZmFQYVVTc29Xd3lBOHNYQlpMY0JDYWtucEpWclBTakVvSjEtSWRGai03ZUptTV9IbHlWU01fWmtjM0FxZ2hZZlI4LUNJZm9XV3VDdGFR?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
-   "theme": "carbon"
-  },
-  {
-   "title": "Precision meets PLI power: India Inc finds a backdoor to Europe",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPNGhLMktCbkZBTWVDam9RbEhSRGt5dWhET19JT0d5LUI1dndrenRla21GeDJUTXYwbTd4VTdDczJRdW5aZGdSa0M4anRyUWNaM2ZoMEJPeWFsU1huWDlZMGo1Rk9sU1BVTFVrMk15alZDbmhSXy1lT2JfdzVRX3Q0dmNlVnRVcjh4U09xN0otTWtDZm9DaGhIUDdoeTE1TUNGNDNGY2J5VkhXRUg4QmNKNFhYTGpGZ3l1WjVrYXRfMldPeUlETDF1T2toLWk5aV9WWkVDUmt3NTd6LTlzcXcwbEZ6V3M4QVhqVmxoNnVjem82aGNWdUZOSTk3OHJtS1ZQS005Y1lOQ3hNNk1qRE53Zm1jbGJTQTUzR0NXZS1OYmMzMFYxU29n0gGsAkFVX3lxTE8tRkJrXzFONzVxZDd3SGlFakFYSU1ReG80b3Q3Y1NnRGgta3h2TWNhTmFid0RNN2dnZ1o2VW9GQ3NXSGh4ZzBSaWVzck1tS0FOWjlsU2VTWk9aSk5uMlhKNmNqaUVqdThMRExFR2dDenVMQlNxSHpGWGdoZXFfaXZ4UnY3a1FuTnpQVnJ5c0d5UG1tSk01RUlXdlJlUDhpOU43MzZTX1VVUm1BTWVvZFRrNVRWck9VMUhQQmE2NlBOdE4tRkQtS2ZOVGg2czBsNEtURUdvM2RPcjA4YlZsX0szbVdlRF9QZGRSdVJHRm5TNVVyRDNkUUJhSWM1WDRNNXdLOFNoalVfRlh5RUdnb2FiM3ZTX1RXeHVOWmo4d1o2bjhDYTk4bkRPNlpxNw?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
    "theme": "carbon"
   },
   {
@@ -253,7 +556,34 @@ window.NEWS = {
    "source": "Asianet Newsable",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaGVLeGFQXzBvTTBFWUpsS3JFYXVpZ0d3dUJvTGp6WjlTWGJlVmlMWEI0Y2hSeEhrTkx0eDMyNndKMEU5U3FPMkVTRDRCYy1NZDJNVXI0NnBtQ3B6MF9BRTl6QkJhU18zcWgtMFY1SkFhT01HbzE0anE1ZkRSc042cEltWjRrYmlaWG9sQ1Vrb3NNbWM0N04zSTF6VC1uXzhrMXBvY05YV2ZkSFM0TlplLS1BbEFBN1BGLXRQdUlBMERXc29XREdydmU4NjZlV1XSAc8BQVVfeXFMTWhlS3hhUF8wb00wRVlKbEtyRWF1aWdHd3VCb0xqelo5U1hiZVZpTFhCNGNoUnhIa05MdHgzMjZ3SjBFOVNxTzJFU0Q0QmMtTWQyTVVyNDZwbUNwejBfQUU5ekJCYVNfM3FoLTBWNUpBYU9NR28xNGpxNWZEUnNONnBJbVo0a2JpWlhvbENVa29zTW1jNDdOM0kxelQtbl84azFwb2NOWFdmZEhTNE5aZS0tQWxBQTdQRi10UHVJQTBEV3NvV0RHcnZlODY2ZVdV?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
+   "theme": "carbon"
+  },
+  {
+   "title": "Cabinet clears India’s climate targets for 2031–35; emissions intensity cut target raised to 47%",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHJEQWZjNU1wclF1d1hGcURuZlNHbmpPRm1rOEtSQ3VxcEhDeWR5ajU3TkpzRTZpUlQxOE8ybVowbnBuODgyUFlWWFVPSlg4ZFpiMDcxY1V1X0YzcWFjNjE3d2drZm1vTEp3UlBOanJQLU5Ncmd3WDBQTl9hTmJxSGplODA0MWJfdi1aLVphNXBDVVhIYnB0Z3ZIQ1ExQk03Wnk3b1NVQzZnb2t3TlQxVTR4bWdRY2FpVHNN?oc=5",
+   "date": "2026-12-10",
+   "theme": "carbon"
+  },
+  {
+   "title": "Meta's Emissions Jump 45% to 11.9 Million Tons, Putting 2030 Net-Zero Date Under Review",
+   "source": "ESG News",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xV181S0toX3UxMTlHMVg5OExjdlZWdURuN2RQdmxCM19FQUZjOVlSdUhSU3RLbHBzU0pod19IbmVZZXotX0FOQlpEa1RfMWlMN1hGMEpLYXhtR09MLTBuQWlVM1c?oc=5",
+   "date": "2026-12-10",
+   "theme": "carbon"
+  },
+  {
+   "title": "Radisson Blu Sheffield Becomes UK’s Second Verified Net Zero Hotel",
+   "source": "https://safariindia.com/",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqeG1xMERyVTBjWDNpVXlDMlRvSHlrX0M5R3BwR2xoem5ESGdkSmlIUjdwZ2NJTmVRaTFnenlUNGpTeTlTSVo5dnplRkpzeUtoN0lsWWZOaEttNXNYX1FyVEZna3RhRTlBTGNnNV9RdDA4NmhzNnBjaEN0MA?oc=5",
+   "date": "2026-12-10",
+   "theme": "carbon"
+  },
+  {
+   "title": "From energy audits to selling carbon credits: How an Indore entrepreneur built a global business",
+   "source": "Business Today",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdkJKczB1cEhtaDY4TmJUd196dzJfOHNHSjdsaFRrTjVoZzVWU0NhZnkyTDNaSDR3YTVxVEdqVE9WNkZxUUNmb1NySDViaDRxazFQOWN5QVI2U2NKdEVCV3JNTC1fdURoMW9ZMXJBcFB6eFU4alVQdzkybDZZWUZwbHBtekkzeWVUVGl5aEpoNTd5eWFaWjJKMUo3SjdhZG85ZWs1dnBzX0pTUnJBZGZwZllFa3pwQUlGclVXaUZoNzNmczFZZVV4SXc3R2J1MFV4NTVCLVBtZlFNYUtKcGpkVTFrRURsXzc3WFJZbXItUkR3MUNPSG52YdIB_gFBVV95cUxONk1UdHhlVXM1cnJBRUZwNzdjc19Jd3dia2Q5TVlXa29lNDRFanIzajcyYUFManFTZWlIT0RGWjVjRHNUR2dOYzYyc2JiLXNzWklCNm5QbmRtT3RlZXBGQk9ZQV9CWmtYb0lIWTRPUEJaTkY4S3RtTDBQWWpzV1UxMTdaWkhQeGJ0WEp6SFNCaEV4ZmJoaXJhbEpjOEs1SUJYTzg2a1ZCVHlPNDBQSjBQLUxXVEZKazMzOEpzNS1PUG0wVk1FNXgxbTl1ckJyVmlsMktUemVjUnpURm5ZU0RpZFdtTEJpQng5T3VmR0NmUnp1bzlFSjNtUlRLSC14dw?oc=5",
+   "date": "2026-12-09",
    "theme": "carbon"
   },
   {
@@ -261,7 +591,6 @@ window.NEWS = {
    "source": "OdishaBytes",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX2Q4cXhEaHNpX2dMS2JLS0ZiOVRRQzV4VEg4S3E4STV1SkV5eEpYb3ZlZDA0T1ZRQWJFWlNwMW5PNklST1BUZ1pBZ1FCRkhqbnpkU3J1ZzR2dmg1NlRHNVkweFdfVFotZjV5am0zWWpCWjdXdE1ncE5RNDl5UGlyQ0czUFdrOWlaTmtyTkVUYnZFanBDanBDZ08yUzFYUmhXbWlOZmc2dGlscHpVbUQtVU0yc9IBuAFBVV95cUxOZTNRNGVUbm5kYng3SDdLX0JkVXpiNEJqWm9qbmlfWWFXdEM3dldNWGlaWHlUMU9rUzVMSkI2YWFmdTFhWjVPX2xBcnFhZl9TMUJqWl92ZjRNMnZsRVU2Z2lrMG1lWEh1T3BCOC13Sm9fNFpwS3ZIajBLUEJPdzQtTnFvU2lrZlpncThaRk10ZkRUNEVRV0F4d25uOW5Eb0xTZkxZT0twMDEwZVpjQk1Yd3lHc0NPdEF6?oc=5",
    "date": "2026-12-09",
-   "snippet": "",
    "theme": "carbon"
   },
   {
@@ -269,255 +598,20 @@ window.NEWS = {
    "source": "Manufacturing Today India",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdENpX1dhSjcwVzhYQjZtVGNITjB1cEtBODN2eHlLZi1ZUzBSWGpLWF9BQTc3MGVOLWxCWkhOamlkR1hWbFVFWm1UYThEc1dIaFNhM2ItdmdJWWNMZWNCOTN5Zl8wRUxQUXFyeEsyMnF0M3lULUhaTVB3eGpGb0RTbEtfZl9JMHNIT3B6TWFtUXZrZkM0YXN3V1k0X3NvUnA2S3A3MUMyNE1ZSXJJX2Fxb3pyUE81a2J2Vnk1N25YMkRSVUIxYTVnRGVQcmg?oc=5",
    "date": "2026-12-09",
-   "snippet": "",
    "theme": "carbon"
   },
   {
-   "title": "India, EU set to sign FTA: Tariff cuts ahead but green compliance costs stay",
-   "source": "Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM092OWs3czB4TUJleTFDLWR0UzJtMWZFbGRtelFFUXc3NXhKZFFGNHBLdWF2WjRTbzQ3bDN3dHk3UXM0blB0SEZ5VWcyVkhqR3k4ekduSkVqOTBiZldmMHNiUnlFcjJPdVhWaWdRNXRKb1ZKbXNEXzVfdW5BcmVsWm5rWjZ3ZVFoVVBhSUNDVk40N2RVQ1UxQkRLOWtPcVRmaElWMG80S0pnVTBHRVRLcmdPd1E3Z1FJU25QaFpCMUVBNW8zSWV0QmY1VdIB0AFBVV95cUxPRFo3eHV6eUlremtqQ3BjYlhYNUhqQnFnYk1LUE1FUkxDazV0M3FTTFJobWZ4dXBYSjNfNEZVQ0tzalg1Tmk4MjBTaFVXOTc5NE9TbkFZNlpidmJ2ODNrRk5NMUp5eTRJa2F1Q1ZzZkhFUk5aYWlDcVlVRXJfdlhpWHZKM1V6ei1EZVRwRXBjY3ZUbkItLTlLdHBEWGY3OXhXdlh1X2VOSXBHRkd0NEM5dW43LUhiSWpFOVRTLUNEempYTU51QkM0WlBLM0RpSnlK?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "carbon"
-  },
-  {
-   "title": "India, EU near FTA with tariff cuts, but green compliance costs remain",
-   "source": "FlipItMoney",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0JKQm9odEpuZmlaSkl3bXMyS1RYUjRoMEJibjlJdlU4b2luSUlBR0tLOFZsdThQaFdRMFZBOFRTM0JENmJHa3FuRFFjdGVDOUFEM2l2TDhfLUdHX3NBVWhMTHhSd3MyTkZiQVA0UzhaLTQ5RFAzRS1Nbnk4aU1tWjRFZkdWQXl0SDRkY3ZUS1lDdE1WVExDOHJYUQ?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "carbon"
-  },
-  {
-   "title": "Hurdles For India-EU FTA: Seven EU Green Regulations That Go Beyond Carbon Taxation",
-   "source": "OdishaBytes",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzZjeGZtdlR0Tm9sQjJ5Q1lJUjdHN1NHekJJbGx2bnV6REc0M21ZTzk4WTlKUHdldDhsaFBSWWd3ampZX2xmekE5ZlIzU2FfTXdqdEVvdUdEYmM3aWpTUzA2VEM2VkJBcWtDY29qYWl6VGk2M1VmS3d5RWFMQUxYQWR6dFlud01fRlY0N3NUQWNmd19uSE1ZaVRwVVRoNjFNTzNDSGhCcDVOUnfSAbABQVVfeXFMUC1nbFNHSHo0WW1pUF9DNHBsZU50TXM5b2poaG9kNHdEOGQ3ZHI5Y0hKVWlURjJXZXVHN2Q4NkZncEpmdUVrc1FUYnVMOVc5OEd2OFZQVm1qQkVwbUp5TWpwNjJEZ0ZxWlpMQWNxMllteWFuTWd3eWRrT1g1UTR1U1R6VnlPTVYxVHd2d3ltdGtYZ1ZzSm5nQzN3dVlVTnlOSlFVRms1c0phbEZlWV9xN1o?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "carbon"
-  },
-  {
-   "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-   "source": "Carbon Brief",
-   "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
-   "date": "2026-12-08",
-   "snippet": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called… The post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Carbon Brief .",
-   "theme": "carbon"
-  },
-  {
-   "title": "ETS Reform: Council and EU Parliament Complicate CBAM",
-   "source": "Steel and Stainless Steel News",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaU5UTVpFUllwQTVrQ2RGZ3hpNUpZNGU3V0NmZk9xOVJCajZIR3hrLTFROElhLW1JUGZNb3hBdHJCZXNhZEdINkpGODkxZEpMWE83blA2SlJKa0tYX3NMNnFPY18wWG9kd0Y2RGNVQmFPbTQ0SnhRTHc5M3RiclVkZg?oc=5",
-   "date": "2026-12-08",
-   "snippet": "",
-   "theme": "carbon"
-  },
-  {
-   "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-   "source": "Carbon Brief",
-   "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-   "date": "2026-12-04",
-   "snippet": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr… The post IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification appeared first on Carbon Brief .",
-   "theme": "carbon"
-  },
-  {
-   "title": "Mitsubishi Electric Trane HVAC US Brings Established e-Chiller Technology to the U.S. Market",
-   "source": "Business Wire",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTVpQR0ZzdTA0a0UtSk1QeEsxUmpGMzMwT3YxS0Z4WTl3ZXdrbThKaTdrV3ExU0J1VEZPR0VCWTJGWWdRYS1XaDlHOTljWVRjV2pKUmtKVHpocTdfUmtyclE5M0JrQnY5a3ItR2NFY0tnbXRTU1hWVDZ4dVQtRnB2VU1VaTYydXBlR2o1MFVKSzVBb041emFzSDNPb3NpVjZHUHdFQ0V4SkVDVEdERVRKNlY4N0h0NkR6OXU0WVJVcy1rcVhfRnJMVF8tczhSLXowMWZHa2U2VW1OVm1nMzVFUjljNA?oc=5",
+   "title": "Nuclear developers vying to build in New York outline risk mitigation strategies",
+   "source": "Utility Dive",
+   "url": "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
    "date": "2026-12-10",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "Bruegger's Bagels - Jamba Orange Recognized for Energy Efficiency Excellence",
-   "source": "Orange Town News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjVJMTdGTkZ6anRPWmxZMVRUTHBRMlExUUZ5blA5WjZCQ0lVWV90UW1KMFg1RUQ2RzhyTkx4WG4wRXBvNUJaVGVmZk5TbDlSalM2ZF81SHJDYTNDVm5xMU5DcHBwT0RBM2ZHTjBSZjZUVGNqc1JiTFZON1RGWW85ZE5iYmtvd25NbFpPcEFLdGVfd1BKWWdJSFRZTGpIdFpLWWdMNzRkbw?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "Geothermal energy: A new chapter in India’s clean energy journey",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN1VaMnAwcE9UWEhwbzY1REl0S3Q5SXB1eDZRVnlwZ1FsWTh4cko5cWJZSjJULW16ZzUzb3RHdjFxZWhxX1J1S2NDVDJ1UDNNUkN0c0RIenpTbXpwcUZUQksyY0dnU0g2RUsyOG1pQmRDZGowbk5xLUYyZFVUcUtrR0pCM2c2VVFVT09jeVltb0NXUQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "ABB's Rajesh Ramachandran: How to Boost Energy Efficiency",
-   "source": "Energy Digital",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDg1ZVhlLUg4aG9SMktKVkd5dk9VTmp5MGJOaF9WRFJpYlhHTHRTdFhENVJiTWRpVmFJNUFJZHFyX1EyNW1kSlg5aExzOVNuUUw1T0JMbnBLcldnbXNyQWpKQkNhVjVFSGx4bG5vb0FVckxVaGtwbUY4LUtpU3k0S0dVRWVnUlBBVXQzRnVRRVo5STkzRzRWWg?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "KODE Labs in Detroit Lands Added GSA Work to Make Buildings Hyper Efficient",
-   "source": "DBusiness Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTFVFVDd6NlJsM1p6U1cxMG5ELS1abzkzNzNxb1NPZm80cjJpQ2NpWVdoSHJzUlRTaEdseDZSSkg4TDJTQ0VtOHhXRkl2Wk5FdElwcGIxTE1iUEs4N2pDaUpuWUhIQUNpQWwwZFh1WlcyUVpOYXBGWXV0cGdMbG0zOW5ZWnZvN1RRQjZGdF9VZUNvOWVTaTJfMTgzbm5GdElIdlBjZlF6VkJXY0VpNUY4TDR0NA?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "Geothermal Heating and Cooling Can Cut Costs and Carbon in US Buildings",
-   "source": "TheCityFix",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZkR2M19nZE5LUmZZd0lGYlRfYzZlWHdVUGdha0pVTnlRY1VFRktybzdpZ1pFdVhuUW4yNEQzaDRKRDVEUWtVaUZhOHFpaG50aDcwa2RJN1oyc2k0ZXZBWkhzdVU5RW5jY244SUtCeElTN2tHallEa3I0VTVRbzNjSlloVkVCZGJRQ1Fwb2UwOEhnR2RXTEZLSmxYRnVlbEFESnc?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "Balancing School Indoor Air Quality and Energy Efficiency in the Northeast/ Mid-Atlantic",
-   "source": "USGBC | U.S. Green Building Council",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVlXdnhRb3dINGJGNmpvRldYdDNNNDBNOEd0dzR2dUxUaVFXQ2Ywbk5xOFBvSElMVnlVenNMQWk3ZU1icllweXNPMVJZa0gzMzhMZWVtaExVajJ5OWZ4el9kTTljTlZITU14WDJGY25HR3hzRmpYV09RLWIxT0xTU1lkRHBDaC1TOF9yTGFGQzZobzhteW1yaGF4S1ZrOFVSWGE4VGlUcGhfWGph?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "Carrier Launches WeatherMaker Residential HVAC Brand",
-   "source": "Refindustry",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNWduQ2VCZU1HdmpNcUpySjVWSFdyU0l1LTZ3Sjg1VkM0X2wwMW5hVlhqV3pZUW1jYWI5SVExX3ZoT3ByeU9fVzZEYWphcUkxNmJycHJJT2diV0tnVG5WZTVmdHpUZjktUkRPNnhLd3J4NTEwWlYyRWVKN0R4Ql9jRHI1UTdZTXgzekE?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "BD+C's Top Building Products for 2026",
-   "source": "Building Design + Construction",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEhGRzBBZzRlaE9Ia1JiZXYyanZEcnJRajZTZDk5NTFaMTNRZko5RlY5cHFLRnBNTnFCQ1RKNUxFcnVwRnI4ZTF2TWRWU3Zvay1YYlVVX1NyZ2tHMEUtU1NXNU14SHN2Tmg2M3BTVUp3ZFA2N0YxNXExV1lkYUowNWQ1eXY2XzBEbC1feHZxdlZtdTRwOWJsTk9HdkRCU1dZWFotODJ2aw?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "HVAC Chillers Market Reach USD 24.2 Billion by 2036, Driven by Data Centre Expansion and Energy-Efficient Cooling Demand",
-   "source": "EIN Presswire",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTVBPbWF5Zk1pbkJMenJwQWxrckRSaDlnV2h3c3N4bzE0UVVZUGFWemxhT2FfNDBCWDVYUXVaRW5KeWRIeWFRYVp5engya3c0dy1BUHJhUjk1REdIbjlKeVhXbFFhbENYYW5Ha1Jfd2M4YVBUcUk4UjNOZmVsS1FYakJDc0NzVEstWVhTQXhGWVpQVmdJSVpBUF9qZDM5MUk3dzdrU293VjRBa0FqUVJQbnktWS14RTdBcmtVTHNwVjdURk5FYThGN3JmSkx5MEt6aHpIUjhiMVlNMFptVWNXVVF5Y1BpRXhQT1RoU2oxR0NHVTFtNVpUS3lR?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "NIB lends EUR 150m to Helen for clean energy investments",
-   "source": "Renewables Now",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2VEWW02SVJQUEgyUmZYRDZZTkV5c3A0OEptbE52N3FRTmxQcjNzTnpRQ1pCYUhPSFRLbDNwMlBBYUxoZFoxUU9VTDhyMERpc2F2ejZFT3lHZGtILUVEcWNDQkhvWGVSNGdoZWN4RUM5UC1yTGNwalFmOG55bWF1NXd0WFlyVVZRT2pBZlRXRjdnSzlTX1ZZMUtKS3Y?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "Empower wins Arab energy efficiency award for Za'abeel cooling plant",
-   "source": "Big News Network.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGRkc2xEcTh6cDdxaExrTXNkQXdvd1YzdDVFRWd2bEVydVgzUElBVUtpNTVUWTBFNlRwZ3VWUzdvUjZjSlJLQ1JIWDhlQmZxeDJIQng3S3o2eUs1VkNjT2xLaHlybWpwcDc4dFMtVndEa1BpM3AxN09JS2ZZSk15NzZ6M3ltM1FkcEh1WkZiVldtWEU2YW5wcXY5YngxMjRoX2VHRUFfRE9kUVdCTkJUbkJQOA?oc=5",
-   "date": "2026-12-09",
-   "snippet": "",
-   "theme": "hvac"
-  },
-  {
-   "title": "CleanArc Data Centers on AI Power, Cooling and Energy",
-   "source": "Data Centre Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHVkY0VLeFdHN2RLM1hjaWh6d2NTU095aDIzQmhBNFowaUxlcHBKN2kxWUJ4V05HR1owTlBER29EUkM4a3c4dVNtTFlhdDFPYm9zNUtObXlaUTgyQm03ZHpPZXpmZnp3amlwYUVNNmdFZHVxUTRpWkRnR2plMmJOaDYwWE81am5WNWY3RDF2SzhaQVZlZ2dSNHZob2ZCN1FFVW42ZlNFblI?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Nortek Data Center Cooling: A Better Question Than No Water",
-   "source": "Data Centre Magazine",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXBEX0ZLVnpxUXlta1RqeUhjbkZ4VkhuM3VVb0dmTGtxNGlsd2lRS0ZQOFFfQTcyS0VDR096NDRaUEdkdm1kbVNHaC1LbDFoRGxBMEphUzljWEhxbmFvdVMxMS1CNnBOOVlBbWtxY2duTkRjRldmZUxDWjlWaUxOUTZ4R05OTF94QnotekFxWV82VjBBaUt3eDhB?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Utah City Proposes Water and Energy Restrictions for Data Centers",
-   "source": "Environmental Protection Online",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHhBLU1LODB4U21qZGJ6UnpJXy1NalduMHJpdVhsYVhsUFp5N3NGZV9jNGdnblA0RXJ3ejRnemtpX0w1Z1I4ZmZIcDZaeGFiUlhhcHZaOGpicVlNelhBSUVkQ0RrS3VmMHZTa1BjOTBRRm96eUlya0ltV3RYdVRiS003YS1IcTNmejZjeFpIU01wMHI4TzJKNEdHRkxIUGd4elJzZlMwd19oZw?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Wison Secures Lloyd's Register Nod for 100MW Floating Data Centre",
-   "source": "Marine News Magazine",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1d4NWxDNjRaeTdrWGNvNGVmUnJCdHVNRnZRRkV6V1FFYWhKMURlSEdGQWRCTTB4bURzTXM5dy15dS1uTEt6bmIyUENTbGZtbEdvVFM5UzNGcWxqaVY2SlRQSHl0NVFxN190UWl1dnZnazZTbFVDZXpIb1lIZ2o2SQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Kazakhstan and Germany discuss ways to reduce energy and water consumption in data centres",
-   "source": "El.kz",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUhTRXhDZF9sdEpkRFJxWUZHYkdtUXk5YU9GVGlNWVhpZ2RobTJmNUd4TkpiRU01NHV3WGFFX0FfX2c5dk0tNjhYaEQ2UXRJTDFFRmczSXk1WEx3bFpDY2NNZmZmMTY0QnphYURPbTlSOHJ6LTFKYVlUTEdmNVY0Nl9vUFRRcWJvd3hYUC0yaWRGbmdxNW01UXdWSTVhUkNuYVhYdDZjUTVzM1RxaElsVXUyZFRQRVVkaVHSAb8BQVVfeXFMUDcwYWVxMWVtNlBLRWx5dENiUmRYZUxrdERlRXBBZ3lBeVJ2RXFucHNQb1dyVXkwUDY2NDNPZWtVaURpNGZhQjF3Tk1WdkVPeVdIRGE0dUdlcmxqSWdOUEk4T1JqekdELVFKVEUzRHZVd0RucTZMUUpoVkN1ZXpkVkhvcVluMHZTYVJSeVJPdHVMZEU3S29wakx0emYxeko3VFBHLWtkNFlIYlA5c3JRZmxacEtuenNVTDJBYnE2UzQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Schneider Electric sees AI data center potential and challenges in Korea",
-   "source": "Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mMEdMV2VTNFkydEp6THZuVVZObjlVd2xsSXBoLWZRODZaS2dpMUY0QjItZnpfQzdJWUwxblRoOXFZWEFkcURUYmRkRzlkeEE3eTRUM0k1V3dfNDBaQUtGdENrVkZ2LVVxWnlDcjF1SXZ1T3hvVlZQOG530gGOAUFVX3lxTFBmSVpWME0zemg2WkVNanZsdTEyWW1DX2RBdVJ5VWc2aXVvam1MbGp4M2FqWk0yYnlkWXZXWkIwVUlPbFpObzByRGhGSjZPQlNsUkp2Q1lsMEc2clNmUDRZTkZyVWpIVHg4dlp0Qktpbm5mUWdtM3lkb0JOakM3ODdnV3llUl9QNjdubjFxVlE?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Samsung to Buy US Cooling Maker Modexus Solutions for $14.5 Billion",
-   "source": "Trak.in",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRi13NzJHVWJBaERqQzEzclRCUk9NdGMzdjFzRFpjY3E1dXlKUlZMeV8wbDhpTGx0RnZBTmxxYTRDTWhUR21KMmxqdEJ3aHZ1Z1d6ci1UeDNzOEFhY1NlYUNtcTJiMmFqcU9mdi1iRmwwRWRhRGlsZ2tHNlRJVWFIVG9vdTVhTEZ2?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Data Center Developers: How They Handle Site Selection, Grid Power, and Permitting",
-   "source": "JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzhQQkQ3REd6RDdveVVfR2ptUmNtZDkwa3psdm00V1FWbzJVUnNicmxmOGhGWmZ4R1kyUnRMbndjbDlEQ2VrUy05bU5uU25pdUlPRVlPRDBKMlNNUWF5Vml2ZC1fOWRkV1FVcXgzZXA2QUVoT2lIc1dNd0g4T0l5LWJXWlFHcDhCZjRvODBJUW9FU1YxODRueXlacVNlQzQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Need to Keep Pace: Managing data centre power demand in an AI era",
-   "source": "Powerline Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ08wN3hsMEplelpMOHgwcU14clNhdm5aTUVtN1J1b255cENLTldzQU0xN0tWcHhza0pfWWFkYUpSRTBaWFFoNXgwUGozRU5POTFkMmV3ZVVmSzR2NzR4eUNkSEswX2cwOGxVeWZPeklnS3VNVHMxcmpMQzVqc3h5bkJ3bDlhN2RsQlY2VXJUUHYzNlBVY1NpcUppTU0tMGpGbnNqaGN4enhEV0NKbDFvTHJONA?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "Data centre cooling-water demand to rise 139% to 358 billion litres by 2030: TERI",
-   "source": "ET EnergyWorld",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPXzNyVUxxZ1FxVmpZbmxTV2JkS3pNY2FoUnBseDVHMzd2a3ZsMkhqRlo0NXhVVDZ6bmZUYUE1d0hUbUQ3aXlyMjBCLW1TQnpFVGpiM0NaeG0tYlprck5LenNvRUZCQzFHM2tnV3lEWVF3T2thU0k3QmdYX0RZeFdZMjE3Q09keEJvbTViVFZVbFJJTDAyN0ZnREVhUHBkcWpxenNjYWNkNE5RNzZpZXVzU2ptLUZ0ZG5ueWpIZlhlUEpvdVRSTmtaWkkwdV8zY2pBeFNBX1lwZnlyZ0ZQ0gHiAUFVX3lxTFA2aFRObHE5d3F4X1BXN3ptOEpVQTJfUGI4eVA5Z3VmbHdxbS01MU1jRXhEQmVGZlladnBVa3FmdUNyRVRiam02THo1VDhNVWFjMl9mN3hHYk42MG9hcEFZdmtHckNDOXlQUkdvWEloWVNCeVRQSFVpdGp2a3VIcGhreUtoeEpKZWpXUmlfa3pIUEQ3b3JicXJFMWFsdmY3OTlFYUx6TVNvNk9Qd2p1WHJrY25URk1hRU9BLTZqN0dReGh2RGtsaHJSYXNnV2I5b2VVMEEtelo3TUJEX2VDWXprV3c?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "India’s data centres may consume 45 TWh power annually by 2030: Report",
-   "source": "ET EnergyWorld",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2hlY19nVWJ3aVhvMzN6T2Q2N0xKbDV0aUZaaHlpUW9oUmZsNXRtVWszY0hLYm5wbHBQNEpLTGRRRHZYUXRqUFRRU25QUUlyc05HQUxsTlAwSlROa0k1TDNIMXl3Y3VRVEhGV2wtS1h1UnZNcTJnd2I2VktDcXh2c1NaQ3QydnpWOEVwd1RSLVBjZkMtaFJnck9GbUU5YWg4T1RvN0E1anRHaVQ1N2FESHFTY0lkVlpGTFVKSmFyWE0tQmxXTTdIallucU4tUdIB0wFBVV95cUxNOUwzWG8zUEZiTXVvZ2tBVl90NU00WXhwYWFmWklGZzdwdVhoUF9jbjltRWtacDZMNFJWUFRZZy1HN0VxeEdqRk9lbXZqcXF1ZWltWVRsQTRHNzhfMkJfYUgwb1hLOTNsSXRGRzQ3eHNlaE9fQ3BSY2Vhd0VKdlZqTmZIeVVqcnhMMGxCUmkzQnc2MUdCZnZBVkkyd3lZWks0cVJESDVPZ2N6R1hYZ3h2b2xjamNJU21hck5CTHRzd0I5TVQwSmVzcjQ1YV96dFo3R2tF?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
-  },
-  {
-   "title": "The Rise of Data Centres as India’s Next Real Estate Asset Class",
-   "source": "Realty Plus Magazine",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVdxV3VIbjI2RUlFdEYxMVRxbk14cEJxME1ZdUhyOWNOTFlPTGNYNFBpNzRZTWxpdWhNZXF3N3RfRFRQZVJXdFJaTjd6Q29XdVI5eDFvck52T3R4Rng3dFZyWkc0YUZZbFkwOGhZZmhQQVJpb2Y5ZDBvYVdBWC1SS09laldlNVlVSDI2TVlfZXZpREs2UFg0aUlYV0hVYjlXMGRiTVNJZmlaVV9RZ3BIdF9vMS1iZw?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "datacenters"
+   "theme": "renewables"
   },
   {
    "title": "Smartgrid Analytics to deploy Solvyn AURA platform across BluPine Energy’s battery storage portfolio",
    "source": "pv magazine India",
    "url": "https://www.pv-magazine-india.com/2026/12/10/smartgrid-analytics-to-deploy-solvyn-aura-platform-across-blupine-energys-battery-storage-portfolio/",
    "date": "2026-12-10",
-   "snippet": "The AI-powered decision and revenue intelligence platform will be deployed in phases across BluPine’s planned battery storage portfolio of more than 1 GWh.",
    "theme": "renewables"
   },
   {
@@ -525,7 +619,6 @@ window.NEWS = {
    "source": "pv magazine India",
    "url": "https://www.pv-magazine-india.com/2026/12/10/indias-solar-surge-what-will-define-the-next-phase-of-growth/",
    "date": "2026-12-10",
-   "snippet": "One of the key determinants of India's next phase of solar growth will be its ability to build a competitive domestic manufacturing base. There has been a massive expansion of solar module manufacturing capacity in the country, but it is still essential to reduce reliance on imported components.",
    "theme": "renewables"
   },
   {
@@ -533,15 +626,6 @@ window.NEWS = {
    "source": "pv magazine India",
    "url": "https://www.pv-magazine-india.com/2026/12/10/shakti-pumps-invests-additional-inr-16-crore-in-solar-manufacturing-arm/",
    "date": "2026-12-10",
-   "snippet": "Shakti Pumps (India) Ltd has invested an additional INR 16 crore in its wholly owned subsidiary, Shakti Energy Solutions Ltd (SESL), to support the establishment of a 2.2 GW solar DCR cell and solar PV module manufacturing facility in Pithampur.",
-   "theme": "renewables"
-  },
-  {
-   "title": "Coal India receives LoA for 975 MW solar project with 2,540 MWh battery storage in Rajasthan",
-   "source": "pv magazine India",
-   "url": "https://www.pv-magazine-india.com/2026/12/10/coal-india-receives-loa-for-975-mw-solar-project-with-2540-mwh-battery-storage-in-rajasthan/",
-   "date": "2026-12-10",
-   "snippet": "Coal India Ltd has received a Letter of Award (LoA) to set up a 975 MW solar PV project integrated with a 2,540 MWh battery energy storage system (BESS) at Pugal Solar Park in Bikaner district, Rajasthan.",
    "theme": "renewables"
   },
   {
@@ -549,31 +633,13 @@ window.NEWS = {
    "source": "DD News",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE1sWGI0VmRyZzJES1BGWUw4QXQ3ZHRUR09zaDVRbVRCMGFjdTluZS15dmZqSU1XdXA1YTVac09ydUtLOURmUTRpXzNCMnVSQ0xmWVhxUkdnQldOX21fX1NMMmJoRkdPSWp0ZlZuVk56MmlWcGc4cFZQdnhIV2l1LUVaWWVRSE9PTVdKbw?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
    "theme": "renewables"
   },
   {
-   "title": "Interview with Santosh Kumar Sarangi: “India remains steadfast in its transition to clean energy”",
-   "source": "Renewable Watch",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzVfdXdheEpQaGhKclZCTHdVWHQzZW45ODBlTV9NNVk4dmZOZjgxejhjZWxPVUpLSEZBNnhfVVpRSmpfaWtiMWVXTUczazRZbzhsUmM1bHFjVVZnWV9pcEliQlpXRHM1Yy1xMWJMcWtIOHpQY0hZRGZ5bEpQM1dwSTlSQ2J4YVA4LXVDMklqdFp1LTlfMXVfbjFGVWIwZ0dGZ3NfTmItM1hLQ3dfS0hGZkdzb2pNQ0FKdnRzUjVnazVDX285Zi1NRk13TEhKaTRPZGtPX2lVVU4?oc=5",
+   "title": "India Adds Record 13.8 GWh of Battery Energy Storage Capacity in 9M 2026",
+   "source": "Mercomindia.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWk9xRGJpYlpRMDJCdnJGd1d3U1VDNUplQVEyZ2duQTIyQU5Jemd6dU1PZ1JXTml2aEJuVnRRb3J3N3hfSVlKNHFqbmxHcFlzeEZvT21jMjZTTUppcE96OENKRE9xV2tIdzdtRldUb3MwZEJ2SmVkYlRYVDllaDJZWFFKQUdEYk1BeTlqZEpsNDlnUVhqSm5BbXA0RVBuNkU4Unc?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
-   "theme": "renewables"
-  },
-  {
-   "title": "Solar and wind were 84% of new US capacity through October",
-   "source": "Renewables Now",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3BRc0x4dE5vLTlHUGUyQUtlTmdmb1JzbC1DbnF1Y0VSUGJpNkk0RWcydVJYYUVabGtlMEI1S1dMYlJnOGd2NnVlNktablNLOVRjMHBsN1BaUzRBb1RUTGJ3UWU3YVZSUk9jSzBPSGl4RkdaQ0pzLTZCMHdfN3RIVXR6eTQ4bHRkNUdFUDhGNC1lSWR1d0pWbFgtdWVKQ3NsRGRhSGZjcFQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "renewables"
-  },
-  {
-   "title": "Making the Energy Transition: Clean energy priorities amid new challenges",
-   "source": "Renewable Watch",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXV6U3UtR0JiTzBoYnp2SGpxWmpwWWlhTGpUaUNzMC1lZ3BDQ1NDVnN0OU5PakRlaU4xbVpoREtpLVNVWlZ4aGpKOEtMS3BUb3NvaXVZenNXcEdXU2xPdVBrVlpRa3Yzd0h1blN4UzEwWkM4VG9tM3UzT01reV96ZlczdWU4ZThQZnNlNmZWOEpuNXNsOWJQYkRQTHNIWFU2VUl0YTN2bGZpb2liOHVWTDh0TE4?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
    "theme": "renewables"
   },
   {
@@ -581,23 +647,6 @@ window.NEWS = {
    "source": "Saur Energy",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeU9LaHE2cWJxaG5aeGJTYzhJS1pSWDBYcURfSmFFLWZndWN2VUJZeGk3Nlp1dFBhczZIcExueTJmX2t1dkF5UzdFYWNQMFdwWDNoQXBXclM3a3E4cHJYQzlUM2ZTeEhRNm5CY013U1FubzQ2Q242MzBmTE53RWlUWkhGck1RNF9WaVJGZXczUS1haVpvMXhMZERRRmlaY25kVmQ0bHhmX0lCMC1yMG5jLWxmT0k2NFBlaTZwV1JnZndvRzN3U3lKeHk2XzZTanNJ?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
-   "theme": "renewables"
-  },
-  {
-   "title": "India’s next oil and gas capex cycle to hinge on upstream investments, infrastructure expansion: Industry ..",
-   "source": "ET EnergyWorld",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbVN6VlE5SHd5XzAwdFY4NTVvcnNHR2txMHQyOUpKVDdYZGkzTFBxSnRDY1IzNXQtOV9rdENnS0FoWlBsVjBVLVdLQkxKTDJJaE5GYmVXYm5fazVuNUNFQkFUQVdSRGlRSWRFUHU2cF91Xy1CXzZMMnFHMUgyRzRlZ3pYYWxnODBvelJRcHd1N200VW9WanFZbWktRTRicFR4Rzd5c2NpX09yS2ZhNmdRam1ld2ZaNTFjTG16ZE4wVGZyTnlpZ0FMNzVFcDJBenJmQTFZbGJQWEhoeDN6QlBmaDF2eFFVc2taWURWWHpnUUlmWHRjMGQ2ZENsZExxZllTOTBJZFJGQTRtRWlTZVHSAZMCQVVfeXFMTnhzUlVjWFpJeEFJRlJLeHRSdHdxenB3RWdRa3k1dW1HcFZRMEw5emtQOGYwQW9GeWUwaWpHclpDNFNLZzkwT2FfLXpjWG1xTGlDOWt2S0xwamMwVXNTYlRNXy12RHJQMWtfSkNPWk4zd1RvV3lQVXpFcXZHc196WFdzOXdKdVZITlZYcE1sNG9ET25TMmROaHNWYVJMS0gxVm1oRnFZZnNHVUlYRWRSeUhya196Rl81WldaY1ZvSGpCTXcwUmx4aEVxanJ2RE8tYTVuQWNvQl9MV3BkSHVQekpjR0w4RmFUeXlBOTdOZ0FaSTV1QkFYbzV0ZGYyTmVOVk5aRWhuRTFHNkl5WlZQa3NCU0k?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "renewables"
-  },
-  {
-   "title": "Godawari Power Approves Additional ₹27.60 Crore SolarCraft Investment For 73 MW Solar Capacity",
-   "source": "Sahi",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlFtVmc5ejFaQzhtM0tWY2FmNkhxVkFCWldqTllfTDhqU2g4OFBzOFhLb2t2QUJtYlVTcUg0ZXpLUDhmRTh1SW0zc1U5WTAtTTkwZmV5a091WXlWeVlyLUc0UTlBTHNWcU91cGN6dzQ4RUlVdGw2d21UYVRFOF9qazVYeDFzdjRXWFRSQllDeDRpOU1qb2xZTmhJcGNSRlN6cVFLdkIyU1pqN2NneVZHTTJycmFUMnhSRzlv?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
    "theme": "renewables"
   },
   {
@@ -605,104 +654,21 @@ window.NEWS = {
    "source": "SolarQuarter",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdGRUdkE0X3dVVFB2N1hhQnByR3U4ZERzT19kY0Jwb1dZeUZUbGlpenNqdHFleW1DZjJ6UVFQTjh4NUZMYkE3RnVPUWVJLTl5b1BHY190bUx2bVR1TzhtT3ZVTGN5WHVMd0lWbl9JME41Ny03bXlCdDg0bmRnVTV4MU5VcEZoeFhMQTJyY095S29CWTdHRVRaQjFjOWJjN0xQaDI0RUg0amZyMVNfREpYS3pUOEZDTjBqU1k4Mk5ncmh5VHQxT2VJTjNIMDVjZw?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
    "theme": "renewables"
   },
   {
-   "title": "Nuclear developers vying to build in New York outline risk mitigation strategies",
-   "source": "Utility Dive",
-   "url": "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
+   "title": "India adds record 13.8 GWh battery storage capacity in 9M 2026, up 118 times YoY: Report",
+   "source": "ET EnergyWorld",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUDFfWlI0c3BHQWxUalVMd2xueEJ2cUVjWHlaOFRjMW4zVktCSmRNRjF6X1prUnBFRklYNjNHeWs1Nkk3UTJBOGltTTJwcFBhMDNZQzBkU2Z0eE84cU5reXFGTmVQRUhjNXZLVkoyWlh4SzFtZWVocS13NFk5UUNXcWE5aERIUjdBcHJrbHRPNndUenByWU1jbU9ObHdPcDZNVVpzQWR1OHNpUHpybU85UVhoQW5seFloZW9FeTd4clFUekVWWnY4VS1PbC1ma2I3MVRBNy1Mb2diS0ZFTy1aSEpXYmo5QdIB6wFBVV95cUxPcnVQcmZoTkNDTWVCN3l2T3FhY0l4OTNZRlZDMnYzQXBDdmtuOW42S0ZvRHRYN0JtRFEzbWdxR2dvNTFmSlhoNXdnOC14NFBzdm1VdEFSeFVTZE9OOE1JV19MZkxKTG1uR2pjN200NWx0T2FBekVpUkU4WEZLeUNZM1ptLWN0Y3FxT3d0aklvSV9MTDlKQk9RSGVxeVR6dDgxal95Y3pqSWE5elVVbE93ZFVBWk9Hb1o0Sk1rYmxUdDhidEh3V3VlTmF3MmJzU0NJcnhmb2w4dTNIeWtPM3Jkc3RjMkd1TmZqbV93?oc=5",
    "date": "2026-12-10",
-   "snippet": "<figure><div><img src=\"https://imgproxy.divecdn.com/MWgdW6eg99QBqxTPTglLBLWZzpOjRdQ4I4SbA_B0MTs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JbmRpYW5fUG9pbnQuanBn.webp\"/></div></figure><p>Proven reactor designs, private capital and an emphasis on the role of developer-integrato",
-   "theme": "global"
+   "theme": "renewables"
   },
   {
-   "title": "IEA convenes government and industry leaders to address key issues in fast-moving field of energy and AI - IEA",
-   "source": "IEA - International Energy Agency",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEd2ZVg4YjcyOWsxdFRiQlAtNlpsMXV0WXdrdG5yYjhxQzA3Qjh0ZjhUZkhrOVRvRkhVTUZBaHRsZG83RFFFeXJNMnp3Z1NobGJUWjh0TDFFVXppellTTDRFRUpMeWZzZS1Tanl3SWF1QV9LcXhmbGpQYV9kbm5GdGwxN25ZTThpMG5KM2lCT18wQnhZUEhFRmlnUzJ6T0w5LWEwR2tFM2gxU2FjN0dlWEhLaXBYQklnZ29sT3dXNVdXRVRPdkhzcw?oc=5",
+   "title": "Coal India bags Rs 8,000-cr order for 975-MW solar project with battery storage in Rajasthan",
+   "source": "ET EnergyWorld",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNV85aFVPcWdzdlRZQ2xjT2p6WGhTWkxlSU56anljTFM5MkhmU0Y1Vl9FeVpNUUlKcE16ZlhhMGxWZ3h3bWZhV0UtbEgtb21rZmx5bHc5ZGJsdkpfQ21XMFJlNDNiY2V4SDhtRGQtcXB3NkNJNF9aakdQT19JNGlGVzI3UWx6UDFoYVhONUtpRG1tRVBoTEg2YlRoejhSMjJvME1hSERPc2lIQk5aZXAwYng3SGg2VnZ2ZjdzUFpncU9VUHc0WmExeUZCbjdxanpmVEdLZFlhYVlvZGxPbzFNY3RuaDl1WjQ1c0IwdUJIY07SAfABQVVfeXFMTzVfOWhVT3Fnc3ZUWUNsY09qelhoU1pMZUlOemp5Y0xTOTJIZlNGNVZfRXlaTVFJSnBNemZYYTBsVmd4d21mYVdFLWxILW9ta2ZseWx3OWRibHZKX0NtVzBSZTQzYmNleEg4bURkLXFwdzZDSTRfWmpHUE9fSTRpRlcyN1FselAxaGFYTjVLaURtbUVQaExINmJUaHo4UjIybzBNYUhET3NpSEJOWmVwMGJ4N0hoNlZ2dmY3c1BaZ3FPVVB3NFphMXlGQm43cWp6ZlRHS2RZYWFZb2RsT28xTWN0bmg5dVo0NXNCMHVCSGNO?oc=5",
    "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "Oil Prices Rebound As Supply Surplus Fears Limit Gains",
-   "source": "Forbes Middle East",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzBhN2hqZ2hHNnZFMDJ5Y1N5VE5vaU9DYlBROG9Zb0VKbjNvYUI1a0JLT2JRMzI2SUpPMURfcTI4MnFHeDcxVEV2ZWtLYV9JaktGZEpmRlFrWFpGeFNEckljNk5tbkZHUHREaVJxNHJvelluRWpfNXRpY2JsSzlQQmNtR1l1YmRpcUpjQ2xBRFhmTW5jd3llcmpldkpFLXZzeUVZ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "Oil And Gas Markets Adapt To Hormuz Disruption In 2026",
-   "source": "bernama",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUjRYZkVZVldHWFNfNEVoZzc3TEdXMXNBTnJ4T3E1cThMcEFmQWp2dnZYM2haczRqdlZheHZ3dWNIYkhxdkRFZm5KQnhmdFhwcHh4NEhQYVpKUQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "Fusion energy: the next frontier in energy, driven by partnerships between research and industry",
-   "source": "Il Sole 24 ORE",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSllVN1lvbzB6T1Z6bjdtVzFWeXg0aHY5dEh0WnlBSGtjSGgyVzJQUGZybzV5LVZCb3B6WkR6VGdOWDEySVAtWTZvUzJ5YlBhQkNQNjNLb2FBcmlOSGJiYk04a0JmcV9zWkJlYXprT3JudEp6Tk1RU3NHbVVWbFB5S3hqbUoyVjN6ZEJVdWNRUm9WUnFtVFB6eTFPLWZYbWNlTWRJUjFZZVMySzRrb1UxMk5BSF8ybW94aUtXZ2QxTDJ4RmFtRkcxLVVNTDlBUTA?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "IEA Convenes Government and Industry on Data Centre Power and AI in Paris",
-   "source": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXF3RGtmbmhmTVFrS0hmNEprZzVrcTQzMFZlcEtfUmI4Y2tfT2lFNkZLOEZKbXR4R2VCUTVNTnA1UGVvVldzY0xGcEdRMlNUdFl0LTN1QkZnYWV2eGVDVGR3TnNNNmJDbXhNNjdoU3ZCZWxtOUpldnNZSHRCcVVWUVFTUDdMbDNS?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "Electrification: The Next Frontier in the Clean Energy Transition",
-   "source": "Yale E360",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tZXdVSkloRHBMNzZ5T2dsRUxOYWlmT2VGVWU3cGtDaFpjSThMTDN1M0Nhak9GcjIzckhuT0hOQlJUUGZpeTYwTWdzWTQwU2x4clJEaXI1TWVZdw?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "A New Nuclear Renaissance Is Taking Shape — and Azerbaijan Can Benefit",
-   "source": "Caspian Post",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUXlvTlR1UzBFWDVyWVlZQUZfdVlwZWthMEt0YTRvOV9YVS00UGRmbHZhVnJycW5oN3NRQmVHcjdQUE9HN3JmZnNhanBDMHR0a0tqdkhwYzJPMk9kMUJrYnV2MTZSRGF6OFBnSXJvN1lZY1A5Nm1fUVMzVThxZUpzenVFRnowSnpqTjVaRGR5SnpDYk1WZzFWTzJpbkpVUFZZR3c?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "Renewables overtake coal with 33.4% of global electricity, but CO₂ emissions keep rising",
-   "source": "CEO Magazyn",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xRk0tUkV2czYwVkZqQV9SclJfdnlPQXJacnNyYVlHOHczcDd1ckI2NFVEQU1jbm9pMnd4R25wRHBhM2FlUTl4aVR0OGY1c0RvUnZmUGpYR2FQSWtxV2VDTUxScW95TU5TLVFTWUl2dXZ1TTMyM3Q0SjZmcHg?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "Allianz: Energy demand pushes insurers toward risk prevention",
-   "source": "Digital Insurance",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjRjS3pQR3RvRDVCR1J5TnNlbVZNLTRwS0pvVlFNUlBhcHZzbTNjMW9jMU50c1NvWUJ2MGM3X2V0SFlTZU1NUnNkSVNRLUpjWW5HbXhjZ1d3c2pQVlQ5TVFlY2czYmRuU21fcXBjU3ZsTk5Yb2pUQUtBWjBJV0E1ZGxlaEdlaDlnU0JQUDBIUG9iZw?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "New bushing plant in Türkiye: Trench Group accelerates capacity expansion for global grid build-out",
-   "source": "BeBeez International",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1NxcFFNekFFd2FEOGxwa0h1NlhzUVZGWHZXNEVPcVlaVkNBRG5DenM1eFpGWnFKR0c1RnpyYXM5Q0UyUlZvME9FSGZHdnkyOFFjdXV4Mm9UTFJpTGNEckkwNFdrbDJCWUxhMld1a2kzTndfVGVPWmd6eGNMV2RnZjZ2ZWdVbE5ENjhhWkZQUEd6WUFOaW9xQjBPa2xFcldOb2hJNUlaTVJfd3FWcDc4eGlScEx5S0xEXzB2bHVMUHZzQjBpSzJJ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
-  },
-  {
-   "title": "Electrified energy system could cut global energy losses by 61%, analysis finds",
-   "source": "Bioengineer.org",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnVWN3hYeS1UNkZiMUlBZ2p3LXVwTnp6WDhaZmduRHdmYnNjWFhjUno4TEtLVUQ1eVFwVXZCTUEtLUhuR3ZKbjhlQ1QtdVdBYmUtTlJLYXZJYXpZVm9HbzdYOFUyWThia2RESldSQ2F0b0dpVzdvdUxhM0p5WEZNOWUwTjZrR3hwVU5PUjNDLVcxY2NRbnJOTFRReGVpOE51SjlUQQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "",
-   "theme": "global"
+   "theme": "renewables"
   }
  ],
  "failures": [
