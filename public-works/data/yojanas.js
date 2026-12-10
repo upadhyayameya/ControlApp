@@ -880,26 +880,28 @@ window.PUBLIC_WORKS_YOJANAS = [
   "budget": null,
   "mumbai": [
    {
-    "metric": "SRA projects completed in nearly three decades (Maharashtra Economic Survey 2025-26)",
+    "metric": "SRA projects completed since the scheme began",
     "value": 2545,
     "unit": "projects",
-    "asOf": "2026-03",
+    "asOf": "2025-12",
     "source": {
-     "url": "https://www.freepressjournal.in/mumbai/mumbai-over-2500-slum-rehabilitation-projects-completed-18-delivered-in-last-five-years",
-     "title": "Mumbai: Over 2,500 Slum Rehabilitation Projects Completed, 18% Delivered In Last Five Years (Free Press Journal, citing Maharashtra Economic Survey 2025-26)",
-     "date": "2026-03-09"
-    }
+     "url": "https://mls.org.in/PDF2026/budjet/ESM_25_26_Eng%20Book.pdf",
+     "title": "Economic Survey of Maharashtra 2025-26 (English), Chapter 10, para 10.79 'Slum Rehabilitation Scheme' (printed p.243)",
+     "date": "2026-03-05"
+    },
+    "verified": "2026-12-09"
    },
    {
-    "metric": "Families rehabilitated (2,067 completed projects)",
-    "value": 223471,
+    "metric": "Families rehabilitated since the scheme began",
+    "value": 283955,
     "unit": "families",
-    "asOf": "2021-08",
+    "asOf": "2025-12",
     "source": {
-     "url": "https://www.freepressjournal.in/mumbai/mumbai-over-2500-slum-rehabilitation-projects-completed-18-delivered-in-last-five-years",
-     "title": "Mumbai: Over 2,500 Slum Rehabilitation Projects Completed, 18% Delivered In Last Five Years (Free Press Journal, citing Maharashtra Economic Survey 2025-26)",
-     "date": "2026-03-09"
-    }
+     "url": "https://mls.org.in/PDF2026/budjet/ESM_25_26_Eng%20Book.pdf",
+     "title": "Economic Survey of Maharashtra 2025-26 (English), Chapter 10, para 10.79 'Slum Rehabilitation Scheme' (printed p.243)",
+     "date": "2026-03-05"
+    },
+    "verified": "2026-12-09"
    }
   ],
   "recent": [
