@@ -37,10 +37,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "BMC",
      "awardedBy": null,
      "year": 2024,
-     "amount": 2998.9,
+     "amount": null,
      "outcome": "Ongoing",
-     "note": "Lowest bid declared Dec 2023. BMC awarded all six packages Feb 2024. The amount is the bid value.",
-     "source": "https://themetrorailguy.com/2023/12/22/versova-dahisar-coastal-road-lt-meil-apco-jkil-ncc-win-contracts/"
+     "note": "BMC finalised the contractors in Dec 2023 and issued Letters of Award in Feb 2024 (Construction World, 8 Feb 2024). Package E runs 3.78 km, Charkop–Gorai (FPJ, 9 Dec 2023). No reputable source gives the package value.",
+     "source": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-project-bmc-finalises-4-contractors-for-phase-2-work-likely-to-being-early-next-year"
     },
     {
      "projectId": "MUM-003",
@@ -49,10 +49,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "MMRDA",
      "awardedBy": null,
      "year": 2017,
-     "amount": 7637.3,
+     "amount": null,
      "outcome": "Completed late",
-     "note": "Amount is the reported accepted contract cost. Bridge opened Jan 2024.",
-     "source": "https://housing.com/news/mmrda-appoints-contractors-mumbai-trans-harbour-link/"
+     "note": "L&T–IHI consortium appointed for package 1 (Sewri side) (FPJ). L&T announced an MMRDA order of Rs 8,650 crore for packages 1 and 3 combined on 18 Nov 2017 (L&T press release). The MTHL contractors missed two extended deadlines, the second of which lapsed on 15 Dec 2023 (FPJ, 29 Dec 2023). The bridge opened in Jan 2024.",
+     "source": "https://www.freepressjournal.in/business/mmrda-appoints-contractors-to-construct-mthl"
     },
     {
      "projectId": "MUM-003",
@@ -75,8 +75,8 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "year": 2016,
      "amount": 2988.53,
      "outcome": "Completed late",
-     "note": "Post-negotiation value.",
-     "source": "https://themetrorailguy.com/2016/07/06/mmrcl-awards-contracts-for-mumbai-metros-line-3/"
+     "note": "Contract value as reported in Sep 2016 (Construction World). Under the original plan, phase 1 (Bandra–SEEPZ) was due by Dec 2021 and phase 2 (BKC–Colaba) by June 2022 (Construction World, 26 May 2022). In Aug 2022 the state was targeting 2023 for phase 1 (FPJ, 10 Aug 2022). Line 3 became fully operational on 9 Oct 2025 (FPJ).",
+     "source": "https://www.constructionworld.in/articles/contracts-awarded/Bagged-it-/15972"
     },
     {
      "projectId": "MUM-004",
@@ -111,8 +111,8 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "year": 2017,
      "amount": null,
      "outcome": "Ongoing, delayed",
-     "note": "Work order 21 Apr 2017, seven-year period. First rehab building was expected by Mar 2026 (as of Oct 2024).",
-     "source": "https://egov.eletsonline.com/2024/10/redevelopment-project-of-bdd-chawls-at-worli-naigoan-and-n-m-joshi-marg-mumbai/"
+     "note": "MHADA work order No. CO/MB/PPD/BDD-Naigaon/866/17 dated 21 Apr 2017. Work started 21 Apr 2017 with scheduled completion 20 Apr 2024 (seven years). The CM handed over 864 phase-1 rehab flats in five towers of Rehabilitation Building No. 1 on 16 Mar 2026 (FPJ, 17 Mar 2026), and MHADA began handing over a further 537 flats from 5 Jun 2026 (FPJ, 3 Jun 2026). Phase 2 is under way.",
+     "source": "https://mhada.gov.in/sites/default/files/bddchal/pdf/workordertol_tltd_naigaon_bdd_redevelopment_.pdf"
     },
     {
      "projectId": "MUM-017",
@@ -228,20 +228,20 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "year": 2016,
      "amount": 2817.02,
      "outcome": "Completed late",
-     "note": "Post-negotiation value.",
-     "source": "https://themetrorailguy.com/2016/07/06/mmrcl-awards-contracts-for-mumbai-metros-line-3/"
+     "note": "Contract value as reported in Sep 2016 (Construction World). Under the original plan, phase 1 (Bandra–SEEPZ) was due by Dec 2021 and phase 2 (BKC–Colaba) by June 2022 (Construction World, 26 May 2022). In Aug 2022 the state was targeting 2023 for phase 1 (FPJ, 10 Aug 2022). Line 3 became fully operational on 9 Oct 2025 (FPJ).",
+     "source": "https://www.constructionworld.in/articles/contracts-awarded/Bagged-it-/15972"
     },
     {
      "projectId": "MUM-004",
      "project": "Metro Line 3 (Aqua)",
-     "role": "UGC-06 Domestic Airport–Marol Naka (with CRTG)",
+     "role": "UGC-06 Domestic Airport–Marol Naka (with China Railway No.3 Engineering Group)",
      "agency": "MMRCL",
      "awardedBy": null,
      "year": 2016,
      "amount": 2118.4,
      "outcome": "Completed late",
-     "note": "Post-negotiation value.",
-     "source": "https://themetrorailguy.com/2016/07/06/mmrcl-awards-contracts-for-mumbai-metros-line-3/"
+     "note": "Contract value as reported in Sep 2016 (Construction World). Under the original plan, phase 1 (Bandra–SEEPZ) was due by Dec 2021 and phase 2 (BKC–Colaba) by June 2022 (Construction World, 26 May 2022). In Aug 2022 the state was targeting 2023 for phase 1 (FPJ, 10 Aug 2022). Line 3 became fully operational on 9 Oct 2025 (FPJ).",
+     "source": "https://www.constructionworld.in/articles/contracts-awarded/Bagged-it-/15972"
     },
     {
      "projectId": "MUM-005",
@@ -262,10 +262,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "BMC",
      "awardedBy": null,
      "year": 2024,
-     "amount": 2734.34,
+     "amount": 4548.12,
      "outcome": "Ongoing",
-     "note": "The amount is the bid value.",
-     "source": "https://themetrorailguy.com/2023/12/22/versova-dahisar-coastal-road-lt-meil-apco-jkil-ncc-win-contracts/"
+     "note": "BMC Letter of Acceptance to J. Kumar–NCC (JV), disclosed to the exchanges on 9 Feb 2024. Total contract cost Rs 4,548.12 crore including GST; J Kumar's 50% share is Rs 2,274.06 crore.",
+     "source": "https://bseindia.com/xml-data/corpfiling/AttachHis/6a76248b-5e91-464e-a2b8-dd1cb3bb0183.pdf"
     },
     {
      "projectId": "MUM-011",
@@ -471,10 +471,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "BMC",
      "awardedBy": null,
      "year": 2024,
-     "amount": 2935.98,
+     "amount": null,
      "outcome": "Ongoing",
-     "note": "The amount is the bid value.",
-     "source": "https://themetrorailguy.com/2023/12/22/versova-dahisar-coastal-road-lt-meil-apco-jkil-ncc-win-contracts/"
+     "note": "BMC finalised the contractors in Dec 2023 and issued Letters of Award in Feb 2024. Packages C and D are twin 3.66-km northbound and southbound tunnels between Mindspace (Malad) and Charkop (Kandivali). Construction World (13 Feb 2024) put Megha's C+D work at about Rs 5,821 crore combined. No per-package value is reported.",
+     "source": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-project-bmc-finalises-4-contractors-for-phase-2-work-likely-to-being-early-next-year"
     },
     {
      "projectId": "MUM-002",
@@ -483,10 +483,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "BMC",
      "awardedBy": null,
      "year": 2024,
-     "amount": 2929.26,
+     "amount": null,
      "outcome": "Ongoing",
-     "note": "The amount is the bid value.",
-     "source": "https://themetrorailguy.com/2023/12/22/versova-dahisar-coastal-road-lt-meil-apco-jkil-ncc-win-contracts/"
+     "note": "BMC finalised the contractors in Dec 2023 and issued Letters of Award in Feb 2024. Packages C and D are twin 3.66-km tunnels between Mindspace and Charkop. Construction World (13 Feb 2024) put Megha's C+D work at about Rs 5,821 crore combined. No per-package value is reported.",
+     "source": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-project-bmc-finalises-4-contractors-for-phase-2-work-likely-to-being-early-next-year"
     },
     {
      "projectId": null,
@@ -615,11 +615,11 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "role": "Design and construction",
      "agency": "BMC",
      "awardedBy": null,
-     "year": 2024,
-     "amount": 1899.36,
+     "year": null,
+     "amount": null,
      "outcome": "Ongoing",
-     "note": "Lowest bid, just under BMC estimate of Rs 1,910 cr.",
-     "source": "https://themetrorailguy.com/2024/06/23/afcons-wins-kasheli-mulund-water-tunnels-contract-in-mumbai/"
+     "note": "Afcons' press release of 6 Aug 2026 says it is executing BMC's 7.13-km underground water conveyance tunnel from Kasheli to Mulund. The trade magazine India Infrastructure (19 Nov 2024) reported the award at Rs 18,993.6 million (about Rs 1,899 crore); no primary or major-outlet source for the value or award year was found.",
+     "source": "https://afcons.com/wp-content/uploads/2026/08/Press-Release-06.08.2026-Afcons-receives-LoA-for-%E2%82%B91918-cr-desalinated-water-tunnel-project-in-Mumbai.pdf"
     },
     {
      "projectId": "BMCI-13",
@@ -631,26 +631,26 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "amount": 1918,
      "outcome": "Ongoing",
      "note": "LoA reported Aug 2026. Value includes GST and O&M.",
-     "source": "https://www.angelone.in/news/stocks/afcons-infrastructure-secures-loa-for-1-918-crore-desalinated-water-tunnel-project-in-mumbai"
+     "source": "https://afcons.com/wp-content/uploads/2026/08/Press-Release-06.08.2026-Afcons-receives-LoA-for-%E2%82%B91918-cr-desalinated-water-tunnel-project-in-Mumbai.pdf"
     }
    ],
    "events": [
     {
-     "date": "2026-07-06",
+     "date": "2026-05-06",
      "kind": "Penalty",
      "scope": "Maharashtra",
      "by": "Tahsildar, Bhiwandi (revenue authority, not the awarding body)",
-     "summary": "Afcons disclosed a Rs 16.48 cr penalty order over alleged irregular earth excavation and soil removal on the MML5 (Metro Line 5) project. The company plans to contest it.",
+     "summary": "The Tahsildar and Executive Magistrate, Bhiwandi, acting under Section 48(7) of the Maharashtra Land Revenue Code, 1966, imposed a penalty of about Rs 16.47 crore on Afcons. The penalty is Rs 93.26 lakh in royalty plus five times the market value of soil allegedly excavated without permission for Metro Line 5 work. An earlier Rs 10.25 crore order (21 June 2024), which Afcons challenged, was set aside by the SDO on 21 March 2025, and a fresh inquiry was ordered.",
      "status": "pending",
      "people": [],
      "sources": [
       {
-       "url": "https://studycafe.in/afcons-infrastructure-receives-rs-16-48-crore-penalty-order-plans-to-challenge-it-425837.html",
-       "title": "Study Cafe (reporting NSE disclosure)",
-       "date": "2026-07-08"
+       "url": "https://www.freepressjournal.in/mumbai/bhiwandi-1647-crore-penalty-imposed-on-afcons-infrastructure-for-illegal-excavation-in-metro-5-project",
+       "title": "Bhiwandi: ₹16.47 Crore Penalty Imposed On Afcons Infrastructure For Illegal Excavation In Metro-5 Project (Free Press Journal)",
+       "date": "2026-05-06"
       }
      ],
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ]
   },
@@ -699,10 +699,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "BMC",
      "awardedBy": null,
      "year": 2024,
-     "amount": 2734.34,
+     "amount": 4548.12,
      "outcome": "Ongoing",
-     "note": "The amount is the bid value.",
-     "source": "https://themetrorailguy.com/2023/12/22/versova-dahisar-coastal-road-lt-meil-apco-jkil-ncc-win-contracts/"
+     "note": "BMC Letter of Acceptance to J. Kumar–NCC (JV), disclosed by J Kumar on 9 Feb 2024. Total contract cost Rs 4,548.12 crore including GST; J Kumar's share is 50%, leaving NCC about Rs 2,274 crore.",
+     "source": "https://bseindia.com/xml-data/corpfiling/AttachHis/6a76248b-5e91-464e-a2b8-dd1cb3bb0183.pdf"
     },
     {
      "projectId": "MUM-025",
@@ -820,10 +820,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "BMC",
      "awardedBy": null,
      "year": 2024,
-     "amount": 2668.5,
+     "amount": null,
      "outcome": "Ongoing",
-     "note": "The amount is the bid value.",
-     "source": "https://themetrorailguy.com/2023/12/22/versova-dahisar-coastal-road-lt-meil-apco-jkil-ncc-win-contracts/"
+     "note": "BMC finalised the contractors in Dec 2023 and issued Letters of Award in Feb 2024. Package A covers 4.5 km between Versova and Bangur Nagar (FPJ). No reputable source gives the package value.",
+     "source": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-project-bmc-finalises-4-contractors-for-phase-2-work-likely-to-being-early-next-year"
     },
     {
      "projectId": "MUM-002",
@@ -832,10 +832,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "BMC",
      "awardedBy": null,
      "year": 2024,
-     "amount": 2734.59,
+     "amount": null,
      "outcome": "Ongoing",
-     "note": "The amount is the bid value.",
-     "source": "https://themetrorailguy.com/2023/12/22/versova-dahisar-coastal-road-lt-meil-apco-jkil-ncc-win-contracts/"
+     "note": "BMC finalised the contractors in Dec 2023 and issued Letters of Award in Feb 2024. Package F runs 3.69 km, Gorai–Dahisar (FPJ). No reputable source gives the package value.",
+     "source": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-project-bmc-finalises-4-contractors-for-phase-2-work-likely-to-being-early-next-year"
     },
     {
      "projectId": "MUM-014",
@@ -858,8 +858,8 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "year": 2024,
      "amount": 3577.51,
      "outcome": "Ongoing",
-     "note": "Declared lowest bidder May 2024. Formal award not confirmed in the opened source.",
-     "source": "https://themetrorailguy.com/2024/05/25/apco-wins-yewai-kasheli-water-tunnels-contract-in-mumbai/"
+     "note": "The trade magazine India Infrastructure (19 Nov 2024) reports that APCO won the contract (Rs 35,775.1 million; 7.15 km Yewai MBR–Tarali plus 6.95 km Tarali–Kasheli). FPJ (23 May 2025) reports that a Rs 3,577.51 crore Yewai MBR–Kasheli tunnel was among BMC contracts awarded to a single contractor, without naming the firm. No primary or major-outlet source naming APCO was found.",
+     "source": "https://indianinfrastructure.com/2024/11/19/apco-infratech-wins-contract-for-construction-of-yewai-mbr-tarali-kasheli-tunnel-in-maharashtra/"
     }
    ],
    "events": [
@@ -906,8 +906,8 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "year": 2016,
      "amount": 2521.89,
      "outcome": "Completed late",
-     "note": "Post-negotiation value.",
-     "source": "https://themetrorailguy.com/2016/07/06/mmrcl-awards-contracts-for-mumbai-metros-line-3/"
+     "note": "Contract value as reported in Sep 2016 (Construction World). Under the original plan, phase 1 (Bandra–SEEPZ) was due by Dec 2021 and phase 2 (BKC–Colaba) by June 2022 (Construction World, 26 May 2022). In Aug 2022 the state was targeting 2023 for phase 1 (FPJ, 10 Aug 2022). Line 3 became fully operational on 9 Oct 2025 (FPJ).",
+     "source": "https://www.constructionworld.in/articles/contracts-awarded/Bagged-it-/15972"
     },
     {
      "projectId": "MUM-001",
@@ -940,17 +940,17 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "kind": "Show-cause notice",
      "scope": "Mumbai",
      "by": "BMC (Solid Waste Management dept, Zone I)",
-     "summary": "BMC served a show-cause notice on the L&T–HCC JV (Coastal Road packages B, C, D) over alleged use of excavated earth from private sites as backfill without transport permissions.",
+     "summary": "BMC's Solid Waste Management department (Executive Engineer, Zone I) issued a show-cause notice on 5 Oct 2026 to the L&T–HCC joint venture executing Coastal Road packages B, C and D. The notice concerns alleged use of excavation material from private construction sites for backfilling and reclamation without the required transport permissions. BMC asked the JV to stop using the material until it is cleared. L&T said it would resolve the matter promptly.",
      "status": "pending",
      "people": [],
      "sources": [
       {
-       "url": "https://swarajyamag.com/news-brief/bmc-serves-show-cause-notice-on-lt-hcc-over-unauthorised-fill-material-at-mumbai-coastal-road",
-       "title": "Swarajya",
+       "url": "https://www.hindustantimes.com/cities/mumbai-news/bmc-sends-notice-to-l-t-hcc-for-unauthorised-material-used-for-coastal-road-reclamation-101791832789439.html",
+       "title": "BMC sends notice to L&T, HCC for unauthorised material used for Coastal Road reclamation (Hindustan Times)",
        "date": "2026-10-13"
       }
      ],
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ]
   },
@@ -977,10 +977,10 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "agency": "MMRDA",
      "awardedBy": null,
      "year": 2017,
-     "amount": 5612.61,
+     "amount": 5612,
      "outcome": "Completed late",
-     "note": "Amount is the reported accepted contract cost.",
-     "source": "https://housing.com/news/mmrda-appoints-contractors-mumbai-trans-harbour-link/"
+     "note": "Contract value Rs 5,612 crore, as announced by Tata Projects on 4 Dec 2017. The MTHL contractors missed two extended deadlines, the second of which lapsed on 15 Dec 2023 (FPJ, 29 Dec 2023). The bridge opened in Jan 2024.",
+     "source": "https://www.prnewswire.com/in/news-releases/tata-projects-daewoo-jv-wins-mumbai-trans-harbour-link-package-2-for-rs-5612-cr-661764703.html"
     },
     {
      "projectId": "MUM-004",
@@ -991,20 +991,20 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "year": 2016,
      "amount": 2830.1,
      "outcome": "Completed late",
-     "note": "Post-negotiation value.",
-     "source": "https://themetrorailguy.com/2016/07/06/mmrcl-awards-contracts-for-mumbai-metros-line-3/"
+     "note": "Contract value as reported in Sep 2016 (Construction World). Under the original plan, phase 1 (Bandra–SEEPZ) was due by Dec 2021 and phase 2 (BKC–Colaba) by June 2022 (Construction World, 26 May 2022). In Aug 2022 the state was targeting 2023 for phase 1 (FPJ, 10 Aug 2022). Line 3 became fully operational on 9 Oct 2025 (FPJ).",
+     "source": "https://www.constructionworld.in/articles/contracts-awarded/Bagged-it-/15972"
     },
     {
      "projectId": "MUM-016",
      "project": "BDD Chawl redevelopment, Worli",
-     "role": "Contractor via TCC Construction Pvt Ltd (Tata Projects-led consortium)",
+     "role": "Consortium member via SPV TCC Construction Pvt Ltd (lead member Capacite Infraprojects; other member CITIC Construction)",
      "agency": "MHADA",
      "awardedBy": null,
      "year": 2019,
      "amount": null,
      "outcome": "Ongoing, delayed",
-     "note": "Work order 4 Jan 2019, eight-year period. Phase I of 9,689 rehab tenements under way.",
-     "source": "https://egov.eletsonline.com/2024/10/redevelopment-project-of-bdd-chawls-at-worli-naigoan-and-n-m-joshi-marg-mumbai/"
+     "note": "MHADA work order No. CO/MB/BDD-Worli/25/19 dated 4 Jan 2019 to TCC Construction Pvt Ltd. Work started 4 Jan 2019 with scheduled completion 3 Jan 2027 (eight years). MHADA handed over the first 556 phase-1 rehab flats on 14 Aug 2025 (FPJ, 14 Aug 2025).",
+     "source": "https://mhada.gov.in/sites/default/files/work-order-of-worli-BDD-project-14_8_2020.pdf"
     },
     {
      "projectId": "STATE-05",
@@ -1061,14 +1061,14 @@ window.PUBLIC_WORKS_CONTRACTS = {
     {
      "projectId": "MUM-016",
      "project": "BDD Chawl redevelopment, N. M. Joshi Marg",
-     "role": "Contractor via SPNMJ Project Pvt Ltd",
+     "role": "Contractor via SPV SP-NMJ Project Pvt Ltd (Shapoorji Pallonji & Co. with S.D. Corporation)",
      "agency": "MHADA",
      "awardedBy": null,
      "year": 2017,
      "amount": null,
      "outcome": "Ongoing, delayed",
-     "note": "Work order 21 Apr 2017, seven-year period. Phase-1 rehab towers still under construction in Oct 2024.",
-     "source": "https://egov.eletsonline.com/2024/10/redevelopment-project-of-bdd-chawls-at-worli-naigoan-and-n-m-joshi-marg-mumbai/"
+     "note": "MHADA work order dated 21 Apr 2017. Work started 21 Apr 2017 with scheduled completion 20 Apr 2024 (seven years). The CM handed keys to 557 eligible residents for flats in three phase-1 rehab buildings on 6 Nov 2026 (FPJ, 6 Nov 2026).",
+     "source": "https://mhada.gov.in/sites/default/files/bddchal/pdf/work_order_to_sp___nmj_pvt._ltd.___n.m.joshi_bdd_redevelopment.pdf"
     }
    ],
    "events": [
@@ -1271,15 +1271,15 @@ window.PUBLIC_WORKS_CONTRACTS = {
     },
     {
      "projectId": "MUM-005",
-     "project": "Metro 2B Mandale depot, balance civil works (package L2B-C103)",
-     "role": "Civil contractor (replacement contractor)",
+     "project": "Metro 2B Mandale depot civil works",
+     "role": "Civil contractor",
      "agency": "MMRDA",
      "awardedBy": "MMRDA",
      "year": 2020,
      "amount": 530.32,
      "outcome": "Ongoing",
-     "note": "Re-tendered after the earlier RCC–MBZ JV contract (CA-14) was terminated in January 2020. Bid ₹543.28 cr, negotiated to ₹530.32 cr. Estimate ₹464.75 cr. 42-month term.",
-     "source": "https://themetrorailguy.com/2020/10/06/ahluwalia-wins-mumbai-metro-line-2b-mandale-depots-pending-work/"
+     "note": "Ahluwalia disclosed a Rs 530.32 crore MMRDA order for the Mandale Depot on 9 Nov 2020. MMRDA had terminated the previous Mandale depot contractor, MBZ-RCC (Rs 390.44 crore, awarded 19 Jan 2018), in early 2020 for slow progress: 6.98% in about 25 months against an expected 50% in 36 months (FPJ, 6 Feb 2020).",
+     "source": "https://bseindia.com/xml-data/corpfiling/AttachHis/60dd4615-0a82-4df6-afc2-9d207f66058c.pdf"
     }
    ],
    "events": []
@@ -1357,8 +1357,8 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "year": 2016,
      "amount": 2557.84,
      "outcome": "Completed late",
-     "note": "LoA issued July 2016 (bid ₹2,720.14 cr, final ₹2,557.84 cr). The line opened in phases through 2025, years after its original target.",
-     "source": "https://themetrorailguy.com/2016/07/06/mmrcl-awards-contracts-for-mumbai-metros-line-3/"
+     "note": "Contract value as reported in Sep 2016 (Construction World). Under the original plan, phase 1 (Bandra–SEEPZ) was due by Dec 2021 and phase 2 (BKC–Colaba) by June 2022 (Construction World, 26 May 2022). In Aug 2022 the state was targeting 2023 for phase 1 (FPJ, 10 Aug 2022). Line 3 became fully operational on 9 Oct 2025 (FPJ).",
+     "source": "https://www.constructionworld.in/articles/contracts-awarded/Bagged-it-/15972"
     }
    ],
    "events": []
@@ -1415,27 +1415,27 @@ window.PUBLIC_WORKS_CONTRACTS = {
    "mumbaiContracts": [
     {
      "projectId": "MUM-005",
-     "project": "Metro 2B package CA-04R (viaduct and stations, D.N. Nagar–BKC section)",
+     "project": "Metro 2B civil contract (12.7 km section)",
      "role": "Civil contractor",
      "agency": "MMRDA",
      "awardedBy": "MMRDA",
-     "year": 2017,
-     "amount": null,
+     "year": 2018,
+     "amount": 1080,
      "outcome": "Terminated",
-     "note": "Terminated in Jan 2020 for poor progress. The balance work was re-tendered as L2B-C101 (estimate ₹1,058.71 cr) and later went to J Kumar Infraprojects.",
-     "source": "https://themetrorailguy.com/2020/02/24/mmrda-invites-bids-for-mumbai-metro-line-2b-balance-work/"
+     "note": "Awarded 9 Jan 2018. MMRDA terminated the contract in early 2020 for slow progress: 5.07% progress in about 25 months against an expected 65% in 30 months (FPJ, 6 Feb 2020).",
+     "source": "https://www.freepressjournal.in/mumbai/mumbai-metros-2b-7-in-jeopardy"
     },
     {
      "projectId": null,
-     "project": "Metro 7 package CA-01 (Andheri East–Mahanand)",
+     "project": "Metro 7 civil contract",
      "role": "Civil contractor",
      "agency": "MMRDA",
      "awardedBy": "MMRDA",
      "year": null,
-     "amount": 348,
+     "amount": null,
      "outcome": "Terminated",
-     "note": "Terminated around Jan 2020 with work stuck at about 75%. The balance was re-tendered as CA-91 and CA-92.",
-     "source": "https://themetrorailguy.com/2020/02/10/mmrda-invites-bids-for-mumbai-metro-line-7s-balance-works/"
+     "note": "FPJ (6 Feb 2020) reported that MMRDA terminated its contracts with Simplex Infrastructure and MBZ-RCC over slow progress on Metro 2B and Metro 7 (Andheri East–Dahisar East). FPJ gives no separate value, award date or progress figure for Simplex's Metro 7 work.",
+     "source": "https://www.freepressjournal.in/mumbai/mumbai-metros-2b-7-in-jeopardy"
     }
    ],
    "events": [
@@ -2284,7 +2284,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "count": null,
      "value": 777,
      "period": "2014-04 to 2017-08",
-     "note": "Rs 51 crore alone plus Rs 726 crore through joint ventures in road works, which made it the BMC's second-highest-earning vendor. It is one of six firms that together took Rs 4,272 crore (55%) of roads-department spending. The BMC blacklisted it in 2015; it was allowed to bid again once that period ended, and in 2024 it bid in all seven road-concreting zones (FPJ, 6 Apr 2024).",
+     "note": "Rs 51 crore alone plus Rs 726 crore through joint ventures in road works, which made it the BMC's second-highest-earning vendor. It is one of six firms that together took Rs 4,272 crore (55%) of the Rs 7,793 crore roads spending between Apr 2014 and Aug 2017 (IndiaSpend, 30 Aug 2017). IndiaSpend, citing Mumbai Mirror, says the BMC blacklisted it in March 2017 along with four of the other firms. FPJ gives different years for the blacklisting (2015 in its 6 Apr 2024 report, the '2016 scam' in its 3 Aug 2024 report) and says the seven-year bar was cut to three years. In 2024 it bid for road-concretisation works in the western and eastern suburbs, and BMC officials said its blacklisting period was over (FPJ, 6 Apr 2024).",
      "source": "https://www.isignal.in/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
     },
     {
@@ -2293,7 +2293,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "value": 933,
      "period": "2014-04 to 2017-08",
      "note": "Rs 933 crore through road-works joint ventures, the highest joint-venture total. One of the six firms that took 55% of roads spending (IndiaSpend analysis).",
-     "source": "https://www.isignal.in/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
+     "source": "https://www.indiaspend.com/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
     },
     {
      "company": "Relcon Infraprojects",
@@ -2301,7 +2301,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "value": null,
      "period": "2014-04 to 2017-08",
      "note": "One of the six firms that together took Rs 4,272 crore (55%) of BMC road spending. No figure was given for this firm alone.",
-     "source": "https://www.isignal.in/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
+     "source": "https://www.indiaspend.com/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
     },
     {
      "company": "R K Madhani",
@@ -2309,15 +2309,15 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "value": null,
      "period": "2014-04 to 2017-08",
      "note": "One of the six firms that together took 55% of BMC road spending. No figure was given for this firm alone.",
-     "source": "https://www.isignal.in/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
+     "source": "https://www.indiaspend.com/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
     },
     {
-     "company": "J Kumar Infraprojects",
+     "company": "J Kumar & Co. Pvt. Ltd.",
      "count": null,
      "value": null,
      "period": "2014-04 to 2017-08",
-     "note": "Listed as 'J Kumar & Co.', one of the six firms that together took 55% of BMC road spending. No figure was given for this firm alone.",
-     "source": "https://www.isignal.in/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
+     "note": "Named by IndiaSpend as 'J Kumar & Co. Pvt. Ltd.', one of the six firms that together took 55% of BMC road spending. No figure was given for this firm alone. IndiaSpend does not link it to the listed company J. Kumar Infraprojects Ltd.",
+     "source": "https://www.indiaspend.com/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
     },
     {
      "company": "Prakash Engineers & Infraprojects",
@@ -2325,7 +2325,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "value": null,
      "period": "2014-04 to 2017-08",
      "note": "One of the six firms that together took 55% of BMC road spending. No figure was given for this firm alone.",
-     "source": "https://www.isignal.in/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
+     "source": "https://www.indiaspend.com/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
     },
     {
      "company": "Antony Lara Enviro Solutions",
@@ -2333,7 +2333,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "value": 148,
      "period": "2014-04 to 2017-08",
      "note": "Solid waste management. Together with M K Enterprises it received about 10% of the Rs 2,428 crore spent on garbage management.",
-     "source": "https://www.isignal.in/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
+     "source": "https://www.indiaspend.com/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
     },
     {
      "company": "M K Enterprises",
@@ -2341,7 +2341,7 @@ window.PUBLIC_WORKS_CONTRACTS = {
      "value": 133,
      "period": "2014-04 to 2017-08",
      "note": "Solid waste management (see Antony Lara).",
-     "source": "https://www.isignal.in/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
+     "source": "https://www.indiaspend.com/mumbaispend-now-you-can-track-how-mumbai-spends-its-money-31981"
     }
    ],
    "events": [
@@ -2798,23 +2798,6 @@ window.PUBLIC_WORKS_CONTRACTS = {
    ],
    "repeatWinners": [],
    "events": [
-    {
-     "date": "2025-06-09",
-     "kind": "Audit finding",
-     "scope": "Maharashtra",
-     "by": "Principal Accountant General (Audit), Maharashtra",
-     "summary": "After a complaint by MLA Rohit Pawar and a letter from the PAC chairman, the PAG directed the Accountant General (Audit) to examine alleged cost inflation in Samruddhi Mahamarg tenders. Examples cited:\n- Phase 11 was reassigned from Gayatri Projects (Rs 1,900 crore) to Huzoor Multi Project (Rs 2,700 crore).\n- The Jalna–Nanded tender rose from Rs 11,442 crore to Rs 15,554 crore.\nThis is an audit probe, and the claims remain allegations.",
-     "status": "pending",
-     "people": [],
-     "sources": [
-      {
-       "url": "https://www.nagpurtoday.in/samruddhi-mahamarg-tenders-under-auditors-scanner-pag-orders-probe-into-fund-misuse-charge/",
-       "title": "Samruddhi Mahamarg tenders under auditor's scanner",
-       "date": "2025-07-14"
-      }
-     ],
-     "verified": "2026-11-17"
-    },
     {
      "date": "2025-07-18",
      "kind": "Audit finding",

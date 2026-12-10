@@ -5364,12 +5364,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 172 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-02-04",
@@ -5435,24 +5435,24 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 173 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
      "category": "Controversy",
-     "what": "Navbharat Live reported that, after the BJP did not name her as its candidate, she allegedly filed her nomination with a fake AB form and the BJP asked the Election Commission to cancel it; the nomination was not cancelled and she won. No response from her was reported.",
+     "what": "India TV reported on 1 January 2026 that she allegedly filed her ward 173 nomination with a duplicate BJP AB form after the party, which had first issued her the form, withdrew it, and that Mumbai BJP president Ameet Satam complained and wrote to the State Election Commission asking for the form to be rejected after it accepted her nomination. No response from her was reported.",
      "source": {
-      "url": "https://navbharatlive.com/maharashtra/mumbai/bmc-election-results-2026-mumbai-bjp-victory-ward-173-shilpa-keluskar-fake-ab-form-1518738.html",
-      "title": "BMC Result 2026: मुंबई में उद्धव का किला ध्वस्त, BJP को बहुमत; पर वार्ड 173 की इस 'फर्जी' जीत ने सबको चौंकाया!",
-      "date": "2026-01-16",
-      "language": "hi"
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-polls-bjp-worker-submits-duplicate-ab-form-after-party-denies-ticket-ameet-satam-writes-to-ec-2026-01-01-1024056",
+      "title": "BMC polls: BJP worker submits fake form after being denied ticket; party's Mumbai chief writes to EC",
+      "date": "2026-01-01",
+      "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -5470,12 +5470,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 174 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -5493,12 +5493,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 175 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (Shinde) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-03-05",
@@ -5528,24 +5528,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 176 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
-    },
-    {
-     "date": "2026-01-17",
-     "category": "Politics",
-     "what": "Navbharat Live reported her win as the BJP's first in ward 176, a ward long held by Congress, and credited the campaign of former corporator Ravi Raja.",
-     "source": {
-      "url": "https://navbharatlive.com/maharashtra/mumbai/bmc-election-2026-ravi-raja-defeat-bjp-first-win-ward-176-1520196.html/amp",
-      "title": "BMC Election 2026: खुद हारे रवि राजा, लेकिन शिष्या की बेटी को जिताकर रचा इतिहास",
-      "date": "2026-01-17",
-      "language": "hi"
-     },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -5563,12 +5551,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 177 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -5586,12 +5574,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 178 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (Shinde) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-02-02",
@@ -5645,13 +5633,13 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 179 in the 15 January 2026 BMC election (counted 16 January) as the Congress candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
-      "language": "en"
+      "url": "https://www.lokmat.com/mumbai/bmc-election-results-2026-winners-list-mumbai-municipal-mahanagar-palika-nikal-ward-wise-winning-candidate-names-a-a719/",
+      "title": "BMC Election Winners List 2026: २२७ प्रभागांमध्ये कोण जिंकले? भाजपा-शिंदेसेना, ठाकरे बंधू किती जागांवर विजयी?",
+      "date": "2026-01-16",
+      "language": "mr"
      },
      "name": "Ayesha Sufiyan Vanu",
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-03-05",
@@ -5694,12 +5682,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 180 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (Shinde) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-10-30",
@@ -5729,12 +5717,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 181 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -5752,12 +5740,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 182 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-sena-ubts-milind-vaidya-wins-from-mahims-ward-182-with-6899-votes",
+      "title": "BMC Elections 2026 Results: Sena UBT's Milind Vaidya Wins From Mahim's Ward 182 With 6899 Votes",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -5811,12 +5799,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 183 in the 15 January 2026 BMC election (counted 16 January) as the INC candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-election-results-2026-congresss-asha-kale-registers-victory-from-ward-no183-in-dharavi",
+      "title": "Mumbai BMC Election Results 2026: Congress' Asha Kale Secures 1st Win In Civic Polls From Ward No.183 In Dharavi",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -5846,12 +5834,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 184 in the 15 January 2026 BMC election (counted 16 January) as the Congress candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -5869,24 +5857,24 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 185 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.lokmattimes.com/mumbai/dharavi-election-result-2026-bjps-ravi-raja-loses-ward-no-185-of-bmc-to-shiv-sena-ubt-candidate-a517/",
+      "title": "Dharavi Election Result 2026: BJP's Ravi Raja Loses Ward No 185 of BMC to Shiv Sena UBT Candidate",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-17",
      "category": "Politics",
-     "what": "Defeated BJP's Ravi Raja in ward 185, per Navbharat Live (8,860 votes to 6,388).",
+     "what": "Defeated BJP's Ravi Raja, a former Leader of the Opposition in the BMC, in ward 185 (Dharavi), in a three-cornered contest that also included Congress's Kamlesh Chitroda.",
      "source": {
-      "url": "https://navbharatlive.com/maharashtra/mumbai/bmc-election-2026-ravi-raja-defeat-bjp-first-win-ward-176-1520196.html/amp",
-      "title": "BMC Election 2026: खुद हारे रवि राजा, लेकिन शिष्या की बेटी को जिताकर रचा इतिहास",
-      "date": "2026-01-17",
-      "language": "hi"
+      "url": "https://www.lokmattimes.com/mumbai/dharavi-election-result-2026-bjps-ravi-raja-loses-ward-no-185-of-bmc-to-shiv-sena-ubt-candidate-a517/",
+      "title": "Dharavi Election Result 2026: BJP's Ravi Raja Loses Ward No 185 of BMC to Shiv Sena UBT Candidate",
+      "date": "2026-01-16",
+      "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-19",
@@ -5928,12 +5916,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 186 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -5951,12 +5939,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 187 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-17",
@@ -5998,12 +5986,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 188 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (Shinde) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-03-10",
@@ -6033,12 +6021,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 189 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -6056,12 +6044,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 190 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-thackeray-sena-retains-central-mumbai-bastions-as-mns-ubt-deliver-major-blows-in-dadar-and-shivaji-park",
+      "title": "BMC Elections 2026 Results: Thackeray Sena Retains Central Mumbai Bastions As MNS, UBT Deliver Major Blows In Dadar And Shivaji Park",
+      "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6103,12 +6091,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 191 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-elections-2026-results-bjp-emerges-largest-party-with-89-wins-sena-ubt-follows-with-65-final-numbers-of-party-wise-victories-declared",
+      "title": "Mumbai BMC Elections 2026 Results: BJP Emerges Largest Party With 89 Wins, Sena UBT Follows With 65; Final Numbers Of Party-wise Victories Declared",
+      "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6162,24 +6150,24 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 192 in the 15 January 2026 BMC election (counted 16 January) as the MNS candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-congress-names-ashraf-azmi-mns-appoints-yashwant-killedar-as-group-leaders",
+      "title": "BMC Elections 2026 Results: Congress Names Ashraf Azmi, MNS Appoints Yashwant Killedar As Group Leaders",
+      "date": "2026-01-19",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-19",
      "category": "Politics",
-     "what": "Named MNS group leader in the BMC by Raj Thackeray, after winning ward 192 against Shiv Sena (Shinde)'s Preeti Patankar.",
+     "what": "Named the MNS group leader in the BMC at a meeting at party chief Raj Thackeray's residence, after winning ward 192 (Dadar).",
      "source": {
-      "url": "https://navbharatlive.com/maharashtra/mumbai/raj-thackeray-appoints-yashwant-killedar-as-mns-group-leader-bmc-politics-1524856.html",
-      "title": "राज ठाकरे ने चला 'किल्लेदार' दांव, BMC में यशवंत संभालेंगे MNS की कमान",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-congress-names-ashraf-azmi-mns-appoints-yashwant-killedar-as-group-leaders",
+      "title": "BMC Elections 2026 Results: Congress Names Ashraf Azmi, MNS Appoints Yashwant Killedar As Group Leaders",
       "date": "2026-01-19",
-      "language": "hi"
+      "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-03-06",
@@ -6221,12 +6209,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 193 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-rebel-candidates-and-party-turncoats-rejected-as-voters-back-official-nominees",
+      "title": "BMC Elections 2026 Results: Rebel Candidates And Party Turncoats Rejected As Voters Back Official Nominees",
+      "date": "2026-01-18",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6291,12 +6279,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 195 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -6314,12 +6302,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 196 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-rebel-candidates-and-party-turncoats-rejected-as-voters-back-official-nominees",
+      "title": "BMC Elections 2026 Results: Rebel Candidates And Party Turncoats Rejected As Voters Back Official Nominees",
+      "date": "2026-01-18",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-03-06",
@@ -6361,12 +6349,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 197 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (Shinde) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-rebel-candidates-and-party-turncoats-rejected-as-voters-back-official-nominees",
+      "title": "BMC Elections 2026 Results: Rebel Candidates And Party Turncoats Rejected As Voters Back Official Nominees",
+      "date": "2026-01-18",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -6384,12 +6372,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 198 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -6419,24 +6407,24 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 199 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-elections-2026-results-bjp-emerges-largest-party-with-89-wins-sena-ubt-follows-with-65-final-numbers-of-party-wise-victories-declared",
+      "title": "Mumbai BMC Elections 2026 Results: BJP Emerges Largest Party With 89 Wins, Sena UBT Follows With 65; Final Numbers Of Party-wise Victories Declared",
+      "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-12",
      "category": "Legal matter",
      "what": "Shinde Sena spokesperson Susie Shah petitioned the Bombay High Court seeking rejection of her nomination, alleging she had concealed pending criminal cases in her affidavit; the court refused an urgent hearing and said it would take up the petition after the polls. No later outcome has been reported.",
      "source": {
-      "url": "https://lawtrend.in/bombay-high-court-refuses-urgent-hearing-on-plea-against-kishori-pednekars-nomination-in-bmc-polls/",
-      "title": "Bombay High Court Refuses Urgent Hearing on Plea Against Kishori Pednekar's Nomination in BMC Polls",
+      "url": "https://www.freepressjournal.in/mumbai/shiv-sena-moves-bombay-hc-challenging-ex-mumbai-mayor-kishori-pednekars-nomination-alleges-fir-suppression-ahead-of-bmc-polls",
+      "title": "Shiv Sena Moves Bombay HC Challenging Ex-Mumbai Mayor Kishori Pednekar's Nomination, Alleges FIR Suppression Ahead Of BMC Polls",
       "date": "2026-01-12",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-02-16",
@@ -6514,12 +6502,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 200 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-thackeray-sena-retains-central-mumbai-bastions-as-mns-ubt-deliver-major-blows-in-dadar-and-shivaji-park",
+      "title": "BMC Elections 2026 Results: Thackeray Sena Retains Central Mumbai Bastions As MNS, UBT Deliver Major Blows In Dadar And Shivaji Park",
+      "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -6537,12 +6525,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 201 in the 15 January 2026 BMC election (counted 16 January) as the Samajwadi Party candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-highlight-nail-biting-ward-battles-as-several-winners-scrape-through-with-margins-below-1000-votes",
+      "title": "BMC Elections 2026 Results Highlight Nail-Biting Ward Battles As Several Winners Scrape Through With Margins Below 1,000 Votes",
       "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6596,12 +6584,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 202 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-thackeray-sena-retains-central-mumbai-bastions-as-mns-ubt-deliver-major-blows-in-dadar-and-shivaji-park",
+      "title": "BMC Elections 2026 Results: Thackeray Sena Retains Central Mumbai Bastions As MNS, UBT Deliver Major Blows In Dadar And Shivaji Park",
+      "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6655,12 +6643,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 203 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-thackeray-sena-retains-central-mumbai-bastions-as-mns-ubt-deliver-major-blows-in-dadar-and-shivaji-park",
+      "title": "BMC Elections 2026 Results: Thackeray Sena Retains Central Mumbai Bastions As MNS, UBT Deliver Major Blows In Dadar And Shivaji Park",
+      "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -6678,12 +6666,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 204 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-thackeray-sena-retains-central-mumbai-bastions-as-mns-ubt-deliver-major-blows-in-dadar-and-shivaji-park",
+      "title": "BMC Elections 2026 Results: Thackeray Sena Retains Central Mumbai Bastions As MNS, UBT Deliver Major Blows In Dadar And Shivaji Park",
       "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6713,12 +6701,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 205 in the 15 January 2026 BMC election (counted 16 January) as the MNS candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-thackeray-sena-retains-central-mumbai-bastions-as-mns-ubt-deliver-major-blows-in-dadar-and-shivaji-park",
+      "title": "BMC Elections 2026 Results: Thackeray Sena Retains Central Mumbai Bastions As MNS, UBT Deliver Major Blows In Dadar And Shivaji Park",
+      "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -6736,12 +6724,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 206 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-elections-2026-results-thackeray-sena-retains-central-mumbai-bastions-as-mns-ubt-deliver-major-blows-in-dadar-and-shivaji-park",
+      "title": "BMC Elections 2026 Results: Thackeray Sena Retains Central Mumbai Bastions As MNS, UBT Deliver Major Blows In Dadar And Shivaji Park",
       "date": "2026-01-17",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6771,12 +6759,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 207 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6818,12 +6806,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 208 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-02-16",
@@ -6877,12 +6865,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 209 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (Shinde) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6936,12 +6924,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 210 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -6959,12 +6947,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 211 in the 15 January 2026 BMC election (counted 16 January) as the INC candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -6994,12 +6982,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 212 in the 15 January 2026 BMC election (counted 16 January) as the Samajwadi Party candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.lokmattimes.com/mumbai/byculla-election-result-2026-samajwadi-partys-amreen-shehzan-wins-from-mumbais-ward-212-in-bmc-polls-a517/",
+      "title": "Byculla Election Result 2026: Samajwadi Party's Amreen Shehzan Wins From Mumbai's Ward 212 in BMC Polls",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -7041,12 +7029,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 213 in the 15 January 2026 BMC election (counted 16 January) as the INC candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -7064,13 +7052,13 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 214 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
      "name": "Ajay Patil",
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-03-10",
@@ -7101,12 +7089,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 215 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -7124,12 +7112,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 216 in the 15 January 2026 BMC election (counted 16 January) as the Congress candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
-      "language": "en"
+      "url": "https://www.lokmat.com/mumbai/bmc-election-results-2026-winners-list-mumbai-municipal-mahanagar-palika-nikal-ward-wise-winning-candidate-names-a-a719/",
+      "title": "BMC Election Winners List 2026: २२७ प्रभागांमध्ये कोण जिंकले? भाजपा-शिंदेसेना, ठाकरे बंधू किती जागांवर विजयी?",
+      "date": "2026-01-16",
+      "language": "mr"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -7147,12 +7135,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 217 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -7170,12 +7158,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 218 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-06-02",
@@ -7205,12 +7193,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 219 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -7228,12 +7216,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 220 in the 15 January 2026 BMC election (counted 16 January) as the Shiv Sena (UBT) candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
-      "language": "en"
+      "url": "https://www.lokmat.com/mumbai/bmc-election-results-2026-winners-list-mumbai-municipal-mahanagar-palika-nikal-ward-wise-winning-candidate-names-a-a719/",
+      "title": "BMC Election Winners List 2026: २२७ प्रभागांमध्ये कोण जिंकले? भाजपा-शिंदेसेना, ठाकरे बंधू किती जागांवर विजयी?",
+      "date": "2026-01-16",
+      "language": "mr"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -7251,12 +7239,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 221 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-08-05",
@@ -7286,12 +7274,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 222 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-03-10",
@@ -7321,12 +7309,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 223 in the 15 January 2026 BMC election (counted 16 January) as the Congress candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.indiatvnews.com/maharashtra/bmc-election-results-2026-complete-list-of-ward-and-party-wise-winners-names-check-all-details-here-2026-01-16-1025145",
+      "title": "BMC Election Results 2026: Complete list of ward and party-wise winners",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-01-16",
@@ -7368,13 +7356,13 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 224 in the 15 January 2026 BMC election (counted 16 January) as the Congress candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
-      "language": "en"
+      "url": "https://www.lokmat.com/mumbai/bmc-election-results-2026-winners-list-mumbai-municipal-mahanagar-palika-nikal-ward-wise-winning-candidate-names-a-a719/",
+      "title": "BMC Election Winners List 2026: २२७ प्रभागांमध्ये कोण जिंकले? भाजपा-शिंदेसेना, ठाकरे बंधू किती जागांवर विजयी?",
+      "date": "2026-01-16",
+      "language": "mr"
      },
      "name": "Rukhsana Nurul Amin Parak",
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     }
    ],
    "searched": [
@@ -7392,12 +7380,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 225 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-election-results-2026-richest-candidate-makarand-narwekar-wins-from-cuffe-parade-ward-226",
+      "title": "Mumbai BMC Election Results 2026: Richest Candidate Makarand Narwekar Wins From Cuffe Parade Ward 226",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-06-01",
@@ -7427,12 +7415,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 226 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://ummid.com/news/2026/1/17/mumbai-corporation-2026-full-list-of-winning-candidates.html",
-      "title": "Mumbai Corporation 2026: Full List of Winning Candidates",
-      "date": "2026-01-17",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-election-results-2026-richest-candidate-makarand-narwekar-wins-from-cuffe-parade-ward-226",
+      "title": "Mumbai BMC Election Results 2026: Richest Candidate Makarand Narwekar Wins From Cuffe Parade Ward 226",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-02-08",
@@ -7498,12 +7486,12 @@ window.PUBLIC_WORKS_RECORDS = {
      "category": "Politics",
      "what": "Won ward 227 in the 15 January 2026 BMC election (counted 16 January) as the BJP candidate.",
      "source": {
-      "url": "https://sabrangindia.in/bmc-women-corporators-past-the-50-mark-121-women-get-elected-in2026/",
-      "title": "BMC: Women corporators past the 50% mark, 121 women get elected in 2026",
-      "date": "2026-01-19",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-election-results-2026-richest-candidate-makarand-narwekar-wins-from-cuffe-parade-ward-226",
+      "title": "Mumbai BMC Election Results 2026: Richest Candidate Makarand Narwekar Wins From Cuffe Parade Ward 226",
+      "date": "2026-01-16",
       "language": "en"
      },
-     "verified": "2026-11-17"
+     "verified": "2026-12-09"
     },
     {
      "date": "2026-06-01",
