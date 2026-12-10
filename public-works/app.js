@@ -704,13 +704,32 @@
   }
 
   // ---------------------------------------------------------------- MLAs
+  // One card per office-holder, always clickable: their profile here if they have one
+  // (corporator or Mumbai MLA), otherwise the official page or report we cite for the post.
+  function bareName(n) { return String(n || "").replace(/\s*\([^)]*\)\s*$/, "").trim().toLowerCase(); }
+  function officialCard(o) {
+    var nm = bareName(o.name);
+    var cor = (CORP.office || []).find(function (x) { return bareName(x.name) === nm; });
+    var mla = MLAS.find(function (x) { return bareName(x.name) === nm; });
+    var head = '<div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + "</div>";
+    var link = 'class="person" style="text-decoration:none;color:inherit" ';
+    if (cor) return "<a " + link + 'href="#cor-' + esc(cor.ward) + '">' + head + '<div class="detail">Corporator, ward ' + esc(cor.ward) + " · profile →</div></a>";
+    if (mla) return "<a " + link + 'href="#mla-' + esc(mla.no) + '">' + head + '<div class="detail">MLA, ' + esc(mla.constituency) + " · profile →</div></a>";
+    var isGov = function (x) { return /^https?:\/\/([^/]+\.)?(gov\.in|nic\.in)\//i.test((x || {}).url || ""); };
+    var src = [o.currentAsOfSource, o.source].find(isGov) || o.source || {}, u = safeUrl(src.url), gov = isGov(src);
+    if (!u) return '<div class="person">' + head + "</div>";
+    return "<a " + link + 'href="' + esc(u) + '" target="_blank" rel="noopener" title="' + esc(src.title || "") + '">' + head + '<div class="detail">' + (gov ? "Official page" : "Source") + " ↗</div></a>";
+  }
+  function officeCard(o, prefix) {
+    return '<a class="person" style="text-decoration:none;color:inherit" href="#cor-' + esc(o.ward) + '"><div class="role">' + (prefix || "") + esc(o.role) + '</div><div class="name">' + esc(o.name) + '</div><div class="detail">' + esc(o.party) + " · ward " + esc(o.ward) + " · profile →</div></a>";
+  }
   var mq = "";
   function viewMlas() {
     app.innerHTML = '<section class="lead"><div class="eyebrow">Elected representatives</div><h2>Your MLA, and the projects in their constituency</h2><p>All 36 Mumbai assembly seats from the November 2024 election. An MLA represents the area and can raise a project in the Assembly; the implementing agency is responsible for delivering it.</p></section>' +
       (OFFICIALS.length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Accountable at the top</div><h3>Who oversees the big projects</h3></div></div><div class="people" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin:0">' +
-        OFFICIALS.map(function (o) { return '<div class="person"><div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + "</div></div>"; }).join("") + "</div></section>" : "") +
+        OFFICIALS.map(officialCard).join("") + "</div></section>" : "") +
       ((CORP.office || []).length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">BMC, elected February 2026</div><h3>Who runs the corporation</h3></div><p>' + esc(CORP.corporators.filter(function (c) { return !c.vacant; }).length) + " sitting corporators across 227 wards; open a ward on the Wards tab to see its corporators.</p></div>" + '<div class="people" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin:0">' +
-        CORP.office.map(function (o) { return '<div class="person"><div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + '</div><div class="detail">' + esc(o.party) + (o.ward ? " · ward " + esc(o.ward) : "") + "</div></div>"; }).join("") + "</div></section>" : "") +
+        CORP.office.map(function (o) { return officeCard(o); }).join("") + "</div></section>" : "") +
       '<section class="panel"><div class="filters" style="grid-template-columns:1fr;margin-bottom:6px"><div class="field search">' + ICON_SEARCH + '<input type="search" id="m-q" placeholder="Search MLA, constituency or party" aria-label="Search MLAs" value="' + esc(mq) + '"></div></div><div id="m-results"></div></section>';
     document.getElementById("m-q").addEventListener("input", debounce(function (e) { mq = e.target.value; renderMlas(); }, 150));
     renderMlas();
@@ -793,6 +812,7 @@
     });
     return PROJECTS.filter(function (p) { return ids[p.id]; });
   }
+  function projectCompanies(p) { return CONTRACTS.companies.filter(function (c) { return companyProjects(c).indexOf(p) !== -1; }); }
   function contractAgency(k) { return (k.agency || "").split(/[ (/]/)[0]; }
   function viewContracts() {
     var cos = CONTRACTS.companies;
@@ -1100,7 +1120,7 @@
       delayPanel(p) +
       '<section class="panel"><h3>Who’s running it</h3><div class="people" style="margin:0">' +
       '<div class="person"><div class="role">Implementing agency</div><div class="name">' + esc(p.agency) + "</div>" + (heads.length ? heads.map(function (h) { return '<div class="detail">' + esc(h.name) + ", " + esc(h.role) + (h.confidence === "low" ? '<span class="flag">unconfirmed</span>' : "") + "</div>"; }).join("") : '<div class="detail muted">Head not on file</div>') + "</div>" +
-      '<div class="person"><div class="role">Builds it</div><div class="name" style="font-weight:600">' + esc(p.contractor || "Not published") + "</div></div></div></section>" +
+      '<div class="person"><div class="role">Builds it</div><div class="name" style="font-weight:600">' + esc(p.contractor || "Not published") + "</div>" + projectCompanies(p).map(function (c) { return '<div class="detail"><a href="#co-' + esc(c.slug) + '">' + esc(c.name) + " · company record →</a></div>"; }).join("") + "</div></div></section>" +
       '<section class="panel"><h3>Which part is in which ward</h3>' + (p.citywide ? '<p class="muted" style="margin:0">Citywide: covers every ward.</p>' : wardKeys.length ? '<div class="table-scroll"><table class="data"><tbody>' + wardKeys.map(function (w) {
         return "<tr><td style=\"width:1%\">" + (w === "outside" ? '<span class="muted" style="white-space:nowrap">Outside BMC</span>' : '<a href="#ward-' + wardSlug(w) + '" style="text-decoration:none">' + wcode(w) + "</a>") + "</td><td>" + esc(wp[w].join(", ")) + '</td><td class="sub" style="white-space:nowrap">' + (w === "outside" ? "" : esc((WARD_INFO[w] || {}).assistantCommissioner || "")) + "</td></tr>";
       }).join("") + "</tbody></table></div>" : '<p class="muted" style="margin:0">Not mapped to wards yet.</p>') + "</section>" +
@@ -1333,7 +1353,7 @@
 
     app.innerHTML = '<section class="lead"><div class="eyebrow">Your area' + (aw ? " · " + esc(wardTitle(aw)) : "") + (ews.length ? " · electoral ward " + esc(ews.join(", ")) : "") + '</div><h2>' + esc(label || "This spot") + '</h2><p>Who to ask, what is being built nearby, and the air you are breathing. <a href="#area">Pick another place</a></p></section>' +
       '<div class="people people-4">' +
-      (ews.length ? ews.map(function (n) { var c = CORP_BY_WARD[n] || {}; return '<div class="person"><div class="role">' + gl("Corporator") + ' · ward ' + esc(n) + '</div><div class="name">' + (c.vacant ? "Seat vacant" : esc(c.name || "—")) + '</div><div class="detail">' + esc(c.vacant ? c.statusNote : (c.party || "") + (c.area ? " · " + c.area : "")) + "</div></div>"; }).join("") : "") +
+      (ews.length ? ews.map(function (n) { var c = CORP_BY_WARD[n] || {}; return '<a class="person" style="text-decoration:none;color:inherit" href="#cor-' + esc(n) + '"><div class="role">' + gl("Corporator") + ' · ward ' + esc(n) + '</div><div class="name">' + (c.vacant ? "Seat vacant" : esc(c.name || "—")) + '</div><div class="detail">' + esc(c.vacant ? c.statusNote : (c.party || "") + (c.area ? " · " + c.area : "")) + " · profile →</div></a>"; }).join("") : "") +
       (mlaConst.length ? mlaConst.map(function (cn) { var mm = mlaByConst[cn] || {}; return '<a class="person" style="text-decoration:none;color:inherit" href="#mla-' + esc(mm.no) + '"><div class="role">' + gl("MLA") + ' · ' + esc(cn) + (splitNote ? " · " + acShare[cn] + "% of voters" : "") + '</div><div class="name">' + esc(mm.name || "—") + '</div><div class="detail">' + esc(mm.party || "") + " · profile →</div></a>"; }).join("")
         : '<a class="person" style="text-decoration:none;color:inherit" href="#mlas"><div class="role">MLA</div><div class="name" style="font-weight:500">Not mapped for this spot yet</div><div class="detail">Find your constituency on the MLAs tab →</div></a>') +
       (aw ? '<a class="person" style="text-decoration:none;color:inherit" href="#ward-' + wardSlug(aw) + '"><div class="role">' + gl("Ward officer") + ' · ' + esc(wardTitle(aw)) + '</div><div class="name">' + esc(info.assistantCommissioner || "Not confirmed") + '</div><div class="detail">' + esc(info.phone || "") + " · ward page →</div></a>" : "") +
@@ -1446,8 +1466,8 @@
   function viewReps() {
     app.innerHTML = '<section class="lead"><div class="eyebrow">Your representatives</div><h2>Learn about the people you elect</h2><p>Who represents each part of Mumbai in the BMC, the state Assembly and Parliament: what they declared under oath, the work they have done, the issues they raise, and the controversies and legal matters reported about them. Everything links to its source.</p></section>' +
       ((CORP.office || []).length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">In charge</div><h3>City and state office-holders</h3></div></div><div class="people" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin:0">' +
-        CORP.office.map(function (o) { return '<a class="person" style="text-decoration:none;color:inherit" href="#cor-' + esc(o.ward) + '"><div class="role">BMC · ' + esc(o.role) + '</div><div class="name">' + esc(o.name) + '</div><div class="detail">' + esc(o.party) + " · ward " + esc(o.ward) + "</div></a>"; }).join("") +
-        OFFICIALS.filter(function (o) { return !/Mayor/.test(o.role); }).map(function (o) { return '<div class="person"><div class="role">' + esc(o.role) + '</div><div class="name">' + esc(o.name) + "</div></div>"; }).join("") + "</div></section>" : "") +
+        CORP.office.map(function (o) { return officeCard(o, "BMC · "); }).join("") +
+        OFFICIALS.filter(function (o) { return !/Mayor/.test(o.role); }).map(officialCard).join("") + "</div></section>" : "") +
       '<section class="panel"><div class="toolbar" style="margin-top:0"><span class="seg" role="tablist" aria-label="Which representatives">' +
       [["mlas", "MLAs", MLAS.length], ["corporators", "Corporators", CORP.corporators.length], ["mps", "MPs", MPS.length]].map(function (g) { return '<button type="button" role="tab" data-g="' + g[0] + '" aria-pressed="' + (repGroup === g[0]) + '">' + g[1] + " " + g[2] + "</button>"; }).join("") +
       '</span><span class="actions"><div class="field search" style="width:min(320px,100%)">' + ICON_SEARCH + '<input type="search" id="rep-q" placeholder="Name, area, ward or party" aria-label="Search representatives" value="' + esc(repQ) + '"></div></span></div><div id="rep-list"></div></section>';
