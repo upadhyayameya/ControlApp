@@ -1005,6 +1005,45 @@
       "</section>";
   }
 
+  // ---------------------------------------------------------------- promises vs reality
+  var DEADLINES = (window.PUBLIC_WORKS_DEADLINES || {}).projects || {};
+  function fmtTarget(t) {
+    var m = /^(\d{4})-H([12])$/.exec(String(t || ""));
+    if (m) return (m[2] === "1" ? "first half of " : "second half of ") + m[1];
+    return fmtDate(t);
+  }
+  function targetEnd(t) { // last moment a promised date could still be met
+    var s = String(t || ""), m;
+    if ((m = /^(\d{4})-H([12])$/.exec(s))) return Date.UTC(+m[1], m[2] === "1" ? 6 : 12, 1) - 1;
+    var p = s.split("-").map(Number);
+    if (p.length === 1) return Date.UTC(p[0] + 1, 0, 1) - 1;
+    if (p.length === 2) return Date.UTC(p[0], p[1], 1) - 1;
+    return Date.UTC(p[0], p[1] - 1, p[2] + 1) - 1;
+  }
+  function promiseState(p, m) {
+    if (m.kind === "opened") return ["done", "Happened"];
+    var end = targetEnd(m.target);
+    if (end >= TODAY) return ["soon", "Still ahead"];
+    var C = p.completedDate ? toTime(p.completedDate) : null;
+    if (m.kind === "target" && C != null && C <= end) return ["met", "Met"];
+    return ["passed", "Date passed"];
+  }
+  function promiseKey(m) { return String((m.retrospective || m.kind === "opened" ? m.target : m.announced) || ""); }
+  function promisesPanel(p) {
+    var list = (DEADLINES[p.id] || []).slice().sort(function (a, b) { return promiseKey(a).localeCompare(promiseKey(b)); });
+    if (!list.length) return "";
+    var past = list.filter(function (m) { return m.kind !== "opened" && promiseState(p, m)[0] === "passed"; }).length;
+    var head = list.length > 1 ? '<p class="sub" style="margin:0 0 10px">' + plural(list.length, "dated entry", "dated entries") + " on record" + (past ? "; " + past + " of the promised dates " + (past === 1 ? "has" : "have") + " now gone by" : "") + ".</p>" : "";
+    return '<section class="panel"><h3>Promises vs reality</h3>' + head + '<ol class="promises">' + list.map(function (m) {
+      var st = promiseState(p, m);
+      var when = m.kind === "opened" ? "Opened " + fmtTarget(m.target) : (m.kind === "partial" ? "Part due " : "Due ") + (m.targetText ? esc(m.targetText) : esc(fmtTarget(m.target)));
+      return '<li class="pr ' + st[0] + '"><div class="pr-top"><b>' + (m.kind === "opened" ? esc(when) : when) + '</b><span class="pr-st">' + st[1] + "</span></div>" +
+        "<div>" + esc(m.text) + "</div>" +
+        '<div class="sub">' + (m.kind === "opened" ? (m.by ? esc(m.by) : "Reported") : /^as reported/i.test(m.by || "") ? esc(m.by.replace(/^as reported/i, "Reported")) : "Said" + (m.by ? " by " + esc(m.by) : "")) + (m.announced ? " · " + esc(fmtDate(m.announced)) : "") +
+        (m.retrospective ? " (reported after the date, not announced in advance)" : "") + (m.source ? " · " + srcLinks([m.source]) : "") + "</div></li>";
+    }).join("") + '</ol><p class="axis-note">“Date passed” means the promised date has gone by; later entries show what was said or done after it. Some dates cover one phase, not the whole project. Each entry links to the report it comes from.</p></section>';
+  }
+
   // ---------------------------------------------------------------- funding
   function viewFunding() {
     var byFunder = {}, byType = {}, undisclosed = 0;
@@ -1123,6 +1162,7 @@
       "<div><dt>" + (p.completedDate ? "Opened" : pastDue(p) ? "Was due" : "Due") + "</dt><dd>" + esc(fmtDate(p.completedDate || p.revisedTargetDate || p.targetDate)) + "<small>" + (pastDue(p) ? "deadline passed; no new date found" : p.revisedTargetDate && p.targetDate && !p.completedDate ? "originally " + esc(fmtDate(p.targetDate)) : p.completedDate && p.targetDate ? "was due " + esc(fmtDate(p.targetDate)) : "&nbsp;") + "</small></dd></div></dl>" +
       (timeline(p) ? '<section class="panel"><h3>Timeline</h3>' + timeline(p) + "</section>" : "") +
       delayPanel(p) +
+      promisesPanel(p) +
       '<section class="panel"><h3>Who’s running it</h3><div class="people" style="margin:0">' +
       '<div class="person"><div class="role">Implementing agency</div><div class="name">' + esc(p.agency) + "</div>" + (heads.length ? heads.map(function (h) { return '<div class="detail">' + esc(h.name) + ", " + esc(h.role) + (h.confidence === "low" ? '<span class="flag">unconfirmed</span>' : "") + "</div>"; }).join("") : '<div class="detail muted">Head not on file</div>') + "</div>" +
       '<div class="person"><div class="role">Builds it</div><div class="name" style="font-weight:600">' + esc(p.contractor || "Not published") + "</div>" + projectCompanies(p).map(function (c) { return '<div class="detail"><a href="#co-' + esc(c.slug) + '">' + esc(c.name) + " · company record →</a></div>"; }).join("") + "</div></div></section>" +
@@ -2161,8 +2201,68 @@
       }).catch(function () { btn.disabled = false; btn.textContent = "Send"; showErr("Couldn’t send. Check your connection and try again."); });
     });
   }
-  var VIEWS = { feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
-  var MONEY = { contracts: "Contracts", tenders: "Tenders", funding: "Funding", audits: "Audits" };
+  // ---------------------------------------------------------------- BMC budget
+  var BUDGET = window.PUBLIC_WORKS_BUDGET || { years: [] };
+  function srcLink(s, label) { var u = s && safeUrl(s.url); return u ? '<a class="src" href="' + esc(u) + '" target="_blank" rel="noopener" data-tip="' + esc((s.title || "Source") + (s.date ? " · " + fmtDate(s.date) : "")) + '">' + (label || "source") + "</a>" : ""; }
+  function cr2(n) { return n == null ? "—" : "₹" + Number(n).toLocaleString("en-IN", { maximumFractionDigits: 2 }) + " cr"; }
+  function viewBudget() {
+    var B = BUDGET, ys = B.years || [];
+    if (!ys.length) { app.innerHTML = '<section class="lead"><h2>Budget</h2><p>No budget data.</p></section>'; return; }
+    var yr = ui.budgetYear && ys.some(function (y) { return y.year === ui.budgetYear; }) ? ui.budgetYear : ys[0].year;
+    var Y = ys.filter(function (y) { return y.year === yr; })[0];
+    var prev = ys[ys.indexOf(Y) + 1];
+    var pop = B.population && B.population.value;
+    var perHead = pop ? Math.round(Y.total * 1e7 / pop) : null;
+    var tabs = '<div class="seg" role="tablist" aria-label="Budget year">' + ys.map(function (y) { return '<button type="button" role="tab" data-byear="' + esc(y.year) + '" aria-pressed="' + (y.year === yr) + '">' + esc(y.year) + "</button>"; }).join("") + "</div>";
+    var growth = prev && !prev.restated ? Math.round(1000 * (Y.total - prev.total) / prev.total) / 10 : null;
+    var stats = [
+      ["Total budget", cr2(Y.total), growth != null ? (growth >= 0 ? "+" : "") + growth + "% on " + prev.year : "as presented " + fmtDate(Y.presentedOn)],
+      ["Capital budget", cr2(Y.capital), Math.round(100 * Y.capital / Y.total) + "% of the budget: roads, bridges, water, sewers"],
+      ["Day-to-day budget", cr2(Y.revenueExp), "salaries, upkeep, services (revenue spending)"],
+      ["Per resident", perHead ? "₹" + perHead.toLocaleString("en-IN") : "—", "budget ÷ " + (B.population ? B.population.label : "population")]
+    ];
+    var statsHtml = '<section class="stats">' + stats.map(function (c) { return '<div class="stat"><span class="label">' + esc(c[0]) + '</span><span class="value">' + c[1] + '</span><span class="sub">' + esc(c[2]) + "</span></div>"; }).join("") + "</section>";
+    // spending lines
+    var lines = (B.lines || []).filter(function (l) { return l.year === yr; });
+    var tops = lines.filter(function (l) { return !l.partOf; }).sort(function (a, b) { return b.amount - a.amount; });
+    var max = Math.max.apply(null, tops.map(function (l) { return l.amount; }).concat([1]));
+    function kindLabel(l) { return l.basis === "revised estimate" ? "revised" : l.kind === "capital" ? "capital works" : l.kind === "total" ? "whole department" : l.kind; }
+    function row(l, child) {
+      var s = (l.checked && l.checked[0]) || l.source;
+      return '<li class="bl' + (child ? " child" : "") + '"><div class="bl-top"><span class="bl-name">' + (child ? "of which " : "") + esc(l.head) + ' <span class="bl-kind">' + esc(kindLabel(l)) + '</span></span><span class="bl-val">' + cr2(l.amount) + "</span></div>" +
+        (child ? "" : '<span class="track"><span class="fill" style="width:' + Math.max(0.6, 100 * l.amount / max) + '%"></span></span>') +
+        '<div class="bl-meta">' + (l.note ? esc(l.note) + " " : "") + srcLink(s) + "</div></li>";
+    }
+    var linesHtml = tops.length ? '<ul class="blist">' + tops.map(function (l) {
+      return row(l) + lines.filter(function (c) { return c.partOf === l.id; }).map(function (c) { return row(c, true); }).join("");
+    }).join("") + "</ul>" : '<p class="muted">No department figures were found for this year.</p>';
+    // income
+    var inc = (B.income || []).filter(function (l) { return l.year === yr; });
+    var incHtml = '<dl class="facts-list">' + "<dt>Revenue income</dt><dd><b>" + cr2(Y.revenueIncome) + "</b> budgeted" + (Y.revenueIncomeRE ? "; revised to " + cr2(Y.revenueIncomeRE) : "") + "</dd>" +
+      inc.map(function (l) { var s = (l.checked && l.checked[0]) || l.source; return "<dt>" + esc(l.head) + "</dt><dd>" + cr2(l.amount) + (l.note ? ' <span class="sub">' + esc(l.note) + "</span>" : "") + " " + srcLink(s) + "</dd>"; }).join("") + "</dl>";
+    // capital spending
+    var cs = (B.capitalSpend || []);
+    var csHtml = cs.map(function (c) {
+      var pct = c.budgeted ? Math.round(10000 * c.spent / c.budgeted) / 100 : null;
+      return '<div class="cspend"><div class="bl-top"><b>' + esc(c.year) + '</b><span class="bl-val">' + cr2(c.spent) + (c.budgeted ? ' <span class="sub">of ' + cr2(c.budgeted) + (c.budgetedBasis ? " (" + esc(c.budgetedBasis) + ")" : "") + "</span>" : "") + "</span></div>" +
+        (pct != null ? '<span class="track"><span class="fill" style="width:' + Math.min(100, pct) + '%"></span></span>' : "") +
+        '<div class="bl-meta">' + (pct != null ? "<b>" + pct + "%</b> · " : "") + esc(c.basis) + (c.upTo ? ", to " + esc(fmtDate(c.upTo)) : "") + "." + (c.revised ? " Capital budget later revised to " + cr2(c.revised) + "." : "") + (c.note ? " " + esc(c.note) : "") + " " + srcLink(c.source) + "</div></div>";
+    }).join("");
+    var edu = (B.education || []).filter(function (e) { return e.year === yr; });
+    var res = Y.reserves;
+    app.innerHTML = '<section class="lead"><div class="eyebrow">Money</div><h2>Where BMC’s money goes</h2><p>The city corporation’s budget, year by year: what it plans to spend, on what, where the money comes from, and how much of the capital budget actually gets spent. Every figure links to its source; official BMC budget documents were used where available.</p></section>' +
+      '<div class="budget-head">' + tabs + '<p class="sub">' + esc(yr) + " budget presented " + esc(fmtDate(Y.presentedOn)) + " by " + esc(Y.presentedBy) + ". " + (Y.sources || []).map(function (s, i) { return srcLink(s, "source " + (i + 1)); }).join(" ") + "</p></div>" + statsHtml +
+      (Y.restated ? '<div class="notice" style="margin:0 0 16px">' + esc(Y.restated.note) + " " + srcLink(Y.restated.source) + "</div>" : "") +
+      '<section class="panel"><div class="section-head"><div><div class="eyebrow">Spending</div><h3>Biggest items in the ' + esc(yr) + ' budget</h3></div><p>Department and project figures reported for this year. They overlap and are not the whole budget, so they don’t add up to the total. “Capital works” means only the building budget of that department.</p></div>' + linesHtml + "</section>" +
+      '<div class="grid-2"><section class="panel"><div class="section-head"><div><div class="eyebrow">Income</div><h3>Where the money comes from</h3></div></div>' + incHtml + "</section>" +
+      '<section class="panel"><div class="section-head"><div><div class="eyebrow">Delivery</div><h3>How much capital budget gets spent</h3></div></div>' + csHtml + "</section></div>" +
+      '<div class="grid-2">' + (edu.length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Education</div><h3>Schools budget (separate)</h3></div></div><dl class="facts-list">' + edu.map(function (e) { return "<dt>" + esc(e.year) + "</dt><dd><b>" + cr2(e.total) + "</b> " + esc(e.basis) + " " + srcLink(e.source) + "</dd>"; }).join("") + "</dl></section>" : "") +
+      (res ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Savings</div><h3>Fixed deposits</h3></div></div><p><b>' + cr2(res.value) + "</b> as of " + esc(fmtDate(res.asOf)) + ". " + esc(res.note) + " " + srcLink(res.source) + "</p></section>" : "") + "</div>" +
+      '<p class="muted" style="font-size:var(--step--1)">Amounts in ₹ crore (1 crore = 10 million). Per-resident figure uses ' + esc(B.population ? B.population.label : "") + " " + srcLink(B.population && B.population.source) + "; the 2011 Census counted " + (B.census2011 ? B.census2011.value.toLocaleString("en-IN") : "") + ". Official documents: " + (B.officialDocs || []).map(function (d) { return srcLink(d, esc(d.title)); }).join(", ") + ".</p>";
+    app.querySelectorAll("[data-byear]").forEach(function (b) { b.addEventListener("click", function () { ui.budgetYear = b.dataset.byear; viewBudget(); app.insertAdjacentHTML("afterbegin", moneyTabs("budget")); }); });
+  }
+  var VIEWS = { budget: viewBudget, feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
+  var MONEY = { budget: "Budget", contracts: "Contracts", tenders: "Tenders", funding: "Funding", audits: "Audits" };
   function moneyTabs(active) {
     return '<nav class="subtabs" aria-label="Money">' + Object.keys(MONEY).map(function (k) { return '<a href="#' + k + '"' + (k === active ? ' aria-current="page" class="on"' : "") + ">" + MONEY[k] + (k === "tenders" ? ' <span class="count">' + OPEN_TENDERS.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
   }
