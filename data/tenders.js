@@ -3,7 +3,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "source": "BMC tender notices (portal.mcgm.gov.in); earlier entries from Mahatenders (mahatenders.gov.in)",
 "sourceUrl": "https://portal.mcgm.gov.in/irj/portal/anonymous/qletenders_new",
 "searchUrl": "https://mahatenders.gov.in/nicgep/app",
-"fetchedAt": "2026-12-10T20:37Z",
+"fetchedAt": "2026-12-11T18:11Z",
 "items": [
 {
 "id": "GEM/2026/B/8347500",
@@ -41,6 +41,19 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120296_241226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
+"lastSeen": "2026-12-11",
+"status": "Open"
+},
+{
+"id": "2026_MCGM_1359633_1",
+"title": "Appointment of agencies to facilitate Information, Education and Communication (IEC) activities for Environment and Climate Change department in BMC City Area",
+"org": "BMC",
+"dept": "Environment & Climate Change Department",
+"unit": "Environment & Climate Change Department",
+"closing": "2026-12-23",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120611_231226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-11",
 "lastSeen": "2026-12-11",
 "status": "Open"
 },
@@ -189,6 +202,46 @@ window.PUBLIC_WORKS_TENDERS = {
 "status": "Open"
 },
 {
+"id": "2026_MCGM_1361422_1",
+"title": "Comprehensive servicing and maintenance of 06 nos. of various make lifts installed at various Municipal Premises / Hospitals for period of 36 months to 39 months.Maha",
+"org": "BMC",
+"dept": "Chief Engineer (Mechanical & Electrical)",
+"unit": "Chief Engineer (Mechanical & Electrical)",
+"closing": "2026-12-17",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120507_171226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-11",
+"lastSeen": "2026-12-11",
+"status": "Open"
+},
+{
+"id": "2026_MCGM_1361435_1",
+"title": "Reconditioning and Comprehensive servicing and maintenance of 'Schindler' make 06 nos. of lifts installed at Oberoi Rehab, Bhandup (W) in 'S' ward for period of 24 months.Tender Document ID No 2026_MCGM_1361435_1",
+"org": "BMC",
+"ward": "S",
+"dept": "Chief Engineer (Mechanical & Electrical)",
+"unit": "Chief Engineer (Mechanical & Electrical)",
+"closing": "2026-12-17",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120507_1_171226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-11",
+"lastSeen": "2026-12-11",
+"status": "Open"
+},
+{
+"id": "2026_MCGM_1361428_1",
+"title": "Comprehensive servicing and maintenance of 06 nos. of various make lifts installed at various Municipal Premises / Hospitals for period of 36 months to 39 months.Tender Document ID No 2026_MCGM_1361428_1",
+"org": "BMC",
+"dept": "Chief Engineer (Mechanical & Electrical)",
+"unit": "Chief Engineer (Mechanical & Electrical)",
+"closing": "2026-12-17",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120507_2_171226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-11",
+"lastSeen": "2026-12-11",
+"status": "Open"
+},
+{
 "id": "GEM/2026/B/8306015",
 "title": "Providing Cleaning and mechanized Housekeeping Services for Smt. M.T. Agarwal Hospital, Mulund (West)",
 "org": "BMC",
@@ -198,6 +251,20 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119566_161226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
+"lastSeen": "2026-12-11",
+"status": "Open"
+},
+{
+"id": "2026_MCGM_1361003_1",
+"title": "Annual contract for the work of Non Comprehensive Maintenance of electric furnaces at Vaikunthdham Crematorium Raey Road in E-ward and Worli Electric Crematorium in G-South Ward",
+"org": "BMC",
+"ward": "E",
+"dept": "Chief Engineer (Mechanical & Electrical)",
+"unit": "Chief Engineer (Mechanical & Electrical)",
+"closing": "2026-12-16",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120549_161226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-11",
 "lastSeen": "2026-12-11",
 "status": "Open"
 },
@@ -222,6 +289,33 @@ window.PUBLIC_WORKS_TENDERS = {
 "unit": "Central Purchase Department",
 "closing": "2026-12-14",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116907_221026.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-10",
+"lastSeen": "2026-12-11",
+"status": "Open"
+},
+{
+"id": "2026_MCGM_1357222_1",
+"title": "To provide Two Year Comprehensive Servicing Maintenance of Fire Fighting Systems-Fire Sprinkler ,Fire Detection system ,Fire Hydrant system installed at Kranti Jyoti Savitribai Phule hospital,kasturba Cross road no 2 , Borivali(E)in RC ward",
+"org": "BMC",
+"ward": "R/C",
+"dept": "Chief Engineer (Mechanical & Electrical)",
+"unit": "Chief Engineer (Mechanical & Electrical)",
+"closing": "2026-12-14",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119763_021226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-10",
+"lastSeen": "2026-12-11",
+"status": "Open"
+},
+{
+"id": "2026_MCGM_1355812_1",
+"title": "To procure and provide scientific monitoring instruments/sensors required for continuous measurement of ambient air pollutants and odorous gaseous compounds as per study requirements of NEERI at Kanjur MSW Processing Facility",
+"org": "BMC",
+"dept": "Chief Engineer (SWM) Project Department",
+"unit": "Chief Engineer (SWM) Project Department",
+"closing": "2026-12-14",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119029_011226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
 "lastSeen": "2026-12-11",
@@ -939,20 +1033,6 @@ window.PUBLIC_WORKS_TENDERS = {
 "status": "Closed"
 },
 {
-"id": "2026_MCGM_1357222_1",
-"title": "To provide Two Year Comprehensive Servicing Maintenance of Fire Fighting Systems-Fire Sprinkler ,Fire Detection system ,Fire Hydrant system installed at Kranti Jyoti Savitribai Phule hospital,kasturba Cross road no 2 , Borivali(E)in RC ward",
-"org": "BMC",
-"ward": "R/C",
-"dept": "Chief Engineer (Mechanical & Electrical)",
-"unit": "Chief Engineer (Mechanical & Electrical)",
-"closing": "2026-12-02",
-"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119763_021226.pdf",
-"via": "bmc",
-"firstSeen": "2026-12-10",
-"lastSeen": "2026-12-11",
-"status": "Closed"
-},
-{
 "id": "2026_MCGM_1350330_1",
 "title": "Structural Strengthening and Repairs to Various Bridges, Flyovers, PS, VUP, and FOB along the Western Express Highway in Zone VII.",
 "ref": "2026-BR-WS-SS and Minor Repairs to Various Bridges, Flyover, PS, VUP, and FOB along WEH in Z-VII ",
@@ -1060,19 +1140,6 @@ window.PUBLIC_WORKS_TENDERS = {
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118055_161126.pdf"
-},
-{
-"id": "2026_MCGM_1355812_1",
-"title": "To procure and provide scientific monitoring instruments/sensors required for continuous measurement of ambient air pollutants and odorous gaseous compounds as per study requirements of NEERI at Kanjur MSW Processing Facility",
-"org": "BMC",
-"dept": "Chief Engineer (SWM) Project Department",
-"unit": "Chief Engineer (SWM) Project Department",
-"closing": "2026-12-01",
-"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119029_011226.pdf",
-"via": "bmc",
-"firstSeen": "2026-12-10",
-"lastSeen": "2026-12-11",
-"status": "Closed"
 },
 {
 "id": "2026_MCGM_1355738_1",
