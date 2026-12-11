@@ -45,4 +45,5 @@ jobs:
           add-paths: |
             linkedin/data/news.js
             linkedin/data/stats.js
+            linkedin/data/deep.js
           delete-branch: true
