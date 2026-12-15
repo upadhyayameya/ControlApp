@@ -69,9 +69,9 @@ CHORDS = [(57, [69, 72, 76]), (53, [65, 69, 72]), (48, [64, 67, 72]), (55, [67, 
 BEAT = 0.5; BAR = 2.0
 
 hook_slam = 0.12 + 0.3
-reveal = word_time("vbsl2", 2) - 0.05
+reveal = word_time("vbsl2", 3) - 0.05
 stamp = reveal + 0.75 + 0.22
-y2027 = word_time("metro", 10) - 0.08 + 0.25
+y2027 = word_time("metro", 13) - 0.08 + 0.25
 brk0, brk1 = L["vbsl1"]["s0"], reveal          # breakdown window
 end_hit = L["cta"]["end"] + 0.1
 

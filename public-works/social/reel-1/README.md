@@ -33,4 +33,4 @@ ffmpeg -i voice_proc.wav -i music.wav -filter_complex "[1]volume=0.34[m];[m][0]s
 ffmpeg -framerate 30 -i f/%05d.jpg -i mix.wav -c:v libx264 -crf 17 -pix_fmt yuv420p -c:a aac -b:a 256k -shortest -movflags +faststart reel.mp4
 ```
 
-"MPs" is written "em-pee" in the script so the voice says "em-pee", not "M-P-S".
+No subtitles are burned in. "MPs" is written "em-pee" in the script so the voice says "em-pee", not "M-P-S".

@@ -1,8 +1,8 @@
 [
  {
   "key": "hook",
-  "text": "Forty-four Mumbai projects are delayed, or stalled.",
-  "dur": 2.965
+  "text": "Forty-four Mumbai projects are delayed or stalled.",
+  "dur": 2.901
  },
  {
   "key": "street",
@@ -11,37 +11,37 @@
  },
  {
   "key": "count",
-  "text": "We tracked one hundred and sixty-four public works. Metros. Bridges. Roads. Hospitals.",
-  "dur": 5.611
+  "text": "We tracked one hundred and sixty-four public works: metros, bridges, roads and hospitals.",
+  "dur": 5.568
  },
  {
   "key": "vbsl1",
   "text": "The Versova\u2013Bandra Sea Link was meant to cost seven and a half thousand crore.",
-  "dur": 4.245
+  "dur": 4.267
  },
  {
   "key": "vbsl2",
-  "text": "Now? Over eighteen thousand.",
-  "dur": 1.877
+  "text": "Now, it's over eighteen thousand.",
+  "dur": 1.92
  },
  {
   "key": "metro",
-  "text": "Metro Four was due in 2021. The full line? Now, 2027.",
-  "dur": 5.803
+  "text": "Metro Four was due in 2021. The full line is now expected in 2027.",
+  "dur": 6.763
  },
  {
   "key": "who",
-  "text": "Every ward. Every corporator, MLA and em-pee. See who answers for your street.",
-  "dur": 4.971
+  "text": "Every ward, every corporator, MLA and em-pee. See who answers for your street.",
+  "dur": 4.907
  },
  {
   "key": "proof",
-  "text": "Every number is checked, and linked to its source.",
-  "dur": 2.432
+  "text": "Every number is checked and linked to its source.",
+  "dur": 2.368
  },
  {
   "key": "cta",
-  "text": "Follow Mumbai Public Works... and send this to someone stuck in Mumbai traffic.",
-  "dur": 4.715
+  "text": "Follow Mumbai Public Works, and send this to someone stuck in Mumbai traffic.",
+  "dur": 4.587
  }
 ]
