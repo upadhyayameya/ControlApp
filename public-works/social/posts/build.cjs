@@ -467,7 +467,7 @@ function areaPost({ K, slug, deva, wards, mapNote, corpWards, middle, caption })
   chk("MUM-001", "Completed|||2025-08-15|12721|14977|100"); chk("MUM-004", "Completed|2022-06||2025-10-08|23136|37276|100"); chk("CENT-25", "Completed|||2025-04|556||100");
   chk("MUM-024", "Delayed|2026|2028||2450||21.5"); chk("MUM-012", "In progress|2028-12||||8056|"); chk("CENT-26", "In progress|2029-01|||450|470|"); chk("STATE-01", "Not started|2032-08|||23487.51||");
   const A = areaPost({
-    K: "Colaba", slug: "07-your-area-colaba", deva: "कुलाबा", wards: ["A"], mapNote: "Map shows BMC's A ward, the core of the constituency.", corpWards: [222, 224, 225, 226, 227],
+    K: "Colaba", slug: "07-your-area-colaba", deva: "कोलाबा", wards: ["A"], mapNote: "Map shows BMC's A ward, the core of the constituency.", corpWards: [222, 224, 225, 226, 227],
     middle: [
       [{ t: "wlist", theme: "black", w3: true, kicker: "Colaba's landmarks", title: "Icons, on hold", items: [
         { left: "Late", c: "bad", icon: "arch", name: "Gateway of India restoration", note: "₹7 cr, begun 2023. Was due Feb 2025; no completion reported" },
