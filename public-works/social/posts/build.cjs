@@ -61,15 +61,27 @@ const T = {
     <div class="pre">Mumbai's</div><div class="yr">2026</div><div class="wr">WRAPPED</div>
     <div class="stats">${o.rows.map((r) => `<div class="st ${r[2]}"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div></div>`,
   wlist: (o) => `<div class="wl"><div class="wk">${o.kicker}</div><div class="wt">${o.title}</div><div class="rowsx">${o.items.map((i) =>
-    `<div class="rx"><div class="lft">${i.left}${i.small ? `<small>${i.small}</small>` : ""}</div><div><b>${i.name}</b><span>${i.note}</span></div><span class="ic">${ICO[i.icon]}</span></div>`).join("")}</div></div>`,
+    `<div class="rx ${o.w3 ? "w3" : ""}"><div class="lft ${i.c ? "c-" + i.c : ""}">${i.left}${i.small ? `<small>${i.small}</small>` : ""}</div><div><b>${i.name}</b><span>${i.note}</span></div><span class="ic">${ICO[i.icon]}</span></div>`).join("")}</div></div>`,
   whero: (o) => `<div class="hero"><div class="medal"><i>★</i>${o.kicker}</div><h2>${o.title}</h2><div class="big"><b>${o.big}</b><span>${o.bigLabel}</span></div>
     <div class="tl"><div class="rail"></div><div class="used" style="width:${o.usedPct}%"></div><div class="spare" style="left:${o.usedPct}%;width:${100 - o.usedPct}%"></div><div class="sp">${o.spareLabel}</div>
     ${o.nodes.map((n) => `<div class="node ${n.cls || ""}" style="left:${n.at}%"></div>${n.when ? `<div class="lab ${n.r ? "r" : ""} ${n.cls === "g" ? "g" : ""}" style="left:${n.at}%"><em>${n.when}</em><span>${n.what}</span></div>` : ""}`).join("")}</div>
     <p class="note">${o.note}</p></div>`,
   wdue: (o) => `<div class="dh"><div><div class="wk">${o.kicker}</div><div class="wt">${o.title}</div></div><div class="cal"><div class="m">DEC</div><div class="d">31</div><div class="y">2026</div></div></div>
     <div class="rowsx">${o.items.map((i) => `<div class="rx"><span class="ic">${ICO[i.icon]}</span><div><b>${i.name}</b><span>${i.note}</span></div></div>`).join("")}</div>`,
-  wcta: (o) => `<div class="wcta"><div class="cal"><div class="m">JAN</div><div class="d">1</div><div class="y">2027</div></div><div class="wt">${o.title}</div><p>${o.sub}</p>
+  wcta: (o) => `<div class="wcta">${o.noCal ? "" : `<div class="cal"><div class="m">JAN</div><div class="d">1</div><div class="y">2027</div></div>`}<div class="wt">${o.title}</div><p>${o.sub}</p>
     <div class="acts">${o.acts.map((a) => `<div class="act"><span class="ic">${a[0]}</span><span>${a[1]}</span></div>`).join("")}</div></div>`,
+  acover: (o) => `<div class="ac"><svg class="map" viewBox="0 0 ${MAP.W} ${MAP.H}" preserveAspectRatio="xMaxYMax meet">${MAP.highlight(o.ward)}</svg>
+    <div class="wk">${o.kicker}</div><div class="nm">${o.name}</div><div class="deva">${o.deva}</div><p class="lede">${o.lede}</p>
+    <div class="stats">${o.rows.map((r) => `<div class="st ${r[2]}"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div></div>`,
+  acost: (o) => `<div class="cs"><div class="wk">${o.kicker}</div><h2>${o.title}</h2>
+    <div class="money"><span class="from">₹${inr(o.from)}</span><span class="arr">→</span><span class="to">₹${inr(o.to)}</span></div><div class="unit">CRORE · ${o.unitNote}</div>
+    <div class="stamp2">${o.stamp}</div>
+    <div class="dl"><em>Deadlines missed</em>${o.missed.map((d) => `<b>${d}</b>`).join("")}</div>
+    <div class="box"><em>${o.nowLabel}</em><p>${o.now}</p></div></div>`,
+  who: (o) => `<div class="who"><div class="wk">${o.kicker}</div><div class="wt">${o.title}</div>
+    <div class="big2">${o.top.map((p) => `<div class="pc"><em>${p[0]}</em><b>${p[1]}</b><span>${p[2]}</span></div>`).join("")}</div>
+    <div class="sub2">${o.corpLabel}</div><div class="cg">${o.corps.map((c) => `<div class="cp"><i>${c.ward}</i><div><b>${c.name}</b><span>${c.area}</span></div></div>`).join("")}</div>
+    <p class="fine">${o.fine}</p></div>`,
   cta: (o) => `<div class="cta"><div class="logo"><span class="deva">मुंबई सार्वजनिक कामे</span><span class="l1">MUMBAI</span><span class="l2">PUBLIC WORKS</span></div>
     <h2>${o.title}</h2><div class="acts">${o.acts.map((a) => `<div class="act"><span class="ic">${a[0]}</span><span>${a[1]}</span></div>`).join("")}</div></div>`,
 };
@@ -100,8 +112,10 @@ const MAP = (() => {
   const lo = Math.min(...pts.map((c) => c[0])), hi = Math.max(...pts.map((c) => c[0])), la = Math.min(...pts.map((c) => c[1])), lb = Math.max(...pts.map((c) => c[1]));
   const kx = Math.cos(((la + lb) / 2) * Math.PI / 180), k = 1000 / (lb - la);
   const xy = (q) => [+(((q.lng ?? q[0]) - lo) * kx * k + 10).toFixed(1), +((lb - (q.lat ?? q[1])) * k + 10).toFixed(1)];
-  const wards = W.features.map((f) => `<path d="${f.geometry.coordinates.map((poly) => poly.map((ring) => "M" + ring.map((c) => xy(c).join(",")).join("L") + "Z").join("")).join("")}"/>`).join("");
-  return { W: Math.ceil((hi - lo) * kx * k + 20), H: 1020, xy, wards };
+  const list = W.features.map((f) => ({ ward: f.properties.ward, d: f.geometry.coordinates.map((poly) => poly.map((ring) => "M" + ring.map((c) => xy(c).join(",")).join("L") + "Z").join("")).join("") }));
+  const wards = list.map((w) => `<path d="${w.d}"/>`).join("");
+  const highlight = (code) => list.map((w) => `<path class="${w.ward === code ? "hl" : ""}" d="${w.d}"/>`).join("");
+  return { W: Math.ceil((hi - lo) * kx * k + 20), H: 1020, xy, wards, highlight };
 })();
 const ctaSlide = (title, share) => ({ t: "cta", title, acts: [[ICON.ward, "Find your ward: link in bio"], [ICON.send, share], [ICON.save, "Save this for later"], [ICON.follow, "Follow for more"]] });
 
@@ -348,6 +362,69 @@ Which one are you waiting for? 👇
 🔁 Send this to someone still waiting
 
 #mumbai #mumbai2026 #yearinreview #mumbaiinfrastructure #bmc #mmrda #mumbaimetro #mumbaimonorail #mumbaikar #civictech #opendata #mumbainews`,
+  });
+}
+
+// 6. Your area: Byculla
+{
+  const K = "Byculla", here = D.projects.filter((p) => (p.constituencies || []).includes(K));
+  const st = {}; here.forEach((p) => (st[p.status] = (st[p.status] || 0) + 1));
+  expect("Byculla project count", here.length, 17);
+  expect("Byculla statuses", JSON.stringify(st), JSON.stringify({ "In progress": 4, "Not started": 2, Delayed: 4, Completed: 5, "Partially open": 2 }));
+  const mla = D.mlas.find((m) => m.constituency === K), mp = ctx.window.PUBLIC_WORKS_MPS.mps.find((m) => m.segments.includes(K));
+  expect("Byculla MLA", `${mla.name} since ${mla.since}`, "Manoj Jamsutkar since 2024");
+  expect("Byculla MP", `${mp.name}, ${mp.constituency}`, "Arvind Sawant, Mumbai South");
+  const corps = ctx.window.PUBLIC_WORKS_CORPORATORS.corporators.filter((c) => c.ward >= 207 && c.ward <= 212);
+  expect("Byculla corporator wards are in E ward", corps.every((c) => c.adminWard === "E"), true);
+  expect("Wards 207-212 map to Byculla", [207, 208, 209, 210, 211, 212].every((w) => ctx.window.PUBLIC_WORKS_WARD_AC[w][0][0] === K), true);
+  const jj = P("STATE-08");
+  expect("JJ cost", [jj.cost.original, jj.cost.revised].join(), "407.16,778.75"); expect("JJ dates", [jj.targetDate, jj.revisedTargetDate, jj.status].join(), "2023-07,2025-03-30,Delayed");
+  expect("Reay Road", [P("BMCI-04").revisedTargetDate, P("BMCI-04").completedDate].join(), "2025-01-26,2025-05-13");
+  expect("Hancock", P("BMCI-05").status, "Partially open");
+  expect("Coming dates", ["MORE-07", "BMCS-11", "MUM-012", "STATE-01", "CENT-27"].map((id) => P(id).revisedTargetDate || P(id).targetDate).join(), "2026-12,2027,2028-12,2032-08,2047");
+  posts.push({
+    slug: "06-your-area-byculla",
+    slides: [
+      [{ t: "acover", theme: "yellow", ward: "E", kicker: "Your area", name: "Byculla", deva: "भायखळा",
+        lede: "Every public work we track that runs through your constituency, and who answers for it.",
+        rows: [[here.length, "projects", "all"], [st["Completed"], "finished", "ok"], [st["Delayed"], "delayed", "bad"], [st["In progress"] + st["Partially open"], "under way", "run"]] },
+        "Byculla Assembly constituency. Map shows BMC's E ward. Status as of our last check (Nov–Dec 2026)."],
+      [{ t: "wlist", theme: "black", w3: true, kicker: "Byculla's bridges", title: "Five bridges. Five stories.", items: [
+        { left: "Open", c: "ok", icon: "bridge", name: "Reay Road bridge", note: "Mumbai's first cable-stayed rail bridge on land. Opened May 2025, four months late" },
+        { left: "Open", c: "ok", icon: "bridge", name: "Bellasis bridge", note: "Rebuilt in about 15 months, four months early (Feb 2026)" },
+        { left: "Half", c: "wait", icon: "bridge", name: "Hancock bridge", note: "Open since 2022. Both approach roads still unfinished" },
+        { left: "Late", c: "bad", icon: "bridge", name: "Byculla bridge", note: "80% built. Missed its November 2026 date, the latest of several" },
+        { left: "Due", c: "wait", icon: "bridge", name: "Mahalaxmi bridge", note: "Due 31 Dec 2026. Railway span hadn't started by August" }] },
+        "Sources: Free Press Journal; ThePrint (PTI); Mumbai Live; Swarajya; Lokmat Times"],
+      [{ t: "acost", theme: "cream", kicker: "Health · Maharashtra govt", title: "JJ Hospital's new<br>super-speciality wing", from: jj.cost.original, to: jj.cost.revised,
+        unitNote: "ORIGINAL BUDGET → REVISED", stamp: `+${pct(jj.cost.original, jj.cost.revised)}%`, missed: [when(jj.targetDate), when(jj.revisedTargetDate)],
+        nowLabel: "October 2026", now: "Still not in use. Lifts and escalators not installed, fire-safety clearances pending, no occupation certificate. No new date." },
+        "Sources: Free Press Journal (Sep 2023, Jul 2025); Medical Dialogues citing Hindustan Times (Oct 2026)"],
+      [{ t: "wlist", theme: "black", w3: true, kicker: "What's coming", title: "On the way, eventually", items: [
+        { left: "Dec 26", c: "wait", icon: "fish", name: "Byculla Zoo tunnel aquarium", note: "50 m long, 70 marine species" },
+        { left: "2027", c: "wait", icon: "hospital", name: "Nair Hospital cancer centre", note: "Seven storeys. In its final stage in May 2026" },
+        { left: "2028", c: "wait", icon: "road", name: "Orange Gate–Marine Drive tunnel", note: "Twin road tunnel. Boring started Feb 2026" },
+        { left: "2032", c: "wait", icon: "train", name: "Metro 11, Wadala–Gateway", note: "Underground. Construction not yet started" },
+        { left: "2047", c: "mute", icon: "walk", name: "Eastern Waterfront", note: "Port plan: promenade, ferry terminal, offices" },
+        { left: "??", c: "bad", icon: "mono", name: "Monorail", note: "Shut since Sep 2025. No restart date" }] },
+        "Target dates as officially given. Sources: Free Press Journal; ThePrint; Mumbai Port Authority"],
+      [{ t: "who", theme: "cream", kicker: "Who answers for Byculla", title: "Your representatives", top: [["MLA", mla.name, `Byculla, since ${mla.since}`], ["MP", mp.name, mp.constituency]],
+        corpLabel: "BMC corporators, wards 207–212", corps: corps.map((c) => ({ ward: c.ward, name: c.name, area: c.area })),
+        fine: "Not sure of your ward? Look it up on the site: link in bio." }, "Sources: ADR/myneta (2024 Assembly and Lok Sabha results); BMC election results (Jan 2026)"],
+      [{ t: "wcta", theme: "yellow", noCal: true, title: "Live in Byculla?", sub: "Send this to your building group. Which area should we do next? Comment below.",
+        acts: [[ICON.send, "Send to your building group"], [ICON.follow, "Follow for your area"], [ICON.ward, "Find your ward: link in bio"]] }, ""],
+    ],
+    caption: `Byculla, this one's for you. 📍
+
+Five bridges. One finished early, one opened late, one is still missing its approach roads, one blew past its November deadline, and one is due in two weeks. 🌉
+
+And JJ Hospital's new wing? The budget went from ₹407 cr to ₹779 cr, and it's still not open. 🏥
+
+Swipe to see what else is coming, and who answers for it.
+
+Which area should we do next? 👇
+
+#byculla #mumbai #mumbaikar #bmc #jjhospital #bycullazoo #southmumbai #mumbaiinfrastructure #civictech`,
   });
 }
 

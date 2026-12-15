@@ -1,6 +1,6 @@
 # Instagram carousel posts
 
-Five carousels (1080×1350 slides) in the same look as the intro reel, built from the dashboard data:
+Six carousels (1080×1350 slides) in the same look as the intro reel, built from the dashboard data:
 
 | post | slides | what |
 |---|---|---|
@@ -8,6 +8,7 @@ Five carousels (1080×1350 slides) in the same look as the intro reel, built fro
 | `02-bigger-bill` | 7 | Five cost overruns, original vs current |
 | `03-where-they-stand` | 4 | All projects by status and by sector |
 | `04-spotlight-versova-bandra-sea-link` | 7 | One project in depth |
+| `06-your-area-byculla` | 6 | Your-area series: one constituency's projects and representatives |
 | `05-2026-wrapped` | 6 | The year: what opened, what missed a 2026 deadline, what's due by 31 Dec |
 
 ```bash
