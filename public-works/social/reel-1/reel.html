@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script src="geo.js"></script>
+<script src="timeline.js"></script>
+<style>
+:root{--y:#f4c300;--red:#ff4545;--ink:#0b0d11;--w:#f5f7fa;--mute:#9aa6b2}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(1200px 1400px at 50% 40%,#18202a 0%,#0b0d11 70%);font-family:Inter,sans-serif;color:var(--w)}
+.disp{font-family:"Anek Latin",sans-serif;font-stretch:75%;font-weight:800;line-height:.9;letter-spacing:-.01em}
+.abs{position:absolute}
+.scene{position:absolute;inset:0;opacity:0}
+.center{left:0;right:0;text-align:center}
+/* nameboard */
+#board{position:absolute;left:60px;right:60px;top:70px;height:132px;background:var(--y);border-radius:14px;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+#board .deva{font-family:"Anek Devanagari",sans-serif;font-weight:700;font-size:34px;line-height:1}
+#board .lat{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:66px;line-height:.95;letter-spacing:.02em}
+#prog{position:absolute;left:60px;right:60px;top:218px;height:6px;background:rgba(255,255,255,.12);border-radius:3px;overflow:hidden}
+#prog i{display:block;height:100%;width:0;background:var(--y)}
+/* captions */
+#cap{position:absolute;left:70px;right:70px;top:1660px;text-align:center;font:700 46px/1.25 Inter;min-height:120px}
+#cap span{display:inline-block;padding:0 6px;border-radius:8px;color:rgba(255,255,255,.55);transition:none}
+#cap span.on{color:#fff}
+#cap span.now{background:var(--y);color:#111}
+#map{position:absolute;left:139px;top:250px;width:801px;height:1560px;transform-origin:50% 45%}
+#map path.ward{fill:rgba(255,255,255,.035);stroke:rgba(255,255,255,.22);stroke-width:1.4}
+#map path.route{fill:none;stroke:rgba(244,195,0,.55);stroke-width:4;stroke-linecap:round}
+#map path.route.late{stroke:rgba(255,69,69,.85)}
+.kick{font:800 40px Inter;letter-spacing:.14em;color:var(--y);text-transform:uppercase}
+.src{position:absolute;left:0;right:0;top:1580px;text-align:center;font:500 28px Inter;color:var(--mute)}
+.chip{display:inline-block;margin:10px;padding:18px 34px;border:4px solid var(--y);border-radius:999px;font:800 46px Inter;letter-spacing:.06em;color:var(--y)}
+.stat{display:inline-block;width:270px;text-align:center}
+.stat b{display:block;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:250px;line-height:.9;color:var(--y)}
+.stat em{display:block;font:800 40px Inter;font-style:normal;letter-spacing:.1em;color:var(--w)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head>
+<body><div id="stage">
+  <svg id="map" viewBox="0 0 801 1560"></svg>
+
+  <!-- 1 hook -->
+  <div class="scene" id="s-hook">
+    <div class="abs center disp" id="h44" style="top:430px;font-size:640px;color:var(--red)">44</div>
+    <div class="abs center disp" id="hl1" style="top:1050px;font-size:120px">MUMBAI PROJECTS</div>
+    <div class="abs center disp" id="hl2" style="top:1170px;font-size:120px;color:var(--red)">DELAYED OR STALLED</div>
+  </div>
+
+  <!-- 2 street -->
+  <div class="scene" id="s-street">
+    <div class="abs center disp" id="st1" style="top:300px;font-size:128px">IS ONE ON</div>
+    <div class="abs center disp" id="st2" style="top:420px;font-size:170px;color:var(--y)">YOUR STREET?</div>
+  </div>
+
+  <!-- 3 count -->
+  <div class="scene" id="s-count">
+    <div class="abs center kick" style="top:420px">We tracked</div>
+    <div class="abs center disp" id="cnt" style="top:490px;font-size:560px;color:var(--y)">0</div>
+    <div class="abs center disp" style="top:1010px;font-size:110px">PUBLIC WORKS</div>
+    <div class="abs center" id="chips" style="top:1180px;padding:0 60px">
+      <span class="chip">METROS</span><span class="chip">BRIDGES</span><span class="chip">ROADS</span><span class="chip">HOSPITALS</span>
+    </div>
+  </div>
+
+  <!-- 4+5 sea link -->
+  <div class="scene" id="s-vbsl">
+    <div class="abs center kick" style="top:330px">Versova–Bandra Sea Link</div>
+    <svg class="abs" id="bridge" style="left:90px;top:400px" width="900" height="260" viewBox="0 0 900 260">
+      <g fill="none" stroke="#f4c300" stroke-width="6" stroke-linecap="round">
+        <path id="b-deck" d="M0 200 L900 200"/>
+        <path id="b-p1" d="M300 240 L300 30"/><path id="b-p2" d="M600 240 L600 30"/>
+        <path id="b-c" d="M300 40 L150 200 M300 40 L200 200 M300 40 L250 200 M300 40 L350 200 M300 40 L400 200 M300 40 L450 200 M600 40 L450 200 M600 40 L500 200 M600 40 L550 200 M600 40 L650 200 M600 40 L700 200 M600 40 L750 200"/>
+      </g>
+      <path d="M0 236 Q 56 222 112 236 T 225 236 T 337 236 T 450 236 T 562 236 T 675 236 T 787 236 T 900 236" fill="none" stroke="rgba(120,180,255,.5)" stroke-width="4" id="b-wave"/>
+    </svg>
+    <div class="abs" style="left:90px;top:720px;font:800 40px Inter;letter-spacing:.1em;color:var(--mute)" id="v-l1">MEANT TO COST</div>
+    <div class="abs disp" id="v-old" style="left:84px;top:770px;font-size:200px">₹7,502 cr</div>
+    <div class="abs" id="v-bar1" style="left:90px;top:990px;height:64px;width:0;background:var(--w);border-radius:8px"></div>
+    <div class="abs" style="left:90px;top:1110px;font:800 40px Inter;letter-spacing:.1em;color:var(--red);opacity:0" id="v-l2">NOW</div>
+    <div class="abs disp" id="v-new" style="left:84px;top:1160px;font-size:200px;color:var(--red);opacity:0">₹18,121 cr</div>
+    <div class="abs" id="v-bar2" style="left:90px;top:1380px;height:64px;width:0;background:var(--red);border-radius:8px"></div>
+    <div class="abs disp" id="v-stamp" style="left:570px;top:965px;font-size:150px;color:#111;background:var(--y);padding:14px 30px 4px;border-radius:14px;opacity:0;transform:rotate(-8deg)">+142%</div>
+    <div class="src" id="v-src" style="top:1610px">Cost: ₹7,502 cr (2017) → ₹18,120.96 cr (2024). Source: ThePrint, Feb 2026</div>
+  </div>
+
+  <!-- 6 metro -->
+  <div class="scene" id="s-metro">
+    <div class="abs center kick" style="top:380px">Metro 4 · Wadala – Thane</div>
+    <div class="abs center" style="top:500px;font:800 48px Inter;letter-spacing:.12em;color:var(--mute)">WAS DUE</div>
+    <div class="abs center disp" id="m21" style="top:560px;font-size:380px">2021</div>
+    <div class="abs" id="mstrike" style="left:250px;top:720px;height:26px;width:0;background:var(--red);border-radius:13px;transform:rotate(-6deg);transform-origin:0 50%"></div>
+    <div class="abs center" id="mnowl" style="top:960px;font:800 48px Inter;letter-spacing:.12em;color:var(--y);opacity:0">NOW EXPECTED</div>
+    <div class="abs center disp" id="m27" style="top:1020px;font-size:380px;color:var(--y);opacity:0">2027</div>
+    <div class="abs center disp" id="m6" style="top:1380px;font-size:96px;color:var(--red);opacity:0">6 YEARS LATE</div>
+    <div class="src">Original deadline July 2021; full line expected Oct 2027. Sources: Free Press Journal, Swarajya</div>
+  </div>
+
+  <!-- 7 who -->
+  <div class="scene" id="s-who">
+    <div class="abs center disp" id="w24" style="top:330px;font-size:150px">EVERY WARD</div>
+    <div class="abs center" style="top:560px">
+      <div class="stat" id="w1" style="width:400px"><b>227</b><em>CORPORATORS</em></div><div class="stat" id="w2"><b>36</b><em>MLAs</em></div><div class="stat" id="w3"><b>6</b><em>MPs</em></div>
+    </div>
+    <div class="abs center disp" id="wq1" style="top:1050px;font-size:110px">WHO ANSWERS FOR</div>
+    <div class="abs center disp" id="wq2" style="top:1160px;font-size:150px;color:var(--y)">YOUR STREET?</div>
+  </div>
+
+  <!-- 8 proof -->
+  <div class="scene" id="s-proof">
+    <svg class="abs" id="check" style="left:390px;top:330px" width="300" height="300" viewBox="0 0 300 300">
+      <circle cx="150" cy="150" r="130" fill="none" stroke="#f4c300" stroke-width="16" id="ck-c" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <path d="M85 155 L132 200 L218 105" fill="none" stroke="#f4c300" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" id="ck-p" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    </svg>
+    <div class="abs center disp" id="pr1" style="top:690px;font-size:130px">EVERY NUMBER</div>
+    <div class="abs center disp" id="pr2" style="top:810px;font-size:130px;color:var(--y)">LINKED TO ITS SOURCE</div>
+    <div class="abs center" id="cards" style="top:1010px;padding:0 50px"></div>
+  </div>
+
+  <!-- 9 cta -->
+  <div class="scene" id="s-cta">
+    <div class="abs" id="logo" style="left:140px;right:140px;top:380px;height:300px;background:var(--y);border-radius:26px;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div style="font-family:'Anek Devanagari';font-weight:800;font-size:62px;line-height:1">मुंबई सार्वजनिक कामे</div>
+      <div class="disp" style="font-size:132px;letter-spacing:.02em">MUMBAI</div>
+      <div class="disp" style="font-size:84px;letter-spacing:.04em">PUBLIC WORKS</div>
+    </div>
+    <div class="abs" id="fbtn" style="left:290px;width:500px;top:760px;height:130px;border-radius:24px;background:#0095f6;color:#fff;font:800 62px/130px Inter;text-align:center">Follow</div>
+    <div class="abs" id="tap" style="left:0;top:0;width:120px;height:120px;border-radius:50%;border:8px solid #fff;opacity:0"></div>
+    <svg class="abs" id="plane" style="left:470px;top:1000px" width="140" height="140" viewBox="0 0 24 24"><path d="M22 3 L9.5 13.5 M22 3 L15 21 L11 13 L3 10 Z" fill="none" stroke="#f4c300" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <div class="abs center disp" id="send1" style="top:1170px;font-size:96px">SEND THIS TO SOMEONE</div>
+    <div class="abs center disp" id="send2" style="top:1265px;font-size:110px;color:var(--y)">STUCK IN MUMBAI TRAFFIC</div>
+    <div class="abs center" id="bio" style="top:1440px;font:700 42px Inter;color:var(--mute)">Find your ward · link in bio</div>
+  </div>
+
+  <div id="board"><div class="deva">मुंबई सार्वजनिक कामे</div><div class="lat">MUMBAI PUBLIC WORKS</div></div>
+  <div id="prog"><i></i></div>
+  <div id="cap"></div>
+  <div id="flash"></div>
+</div>
+<script>
+const G = window.GEO, T = window.TL, L = {};
+T.lines.forEach(l => L[l.key] = l);
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = x => 1 - Math.pow(1 - x, 3);
+const eBack = x => { const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+const fmt = n => Math.round(n).toLocaleString("en-IN");
+
+// map
+const svgNS = "http://www.w3.org/2000/svg", map = $("map");
+G.wards.forEach(w => { const p = document.createElementNS(svgNS, "path"); p.setAttribute("d", w.d); p.setAttribute("class", "ward"); map.appendChild(p); });
+const wardEls = [...map.querySelectorAll("path.ward")];
+G.routes.forEach(r => { const p = document.createElementNS(svgNS, "path"); p.setAttribute("d", r.d); p.setAttribute("class", "route" + (r.late ? " late" : "")); map.appendChild(p); });
+const dots = G.pts.map((q, i) => { const c = document.createElementNS(svgNS, "circle"); c.setAttribute("cx", q.x); c.setAttribute("cy", q.y); c.setAttribute("r", q.late ? 11 : 6); c.setAttribute("fill", q.late ? "#ff4545" : "#f4c300"); c.dataset.late = q.late ? 1 : 0; c.dataset.i = i; map.appendChild(c); return c; });
+
+// source cards
+["BMC records", "ECI results", "RTI replies", "Lender reports", "Free Press Journal", "ThePrint"].forEach(s => {
+  const d = document.createElement("span"); d.className = "chip"; d.style.cssText = "border-color:#9aa6b2;color:#f5f7fa;font-size:40px;opacity:0"; d.textContent = s; $("cards").appendChild(d);
+});
+
+// captions: words timed by character share across each line
+const capWords = {};
+T.lines.forEach(l => {
+  const text = l.text.replace(/em-pee/g, "MP").replace(/\.\.\./g, "…");
+  const words = text.split(/\s+/), tot = words.reduce((s, w) => s + w.length + 1, 0);
+  let acc = 0; capWords[l.key] = words.map(w => { const a = l.start + (acc / tot) * l.dur; acc += w.length + 1; return { w, a }; });
+});
+function wordAt(key, idx) { return capWords[key][idx].a; }
+let capKey = null;
+function captions(t) {
+  const l = T.lines.find(l => t >= l.start - 0.1 && t <= l.end + 0.35);
+  const cap = $("cap");
+  if (!l) { cap.innerHTML = ""; capKey = null; return; }
+  if (capKey !== l.key) { cap.innerHTML = capWords[l.key].map(x => `<span>${x.w}</span>`).join(" "); capKey = l.key; }
+  const spans = cap.children;
+  capWords[l.key].forEach((x, i) => { spans[i].className = t >= x.a ? (i === capWords[l.key].length - 1 || t < capWords[l.key][i + 1].a ? "on now" : "on") : ""; });
+}
+
+function sceneVis(id, key, t) {
+  const l = L[key], el = $(id);
+  const inn = seg(t, l.s0, l.s0 + 0.12), out = 1 - seg(t, l.s1 - 0.1, l.s1);
+  const v = Math.min(inn, out);
+  el.style.opacity = v;
+  return t >= l.s0 && t <= l.s1;
+}
+function pop(el, t, a, d = 0.28, from = 0.4) {
+  const x = seg(t, a, a + d);
+  el.style.opacity = x > 0 ? Math.min(1, x * 3) : 0;
+  el.style.transform = `scale(${lerp(from, 1, eBack(x))})`;
+}
+function shakeAt(t, a, amp = 18) {
+  const x = seg(t, a, a + 0.35); if (x <= 0 || x >= 1) return [0, 0];
+  const k = (1 - x) * amp; return [Math.sin(t * 90) * k, Math.cos(t * 77) * k];
+}
+const impacts = [];
+function render(t) {
+  $("prog").firstChild.style.width = (100 * t / T.total) + "%";
+  let sx = 0, sy = 0, flash = 0;
+  const addShake = s => { sx += s[0]; sy += s[1]; };
+
+  // map visibility per scene
+  let mapO = 0, mapS = 1, mapY = 0;
+  const h = L.hook, st = L.street, who = L.who;
+  if (t < h.s1) { mapO = 0.22; mapS = 1.12; }
+  else if (t < st.s1) { const x = seg(t, st.s0, st.s1); mapO = 1; mapS = lerp(1.02, 0.94, eOut(x)); mapY = 160; }
+  else if (t >= who.s0 && t < who.s1) { mapO = 0.28; mapS = 1.0; }
+  map.style.opacity = mapO;
+  map.style.transform = `translateY(${mapY}px) scale(${mapS})`;
+  dots.forEach(d => {
+    const late = d.dataset.late === "1", i = +d.dataset.i;
+    let r = late ? 11 : 6, o = 1;
+    if (t < h.s1) { o = late ? (0.5 + 0.5 * Math.sin(t * 9 + i)) : 0.0; }
+    else if (t < st.s1) { const a = st.s0 + (i % 40) * 0.012; o = seg(t, a, a + 0.15); if (late) r = 11 + 5 * (0.5 + 0.5 * Math.sin(t * 8 + i)); else r = 6; }
+    else { o = 0.0; }
+    d.setAttribute("r", r.toFixed(1)); d.style.opacity = o;
+  });
+  wardEls.forEach((w, i) => {
+    if (t >= who.s0 && t < who.s1) { const a = who.start + i * 0.05; const x = seg(t, a, a + 0.25); w.style.stroke = `rgba(244,195,0,${0.25 + 0.65 * x})`; w.style.fill = `rgba(244,195,0,${0.06 * x})`; }
+    else { w.style.stroke = ""; w.style.fill = ""; }
+  });
+
+  // hook
+  if (sceneVis("s-hook", "hook", t)) {
+    const a = 0.12; const x = seg(t, a, a + 0.3);
+    $("h44").style.transform = `scale(${lerp(2.8, 1, eOut(x))})`; $("h44").style.opacity = x > 0 ? 1 : 0;
+    addShake(shakeAt(t, a + 0.3, 26)); flash = Math.max(flash, 0.35 * (1 - seg(t, a + 0.3, a + 0.55)) * (t > a + 0.3 ? 1 : 0));
+    pop($("hl1"), t, wordAt("hook", 1) - 0.05, 0.25, 0.6);
+    pop($("hl2"), t, wordAt("hook", 4) - 0.05, 0.25, 0.6);
+  }
+  // street
+  if (sceneVis("s-street", "street", t)) {
+    pop($("st1"), t, st.start - 0.05, 0.25, 0.7);
+    pop($("st2"), t, wordAt("street", 5) - 0.1, 0.3, 0.3);
+  }
+  // count
+  const c = L.count;
+  if (sceneVis("s-count", "count", t)) {
+    const x = seg(t, c.start + 0.2, c.start + 2.0);
+    $("cnt").textContent = fmt(164 * eOut(x));
+    $("cnt").style.transform = `scale(${1 + 0.06 * Math.sin(Math.PI * seg(t, c.start + 2.0, c.start + 2.3))})`;
+    const chips = $("chips").children, wi = [8, 9, 10, 11];
+    for (let i = 0; i < 4; i++) pop(chips[i], t, wordAt("count", wi[i]) - 0.08, 0.25, 0.3);
+  }
+  // sea link (two lines)
+  const v1 = L.vbsl1, v2 = L.vbsl2;
+  const vis = t >= v1.s0 && t <= v2.s1;
+  $("s-vbsl").style.opacity = vis ? Math.min(seg(t, v1.s0, v1.s0 + 0.12), 1 - seg(t, v2.s1 - 0.1, v2.s1)) : 0;
+  if (vis) {
+    const bx = seg(t, v1.s0, v1.s0 + 1.4);
+    $("b-deck").style.strokeDasharray = 900; $("b-deck").style.strokeDashoffset = 900 * (1 - eOut(bx));
+    ["b-p1", "b-p2"].forEach(id => { const e = $(id); e.style.strokeDasharray = 210; e.style.strokeDashoffset = 210 * (1 - eOut(seg(t, v1.s0 + 0.3, v1.s0 + 1.0))); });
+    $("b-c").style.opacity = seg(t, v1.s0 + 0.8, v1.s0 + 1.4);
+    $("b-wave").style.transform = `translateX(${-((t * 60) % 112)}px)`;
+    const costW = wordAt("vbsl1", 8);
+    pop($("v-l1"), t, wordAt("vbsl1", 5) - 0.1, 0.2, 0.8);
+    pop($("v-old"), t, costW - 0.05, 0.3, 0.5);
+    $("v-bar1").style.width = (372 * eOut(seg(t, costW, costW + 0.6))) + "px";
+    const nowT = v2.start;
+    pop($("v-l2"), t, nowT - 0.05, 0.2, 0.6);
+    const big = wordAt("vbsl2", 2) - 0.05;
+    const nx = seg(t, big, big + 0.7);
+    $("v-new").style.opacity = t >= big ? 1 : 0;
+    $("v-new").textContent = "₹" + fmt(lerp(7502, 18121, eOut(nx))) + " cr";
+    $("v-new").style.transform = `scale(${lerp(1.25, 1, eOut(seg(t, big, big + 0.25)))})`;
+    $("v-bar2").style.width = (900 * eOut(nx)) + "px";
+    const stampT = big + 0.75;
+    const sxp = seg(t, stampT, stampT + 0.22);
+    $("v-stamp").style.opacity = sxp > 0 ? 1 : 0;
+    $("v-stamp").style.transform = `rotate(-8deg) scale(${lerp(2.4, 1, eOut(sxp))})`;
+    if (t > stampT + 0.22) { addShake(shakeAt(t, stampT + 0.22, 22)); flash = Math.max(flash, 0.3 * (1 - seg(t, stampT + 0.22, stampT + 0.45))); }
+    $("v-src").style.opacity = seg(t, costW, costW + 0.4);
+  }
+  // metro
+  const m = L.metro;
+  if (sceneVis("s-metro", "metro", t)) {
+    pop($("m21"), t, wordAt("metro", 5) - 0.1, 0.3, 0.6);
+    const sT = wordAt("metro", 6) + 0.1;
+    $("mstrike").style.width = (600 * eOut(seg(t, sT, sT + 0.3))) + "px";
+    const nT = wordAt("metro", 10) - 0.08;
+    pop($("mnowl"), t, wordAt("metro", 9) - 0.05, 0.2, 0.8);
+    const x = seg(t, nT, nT + 0.25);
+    $("m27").style.opacity = x > 0 ? 1 : 0; $("m27").style.transform = `scale(${lerp(2.2, 1, eOut(x))})`;
+    if (t > nT + 0.25) { addShake(shakeAt(t, nT + 0.25, 20)); flash = Math.max(flash, 0.28 * (1 - seg(t, nT + 0.25, nT + 0.5))); }
+    pop($("m6"), t, nT + 0.6, 0.3, 0.4);
+  }
+  // who
+  if (sceneVis("s-who", "who", t)) {
+    pop($("w24"), t, who.start - 0.05, 0.25, 0.7);
+    pop($("w1"), t, wordAt("who", 3) - 0.1, 0.28, 0.3);
+    pop($("w2"), t, wordAt("who", 4) - 0.1, 0.28, 0.3);
+    pop($("w3"), t, wordAt("who", 6) - 0.1, 0.28, 0.3);
+    pop($("wq1"), t, wordAt("who", 8) - 0.05, 0.25, 0.7);
+    pop($("wq2"), t, wordAt("who", 11) - 0.08, 0.3, 0.3);
+  }
+  // proof
+  const p = L.proof;
+  if (sceneVis("s-proof", "proof", t)) {
+    $("ck-c").style.strokeDashoffset = 1 - eOut(seg(t, p.s0, p.s0 + 0.5));
+    $("ck-p").style.strokeDashoffset = 1 - eOut(seg(t, p.s0 + 0.35, p.s0 + 0.7));
+    pop($("pr1"), t, p.start - 0.05, 0.25, 0.7);
+    pop($("pr2"), t, wordAt("proof", 5) - 0.1, 0.28, 0.5);
+    [...$("cards").children].forEach((cd, i) => pop(cd, t, p.start + 0.5 + i * 0.18, 0.22, 0.5));
+  }
+  // cta
+  const ct = L.cta;
+  if (sceneVis("s-cta", "cta", t)) {
+    const lx = seg(t, ct.s0, ct.s0 + 0.35);
+    $("logo").style.transform = `scale(${lerp(0.6, 1, eBack(lx))})`; $("logo").style.opacity = lx > 0 ? 1 : 0;
+    pop($("fbtn"), t, ct.start + 0.15, 0.3, 0.5);
+    const tapT = wordAt("cta", 2) + 0.05;
+    const tx = seg(t, tapT, tapT + 0.45);
+    $("tap").style.left = (540 - 60) + "px"; $("tap").style.top = (825 - 60) + "px";
+    $("tap").style.opacity = tx > 0 && tx < 1 ? (1 - tx) : 0;
+    $("tap").style.transform = `scale(${lerp(0.3, 1.6, tx)})`;
+    const followed = t >= tapT + 0.12;
+    $("fbtn").textContent = followed ? "Following ✓" : "Follow";
+    $("fbtn").style.background = followed ? "#262c33" : "#0095f6";
+    const pT = wordAt("cta", 4) - 0.1;
+    const px = seg(t, pT, pT + 0.5);
+    $("plane").style.opacity = px > 0 ? 1 : 0;
+    $("plane").style.transform = `translate(${lerp(-260, 0, eOut(px))}px, ${lerp(120, 0, eOut(px))}px) rotate(${lerp(-20, 0, eOut(px))}deg)`;
+    pop($("send1"), t, wordAt("cta", 4) - 0.05, 0.25, 0.7);
+    pop($("send2"), t, wordAt("cta", 9) - 0.1, 0.3, 0.4);
+    $("bio").style.opacity = seg(t, ct.end - 0.2, ct.end + 0.3);
+  }
+
+  $("stage").style.transform = `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px)`;
+  $("flash").style.opacity = flash;
+  captions(t);
+}
+window.render = render;
+window.ready = document.fonts.ready.then(() => { render(0); return true; });
+</script></body></html>
