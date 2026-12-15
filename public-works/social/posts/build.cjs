@@ -25,9 +25,9 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 // ---------- slide templates (1080 × 1350) ----------
 const CSS = fs.readFileSync(path.join(__dirname, "slides.css"), "utf8");
-function page(body, n, total, src) {
+function page(body, n, total, src, glow) {
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${path.join(__dirname, "fonts", "fonts.css")}"><style>${CSS}</style></head>
-<body><div class="slide">
+<body><div class="slide">${glow ? `<div class="glow ${glow}"></div>` : ""}
 <header><span class="deva">मुंबई सार्वजनिक कामे</span><span class="lat">MUMBAI PUBLIC WORKS</span></header>
 ${total > 1 ? `<div class="count">${n}/${total}</div>` : ""}
 <main>${body}</main>
@@ -57,8 +57,20 @@ const T = {
     `<div class="step ${k === o.items.length - 1 ? "last" : ""}"><em>${i[0]}</em><b>₹${inr(i[1])} cr</b></div>`).join('<div class="arrow">↓</div>')}</div>${o.note ? `<p class="note">${o.note}</p>` : ""}`,
   progress: (o) => `<div class="kick">${o.kicker}</div><h2>${o.title}</h2><div class="prog">${o.items.map((i) =>
     `<div class="pr"><div class="pl"><span>${i[0]}</span><b>${i[1]}%</b></div><span class="track"><i style="width:${i[1]}%"></i></span></div>`).join("")}</div>${o.note ? `<p class="note">${o.note}</p>` : ""}`,
-  score: (o) => `<div class="cover">${o.kicker ? `<div class="kick">${o.kicker}</div>` : ""}<h1>${o.title}</h1>${o.sub ? `<p class="sub">${o.sub}</p>` : ""}<div class="score">${o.rows.map((r) => `<div class="sc ${r[2]}"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div></div>`,
-  list: (o) => `<div class="kick">${o.kicker}</div><h2>${o.title}</h2><div class="list ${o.tone}">${o.items.map((i) => `<div class="li"><em>${i[0]}</em><div><b>${i[1]}</b>${i[2] ? `<span>${i[2]}</span>` : ""}</div></div>`).join("")}</div>${o.note ? `<p class="note" style="margin-top:26px">${o.note}</p>` : ""}`,
+  wcover: (o) => `<div class="wc"><svg class="map" viewBox="0 0 ${MAP.W} ${MAP.H}" preserveAspectRatio="xMaxYMin meet">${MAP.wards}${o.dots.map((d) => { const [x, y] = MAP.xy(d[0]); return `<circle cx="${x}" cy="${y}" r="${d[1] === "ok" ? 15 : 13}" fill="${{ ok: "#3fb950", bad: "#ff4545", wait: "#f4c300" }[d[1]]}" stroke="#0b0d11" stroke-width="4"/>`; }).join("")}</svg>
+    <div class="kick">${o.kicker}</div><div class="yr">2026</div><div class="wr">WRAPPED.</div><p class="tag">${o.tag}</p>
+    <div class="stats">${o.rows.map((r) => `<div class="st ${r[2]}"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div></div>`,
+  wgrid: (o) => `<div class="wh ${o.tone}"><div class="kick">${o.kicker}</div><h2>${o.title}</h2><div class="grid">${o.items.map((i) =>
+    `<div class="card"><div class="top"><span class="chip">${i.chip}</span>${i.late ? `<div class="late"><i>${i.late}</i><em>${i.late === 1 ? "month" : "months"}<br>overdue</em></div>` : `<span class="ic">${ICO[i.icon]}</span>`}</div><b>${i.name}</b><span>${i.note}</span></div>`).join("")}</div></div>`,
+  whero: (o) => `<div class="hero"><div class="kick">${o.kicker}</div><h2>${o.title}</h2><div class="big"><b>${o.big}</b><span>${o.bigLabel}</span></div>
+    <div class="tl"><div class="rail"></div><div class="used" style="width:${o.usedPct}%"></div><div class="spare" style="left:${o.usedPct}%;width:${100 - o.usedPct}%"></div>
+    <div class="sp">${o.spareLabel}</div>
+    ${o.nodes.map((n) => `<div class="node ${n.cls || ""}" style="left:${n.at}%"></div>${n.when ? `<div class="lab ${n.at === 0 ? "first" : ""} ${n.r ? "r" : ""} ${n.cls === "g" ? "g" : ""}" style="left:${n.at}%"><em>${n.when}</em><span>${n.what}</span></div>` : ""}`).join("")}</div>
+    <p class="note">${o.note}</p></div>`,
+  wdue: (o) => `<div class="dh"><div><div class="kick">${o.kicker}</div><h2>${o.title}</h2></div><div class="cal"><div class="m">DEC</div><div class="d">31</div><div class="y">2026</div></div></div>
+    <div class="rows">${o.items.map((i) => `<div class="row"><span class="ic">${ICO[i.icon]}</span><div><b>${i.name}</b><span>${i.note}</span></div></div>`).join("")}</div>`,
+  wcta: (o) => `<div class="wcta"><div class="cal"><div class="m">JAN</div><div class="d">1</div><div class="y">2027</div></div><h2>${o.title}</h2><p>${o.sub}</p>
+    <div class="acts">${o.acts.map((a) => `<div class="act"><span class="ic">${a[0]}</span><span>${a[1]}</span></div>`).join("")}</div></div>`,
   cta: (o) => `<div class="cta"><div class="logo"><span class="deva">मुंबई सार्वजनिक कामे</span><span class="l1">MUMBAI</span><span class="l2">PUBLIC WORKS</span></div>
     <h2>${o.title}</h2><div class="acts">${o.acts.map((a) => `<div class="act"><span class="ic">${a[0]}</span><span>${a[1]}</span></div>`).join("")}</div></div>`,
 };
@@ -68,6 +80,30 @@ const ICON = {
   save: `<svg viewBox="0 0 24 24" width="54" height="54"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/></svg>`,
   ward: `<svg viewBox="0 0 24 24" width="54" height="54"><path d="M12 22s7-7 7-12a7 7 0 1 0-14 0c0 5 7 12 7 12z" fill="none" stroke="#111" stroke-width="2.2"/><circle cx="12" cy="10" r="2.5" fill="#111"/></svg>`,
 };
+
+// line icons for the wrap cards (24×24, currentColor)
+const ic = (d) => `<svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ICO = {
+  train: ic(`<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l1.5-4M15 21l-1.5-4"/><circle cx="9" cy="14" r=".8" fill="currentColor"/><circle cx="15" cy="14" r=".8" fill="currentColor"/>`),
+  bridge: ic(`<path d="M2 16h20M4 16V9M20 16V9M4 9c4 5 12 5 16 0M8 16v-3.5M12 16v-2.8M16 16v-3.5M2 20h20"/>`),
+  road: ic(`<path d="M8 3 5 21M16 3l3 18M12 4v3M12 10.5v3M12 17v3"/>`),
+  walk: ic(`<circle cx="13" cy="4" r="1.8"/><path d="m9 21 2.5-6.5L14 17v4M11.5 14.5 12.5 9l-3 1.5L8 13M12.5 9l2.5 3 3 1"/>`),
+  hospital: ic(`<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M12 8v7M8.5 11.5h7"/>`),
+  waste: ic(`<path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/>`),
+  fish: ic(`<path d="M3 12c4-6 11-6 15 0-4 6-11 6-15 0zM18 12l3-3v6z"/><circle cx="8" cy="11" r=".9" fill="currentColor"/>`),
+  mono: ic(`<path d="M3 5h18M7 5v3M17 5v3"/><rect x="4" y="8" width="16" height="9" rx="3"/><path d="M4 12h16M9 21l3-4 3 4"/>`),
+};
+
+// Mumbai ward outlines for the wrap cover
+const MAP = (() => {
+  const W = ctx.window.PUBLIC_WORKS_WARDS, pts = [];
+  W.features.forEach((f) => f.geometry.coordinates.forEach((poly) => poly.forEach((ring) => ring.forEach((c) => pts.push(c)))));
+  const lo = Math.min(...pts.map((c) => c[0])), hi = Math.max(...pts.map((c) => c[0])), la = Math.min(...pts.map((c) => c[1])), lb = Math.max(...pts.map((c) => c[1]));
+  const kx = Math.cos(((la + lb) / 2) * Math.PI / 180), k = 1000 / (lb - la);
+  const xy = (q) => [+(((q.lng ?? q[0]) - lo) * kx * k + 10).toFixed(1), +((lb - (q.lat ?? q[1])) * k + 10).toFixed(1)];
+  const wards = W.features.map((f) => `<path d="${f.geometry.coordinates.map((poly) => poly.map((ring) => "M" + ring.map((c) => xy(c).join(",")).join("L") + "Z").join("")).join("")}"/>`).join("");
+  return { W: Math.ceil((hi - lo) * kx * k + 20), H: 1020, xy, wards };
+})();
 const ctaSlide = (title, share) => ({ t: "cta", title, acts: [[ICON.ward, "Find your ward: link in bio"], [ICON.send, share], [ICON.save, "Save this for later"], [ICON.follow, "Follow for more"]] });
 
 // ---------- posts ----------
@@ -241,32 +277,42 @@ Do you live along the route? 👇
   expect("Deonar progress note", P("BMCS-15").summary.includes("93% complete"), true);
   expect("Mahalaxmi August status", /western deck was done/.test(P("BMCI-03").summary) && /165 m eastern span on railway land has not started/.test(DL["BMCI-03"].latest.what), true);
   const src = "Status as of our last check (Nov–Dec 2026). Sources for every project on the site.";
+  const missed = ["BMCS-02", "BMCS-10", "BMCS-15", "MORE-27", "STATE-02", "BMCI-08"], wire = ["MUM-008", "MUM-007", "BMCI-03", "BMCS-17", "MORE-07"];
+  const AS_OF = [2026, 12];
+  const overdue = (d) => { const [y, m] = d.split("-").map(Number); return (AS_OF[0] - y) * 12 + AS_OF[1] - m; };
+  const MISSED = {
+    "BMCS-02": { icon: "hospital", name: "Siddharth Hospital, Goregaon", note: "306 beds; rebuild began 2023" },
+    "BMCS-10": { icon: "hospital", name: "Bhandup hospital", note: "360-bed multispeciality" },
+    "BMCS-15": { icon: "waste", name: "Deonar waste-to-energy", note: "93% built; trials from Dec" },
+    "MORE-27": { icon: "walk", name: "Kurla–BKC skywalk", note: "Approved 2021, 18-month deadline" },
+    "STATE-02": { icon: "mono", name: "Monorail restart", note: "Shut since September 2025" },
+    "BMCI-08": { icon: "bridge", name: "Byculla bridge", note: "Its fifth missed deadline" },
+  };
   posts.push({
     slug: "05-2026-wrapped",
     slides: [
-      [{ t: "score", kicker: "Year in review", title: "Mumbai's 2026,<br><span class='y'>wrapped.</span>", rows: [["6", "projects opened", "ok"], ["6", "missed a 2026 deadline", "bad"], ["5", "due by 31 December", "wait"]] }, src],
-      [{ t: "list", tone: "ok", kicker: "Opened in 2026", title: "What Mumbai got this year", items: [
-        ["Jan", "Khar–Borivali 6th rail line", "Last stretch, Kandivali–Borivali, done"],
-        ["Jan", "Bandra East skywalk", "680 m, station to BKC and the highway"],
-        ["Feb", "Bellasis bridge, Tardeo", "Rebuilt in about 15 months"],
-        ["Aug", "SCLR extension, Kurla–Vakola", "Completes the 10.3 km network"],
-        ["Oct", "Sion rail overbridge", "After missing May and August"],
-        ["Oct", "Vidyavihar rail overbridge", "First planned in 1991"]] }, "Sources: Free Press Journal; Mumbai Live; Swarajya; ThePrint (PTI)"],
-      [{ t: "facts", kicker: "Project of the year", title: "Bellasis bridge: <span class='y'>early.</span>", items: [["Jun 2024", "the 1893 bridge over the Western Railway is taken down"], ["Oct 2024", "work starts"], ["Feb 2026", "open, with four months of contract time to spare"], ["Yes", "it can be done"]] }, "Source: Free Press Journal"],
-      [{ t: "list", tone: "bad", kicker: "Missed a 2026 deadline", title: "Promised this year. Not delivered.", items: [
-        ["Apr", "Siddharth Hospital, Goregaon", "306 beds. Rebuild started in 2023"],
-        ["May", "Bhandup multispeciality hospital", "360 beds"],
-        ["Jun", "Deonar waste-to-energy plant", "93% built; trial runs from December"],
-        ["Jun", "Kurla–BKC skywalk", "Approved in 2021 with an 18-month deadline"],
-        ["Sep", "Mumbai Monorail restart", "Shut since September 2025"],
-        ["Nov", "Byculla bridge", "Its fifth missed deadline"]] }, "Month = the deadline missed. Sources: Free Press Journal; Lokmat Times; Business Standard; BMC budget 2025-26"],
-      [{ t: "list", tone: "wait", kicker: "Down to the wire", title: "Due by 31 December", items: [
-        ["Metro 9", "Kashigaon to Mira-Bhayander", "First stretch opened in April"],
-        ["Metro 6", "Lokhandwala to Vikhroli", "Promised for the second half of 2026"],
-        ["Bridge", "Mahalaxmi cable-stayed bridge", "West half built; the railway span hadn't started by August"],
-        ["Waste", "Mulund dumping ground clean-up", "BMC has already asked for time to April 2027"],
-        ["Zoo", "Byculla Zoo tunnel aquarium", "50 m long, 70 marine species"]] }, "Sources: Free Press Journal; Swarajya"],
-      [ctaSlide("We'll check on 1 January. Follow to see who made it.", "Send this to someone still waiting"), ""],
+      [{ t: "wcover", glow: "mix", kicker: "Year in review", tag: "What Mumbai's public works delivered this year, and what they didn't.",
+        dots: [...["BMCI-02", "BMCI-07", "CENT-06", "MORE-26", "MUM-020", "STATE-09"].map((id) => [P(id).location, "ok"]), ...missed.map((id) => [P(id).location, "bad"]), ...wire.map((id) => [P(id).location, "wait"])],
+        rows: [["6", "projects opened", "ok"], ["6", "missed a 2026 deadline", "bad"], ["5", "due by 31 December", "wait"]] }, src],
+      [{ t: "wgrid", tone: "ok", glow: "ok", kicker: "Opened in 2026", title: "What Mumbai got this year", items: [
+        { chip: "Jan", icon: "train", name: "Khar–Borivali 6th line", note: "Last stretch, Kandivali–Borivali" },
+        { chip: "Jan", icon: "walk", name: "Bandra East skywalk", note: "680 m, station to BKC and the highway" },
+        { chip: "Feb", icon: "bridge", name: "Bellasis bridge, Tardeo", note: "Rebuilt in about 15 months" },
+        { chip: "Aug", icon: "road", name: "SCLR extension", note: "Kurla–Vakola arm completes 10.3 km" },
+        { chip: "Oct", icon: "bridge", name: "Sion rail overbridge", note: "After missing May and August" },
+        { chip: "Oct", icon: "bridge", name: "Vidyavihar overbridge", note: "First planned in 1991" }] }, "Sources: Free Press Journal; Mumbai Live; Swarajya; ThePrint (PTI)"],
+      [{ t: "whero", glow: "ok", kicker: "Project of the year", title: "Bellasis bridge, Tardeo", big: "4", bigLabel: "MONTHS<br>EARLY", usedPct: 79, spareLabel: "4 months to spare ↓",
+        nodes: [{ at: 0, when: "Oct 2024", what: "Work starts on replacing the 1893 bridge" }, { at: 79, when: "Feb 2026", what: "Open, in about 15 months", cls: "g", r: true }, { at: 100, cls: "end" }],
+        note: "The old bridge over the Western Railway came down in June 2024. Proof it can be done." }, "Source: Free Press Journal"],
+      [{ t: "wgrid", tone: "bad", glow: "bad", kicker: "Missed a 2026 deadline", title: "Promised this year. Not delivered.", items: missed.map((id) => ({ ...MISSED[id], chip: "Due " + when(P(id).revisedTargetDate || P(id).targetDate).split(" ")[0], late: overdue(P(id).revisedTargetDate || P(id).targetDate) })) },
+        "Months overdue as of 15 Dec 2026. Sources: Free Press Journal; Lokmat Times; Business Standard; BMC budget 2025-26"],
+      [{ t: "wdue", glow: "wait", kicker: "Down to the wire", title: "Due by<br>31 December", items: [
+        { icon: "train", name: "Metro 9 to Mira-Bhayander", note: "First stretch opened in April" },
+        { icon: "train", name: "Metro 6, Lokhandwala–Vikhroli", note: "Promised for the second half of 2026" },
+        { icon: "bridge", name: "Mahalaxmi cable-stayed bridge", note: "Railway span hadn't started by August" },
+        { icon: "waste", name: "Mulund dumping ground clean-up", note: "BMC has asked for time to April 2027" },
+        { icon: "fish", name: "Byculla Zoo tunnel aquarium", note: "50 m long, 70 marine species" }] }, "Sources: Free Press Journal; Swarajya"],
+      [{ t: "wcta", glow: "ok", title: "We'll check who made it.", sub: "Follow so you don't miss the 1 January update.", acts: [[ICON.follow, "Follow for the update"], [ICON.send, "Send this to someone still waiting"], [ICON.ward, "Find your ward: link in bio"]] }, ""],
     ],
     caption: `Mumbai's 2026, wrapped 🗓️
 
@@ -319,7 +365,7 @@ if (problems.length) { console.error("Data no longer matches the post text:\n  "
     const tmp = path.join(dir, "_slide.html");
     for (let i = 0; i < post.slides.length; i++) {
       const [o, src] = post.slides[i];
-      fs.writeFileSync(tmp, page(T[o.t](o), i + 1, post.slides.length, src));
+      fs.writeFileSync(tmp, page(T[o.t](o), i + 1, post.slides.length, src, o.glow));
       await pg.goto("file://" + tmp); await pg.evaluate(() => document.fonts.ready);
       const over = await pg.evaluate(() => { const m = document.querySelector("main"); return m.scrollHeight > m.clientHeight + 2; });
       if (over) console.warn(`  ! ${post.slug} slide ${i + 1}: content overflows`);
