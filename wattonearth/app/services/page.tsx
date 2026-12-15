@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Services",
   description:
-    "Remote energy audits, monitoring & verification, CBAM emissions data packs, BRSR value-chain support and CCTS readiness for Indian facilities.",
+    "Energy audits, monitoring & verification, CBAM emissions data packs, BRSR value-chain support and CCTS readiness for Indian facilities.",
   path: "/services",
 });
 

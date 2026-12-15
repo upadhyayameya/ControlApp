@@ -6,12 +6,12 @@ import type { Service } from "@/lib/types";
  */
 export const services: Service[] = [
   {
-    slug: "remote-energy-audit",
-    name: "Remote Energy Audit",
-    shortName: "Remote Energy Audit",
+    slug: "energy-audit",
+    name: "Energy Audit",
+    shortName: "Energy Audit",
     pillar: "measure",
     tagline:
-      "A fixed-price, data-led audit of your facility — delivered remotely from your bills, meter data and BMS trends, with a short site walk-through by video.",
+      "A fixed-price, data-led audit of your facility, built from your bills, meter data and BMS trends and checked against how the site actually runs.",
     whoFor: [
       "Hotels, offices, hospitals and malls with 12+ months of electricity bills",
       "Plants that want a fast view of where energy is going before a capex decision",
@@ -27,7 +27,7 @@ export const services: Service[] = [
     ],
     howItWorks: [
       "Share 12–24 months of bills, meter or BMS exports and basic facility details",
-      "We analyse the data and run a guided video walk-through with your engineer",
+      "We analyse the data and walk through the facility with your engineer",
       "You receive the report within an agreed timeline, followed by a findings call",
     ],
     priceLabel: null,

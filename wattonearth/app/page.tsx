@@ -22,7 +22,7 @@ export const metadata = pageMetadata({
 const steps = [
   {
     title: "Upload",
-    body: "Share 12 months of electricity bills, fuel records and, if you have them, meter or BMS exports. No site visit needed to start.",
+    body: "Share 12 months of electricity bills, fuel records and, if you have them, meter or BMS exports.",
   },
   {
     title: "Analyse",
@@ -119,7 +119,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="What we do"
             title={<span id="pillars-heading">Three steps from bills to verified results</span>}
-            lead="Engineering-grade analysis, delivered remotely, priced so that the savings pay for the work."
+            lead="Engineering-grade analysis, priced so that the savings pay for the work."
           />
           <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-3">
             {pillars.map((p) => (

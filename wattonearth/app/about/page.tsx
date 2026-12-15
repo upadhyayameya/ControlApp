@@ -57,10 +57,8 @@ export default function AboutPage() {
             analytics.
           </p>
           <p>
-            Watt on Earth brings that practice to Indian facilities — delivered remotely, and priced for the Indian
-            market. The work is
-            data-first: we start from what your facility already records, use video walk-throughs instead of expensive
-            site visits where we can, and focus on measures with clear paybacks.
+            Watt on Earth brings that practice to Indian facilities, priced for the Indian market. The work is
+            data-first: we start from what your facility already records and focus on measures with clear paybacks.
           </p>
           <p>
             As India&apos;s carbon market, the EU&apos;s CBAM and BRSR value-chain disclosures raise the bar on energy

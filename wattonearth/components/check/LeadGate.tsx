@@ -99,12 +99,12 @@ export function LeadGate({ input, result, isSample }: { input: CheckInput; resul
           Turn this estimate into a plan.
         </h3>
         <p className="mt-3 max-w-2xl opacity-80">
-          The Remote Energy Audit replaces screening assumptions with your actual data: end-use breakdown, a ranked list of
-          measures with ₹ savings and payback, and a Scope 1 &amp; 2 baseline — at a fixed price, without a costly site visit.
+          The Energy Audit replaces screening assumptions with your actual data: end-use breakdown, a ranked list of
+          measures with ₹ savings and payback, and a Scope 1 &amp; 2 baseline — at a fixed price.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href="/contact?service=remote-energy-audit" className="!bg-bg !text-fg hover:!opacity-90">
-            Book the Remote Energy Audit
+          <ButtonLink href="/contact?service=energy-audit" className="!bg-bg !text-fg hover:!opacity-90">
+            Book the Energy Audit
           </ButtonLink>
           <button
             type="button"

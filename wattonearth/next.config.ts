@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   turbopack: { root: path.join(__dirname) },
   outputFileTracingRoot: path.join(__dirname),
   poweredByHeader: false,
+  async redirects() {
+    return [{ source: "/services/remote-energy-audit", destination: "/services/energy-audit", permanent: true }];
+  },
 };
 
 export default nextConfig;

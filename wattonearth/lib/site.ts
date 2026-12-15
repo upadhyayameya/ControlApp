@@ -5,7 +5,7 @@ export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://wattonearth.in").replace(/\/$/, ""),
   tagline: "Measure. Reduce. Verify.",
   description:
-    "Energy and carbon advisory for Indian commercial buildings, hotels and manufacturers. Remote energy audits, monitoring & verification, and readiness for CCTS, CBAM, BRSR and ECBC.",
+    "Energy and carbon advisory for Indian commercial buildings, hotels and manufacturers. Energy audits, monitoring & verification, and readiness for CCTS, CBAM, BRSR and ECBC.",
   founder: "Ameya",
   /** PLACEHOLDER — replace with the real inbox before launch. */
   email: "hello@wattonearth.in",
