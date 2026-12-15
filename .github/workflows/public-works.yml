@@ -9,7 +9,7 @@ name: Public works data
 on:
   schedule:
     - cron: '17 2 * * *'   # tenders: 02:17 UTC = 07:47 IST, daily
-    - cron: '41 */2 * * *' # air quality: every 2 hours
+    - cron: '41 * * * *'   # air quality: hourly (GitHub runs only some scheduled runs; more tries keep it current)
     - cron: '23 21 * * 0'  # construction sites (OpenStreetMap): weekly, Sunday night
   workflow_dispatch: {}
   push:
@@ -39,7 +39,7 @@ jobs:
 
   refresh-aqi:
     # Needs a free OpenAQ key saved as the repository secret OPENAQ_API_KEY.
-    if: (github.event_name == 'schedule' && github.event.schedule == '41 */2 * * *') || github.event_name == 'workflow_dispatch'
+    if: (github.event_name == 'schedule' && github.event.schedule == '41 * * * *') || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -112,7 +112,7 @@ jobs:
   refresh-comments:
     # Approved public comments: reads the published "approved only" CSV set in data/feedback.js,
     # re-runs the abuse and contact-detail check, and commits data/comments.js. No-op until set up.
-    if: (github.event_name == 'schedule' && github.event.schedule == '41 */2 * * *') || github.event_name == 'workflow_dispatch'
+    if: (github.event_name == 'schedule' && github.event.schedule == '41 * * * *') || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

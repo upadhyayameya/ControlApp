@@ -4,8 +4,9 @@ read through the OpenAQ v3 API, written to data/aqi.js.
 
     OPENAQ_API_KEY=... python3 tools/fetch_aqi.py
 
-For each station that reported in the last 6 hours, the script averages the last 24 hours of
-PM2.5 and PM10 readings and converts them with CPCB's National AQI breakpoints. The official
+For each station that reported in the last 12 hours, the script averages the 24 hours of
+PM2.5 and PM10 readings up to its latest reading (so a delay in OpenAQ receiving the data
+does not empty the window) and converts them with CPCB's National AQI breakpoints. The official
 AQI also uses NO2, SO2, O3, CO, NH3 and Pb where measured; this is the PM-based value, which
 decides the AQI in Mumbai on most days. The page labels it accordingly.
 Standard library only.
@@ -62,26 +63,36 @@ def category(aqi):
 def main():
     now = datetime.now(timezone.utc)
     locs = get("/locations", {"bbox": ",".join(map(str, BBOX)), "limit": 200})["results"]
+    print(f"{len(locs)} locations in the Mumbai box", file=sys.stderr)
     stations = []
     for loc in locs:
         provider = (loc.get("provider") or {}).get("name") or ""
         if provider not in ("CPCB", "caaqm") or "Mumbai" not in loc["name"] or "Navi Mumbai" in loc["name"]:
             continue  # official Indian CAAQM stations inside Mumbai only (drops AirNow, Thane, Navi Mumbai)
         last = (loc.get("datetimeLast") or {}).get("utc")
-        if not last or now - datetime.fromisoformat(last.replace("Z", "+00:00")) > timedelta(hours=6):
+        last_dt = datetime.fromisoformat(last.replace("Z", "+00:00")) if last else None
+        if not last_dt or now - last_dt > timedelta(hours=12):
+            print(f"skip {loc['name']}: last reading {last}", file=sys.stderr)
             continue  # stale or retired station
+        end = min(now, last_dt + timedelta(hours=1))
         sensors = {s["parameter"]["name"]: s["id"] for s in loc.get("sensors", []) if s["parameter"]["name"] in ("pm25", "pm10")}
         if not sensors:
             continue
         means = {}
         for param, sid in sensors.items():
-            hours = get(f"/sensors/{sid}/hours", {
-                "datetime_from": (now - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "datetime_to": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "limit": 48,
-            })["results"]
+            try:
+                hours = get(f"/sensors/{sid}/hours", {
+                    "datetime_from": (end - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "datetime_to": end.strftime("%Y-%m-%dT%H:%M:%SZ"), "limit": 48,
+                })["results"]
+            except Exception as e:  # one station's failure must not lose the others
+                print(f"skip {loc['name']} {param}: {e}", file=sys.stderr)
+                continue
             vals = [h["value"] for h in hours if h.get("value") is not None and h["value"] >= 0]
             if len(vals) >= 16:  # CPCB needs at least 16 hours of data for a 24-hour value
                 means[param] = round(sum(vals) / len(vals), 1)
+            else:
+                print(f"skip {loc['name']} {param}: only {len(vals)} hourly values", file=sys.stderr)
             time.sleep(0.3)
         if not means:
             continue
