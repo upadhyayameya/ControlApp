@@ -14,6 +14,7 @@ export const site = {
     { href: "/services", label: "Services" },
     { href: "/check", label: "Energy & Carbon Check" },
     { href: "/tracker", label: "Regulation Tracker" },
+    { href: "/cdp", label: "CDP Prep" },
     { href: "/news", label: "News" },
     { href: "/about", label: "About" },
   ],
