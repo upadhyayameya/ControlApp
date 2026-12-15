@@ -2237,6 +2237,63 @@
     var v = Number(f.value).toLocaleString("en-IN", { maximumFractionDigits: 2 });
     return /₹|rs/i.test(f.unit || "") ? "₹" + v + " " + String(f.unit).replace(/₹|rs\.?/ig, "").trim() : v + " " + (f.unit || "");
   }
+  // Energy charts: specs live in data/energy.js (charts[]); every number is checked against its cited facts by tools/validate.cjs.
+  function enVal(r) { return r.sum ? r.sum.reduce(function (a, b) { return a + b; }, 0) : r.total != null ? r.total - r.minus.reduce(function (a, b) { return a + b; }, 0) : r.value; }
+  function enFmt(v, unit) {
+    if (unit === "Rs/kWh") return "₹" + v.toFixed(2);
+    if (unit === "%") return v.toLocaleString("en-IN", { maximumFractionDigits: 2 }) + "%";
+    return v.toLocaleString("en-IN", { maximumFractionDigits: 2 }) + " " + unit;
+  }
+  function enSrcs(ids) {
+    // one entry per publisher; several documents from the same publisher become numbered links
+    var seen = {}, groups = [], byPub = {};
+    ids.map(enFact).forEach(function (f) {
+      if (!f || !f.source || seen[f.source.url]) return; seen[f.source.url] = 1;
+      var pub = f.source.publisher || "source";
+      if (!byPub[pub]) { byPub[pub] = []; groups.push(pub); }
+      byPub[pub].push(f.source);
+    });
+    return groups.map(function (pub) {
+      var ss = byPub[pub];
+      return ss.length === 1 ? srcLink(ss[0], esc(pub)) : esc(pub) + " (" + ss.map(function (x, i) { return srcLink(x, String(i + 1)); }).join(", ") + ")";
+    }).join(" · ");
+  }
+  function enChart(c) {
+    var body = "";
+    if (c.kind === "columns") {
+      var vals = c.rows.map(enVal), max = Math.max.apply(null, vals), min = Math.min.apply(null, vals);
+      var top = Math.ceil(max / 1000) * 1000, ticks = [];
+      for (var t = 0; t <= top; t += 1000) ticks.push(t);
+      body = '<div class="vcols" role="list" style="--cols:' + c.rows.length + '">' +
+        '<div class="vgrid" aria-hidden="true">' + ticks.map(function (t) { return '<span style="bottom:' + (100 * t / top) + '%"><i>' + t.toLocaleString("en-IN") + "</i></span>"; }).join("") + "</div>" +
+        c.rows.map(function (r, i) {
+          var v = vals[i], lab = v === max || v === min || i === 0;
+          return '<div class="vcol' + (v === max ? " hi" : "") + '" role="listitem" data-tip="' + esc("<b>FY 20" + esc(r.label) + "</b><br>" + enFmt(v, c.unit)) + '" aria-label="FY ' + esc(r.label) + ": " + esc(enFmt(v, c.unit)) + '">' +
+            '<span class="vbar" style="height:' + (100 * v / top) + '%">' + (lab ? '<b>' + v.toLocaleString("en-IN") + "</b>" : "") + "</span><span class=\"vx\">" + esc(r.label) + "</span></div>";
+        }).join("") + "</div>";
+    } else if (c.kind === "bars") {
+      var bmax = Math.max.apply(null, c.rows.map(enVal));
+      body = '<div class="hbars" role="list">' + c.rows.map(function (r) {
+        var v = enVal(r);
+        return '<div class="hbar" role="listitem"' + (r.tip ? ' data-tip="' + esc(r.tip) + '"' : "") + '><span class="name" title="' + esc(r.label) + '">' + esc(r.label) + '</span><span class="track"><span class="fill' + (r.proj ? " proj" : "") + '" style="width:' + Math.max(0.6, 100 * v / bmax) + '%"></span></span><span class="val">' + enFmt(v, c.unit) + "</span></div>";
+      }).join("") + "</div>";
+    } else if (c.kind === "stack") {
+      var slots = {}, n = 0, legend = [];
+      var smax = Math.max.apply(null, c.bars.map(function (b) { return b.segs.reduce(function (a, s) { return a + enVal(s); }, 0); }));
+      c.bars.forEach(function (b) { b.segs.forEach(function (s) { if (!s.ink && !(s.label in slots)) { slots[s.label] = ++n; legend.push(s.label); } }); });
+      body = c.bars.map(function (b) {
+        var tot = b.segs.reduce(function (a, s) { return a + enVal(s); }, 0);
+        return '<div class="sbar"><div class="sbar-head"><span>' + esc(b.label) + '</span><span class="val">' + enFmt(Math.round(tot * 100) / 100, c.unit) + '</span></div><div class="strack" style="width:' + (100 * tot / smax) + '%">' +
+          b.segs.map(function (s) {
+            var v = enVal(s);
+            return '<span class="sseg ' + (s.ink ? "ink" : "c" + slots[s.label]) + '" style="flex:' + v + '" data-tip="' + esc("<b>" + esc(s.label) + "</b><br>" + enFmt(Math.round(v * 100) / 100, c.unit) + " (" + Math.round(100 * v / tot) + "%)" + (s.tip ? "<br>" + esc(s.tip) : "")) + '"></span>';
+          }).join("") + "</div>" +
+          (b.segs.length > 1 || !b.segs[0].ink ? '<ul class="slegend">' + b.segs.map(function (s) { var v = enVal(s); return '<li><i class="sw ' + (s.ink ? "ink" : "c" + slots[s.label]) + '"></i>' + esc(s.label) + " <b>" + enFmt(Math.round(v * 100) / 100, c.unit) + "</b></li>"; }).join("") + "</ul>" : "") + "</div>";
+      }).join("");
+    }
+    return '<figure class="en-chart"><figcaption><b>' + esc(c.title) + "</b>" + (c.sub ? "<span>" + esc(c.sub) + "</span>" : "") + "</figcaption>" + body +
+      '<p class="axis-note">' + (c.note ? esc(c.note) + " " : "") + "Source: " + enSrcs(c.facts || []) + "</p></figure>";
+  }
   function viewEnergy() {
     var E = ENERGY, facts = E.facts || [];
     if (!facts.length) { app.innerHTML = '<section class="lead"><h2>Energy</h2><p>No energy data yet.</p></section>'; return; }
@@ -2244,7 +2301,9 @@
     var secs = (E.sections || []).map(function (sec) {
       var fs = facts.filter(function (f) { return f.topic === sec.key || (sec.topics || []).indexOf(f.topic) !== -1; });
       if (!fs.length) return "";
+      var charts = (E.charts || []).filter(function (c) { return c.section === sec.key; });
       return '<section class="panel energy-sec" id="en-' + esc(sec.key) + '"><div class="section-head"><div><div class="eyebrow">' + esc(sec.eyebrow || "Energy") + "</div><h3>" + esc(sec.title) + "</h3></div>" + (sec.lede ? "<p>" + esc(sec.lede) + "</p>" : "") + "</div>" +
+        (charts.length ? '<div class="en-charts">' + charts.map(enChart).join("") + "</div>" + '<h4 class="en-sub">All figures, with sources</h4>' : "") +
         '<ul class="en-list">' + fs.map(function (f) {
           return '<li><span class="en-claim">' + esc(f.claim) + '</span><span class="en-meta">' + (f.entity ? esc(f.entity) + " · " : "") + (f.period ? esc(f.period) + " · " : "") + srcLink(f.source, esc(f.source && f.source.publisher || "source")) + "</span></li>";
         }).join("") + "</ul>" + (sec.note ? '<p class="axis-note">' + esc(sec.note) + "</p>" : "") + "</section>";
