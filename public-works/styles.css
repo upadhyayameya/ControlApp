@@ -757,3 +757,11 @@ a.src { font-size: 0.75rem; color: var(--ink-3); text-decoration: underline; tex
 .promises .pr-st { font-size: .75rem; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); }
 .promises .pr.passed .pr-st { border-color: var(--st-delayed); color: var(--st-delayed); }
 .promises .pr .sub { font-size: .82rem; margin-top: 2px; }
+
+/* v15: energy tab */
+.en-list { list-style: none; margin: 0; padding: 0; }
+.en-list li { padding: 9px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 3px; }
+.en-list li:first-child { border-top: 0; }
+.en-claim { font-size: .92rem; overflow-wrap: anywhere; }
+.en-meta { font-size: .78rem; color: var(--ink-3); overflow-wrap: anywhere; }
+.energy-sec { scroll-margin-top: 80px; }
