@@ -592,7 +592,7 @@
       '<div class="ward-layout"><section class="panel"><div class="eyebrow" style="margin-bottom:10px">Pick a ward</div><div class="ward-picker" id="picker">' +
       WARD_NAMES.map(function (x) {
         var s = wardStats(x);
-        return '<button type="button" data-ward="' + esc(x) + '" aria-pressed="' + (x === selectedWard) + '">' + wcode(x) + '<span class="wp-meta">' + plural(s.ps.length, "project") + "</span>" + '<span class="wp-meta">' + plural(s.tenders.length, "tender") + "</span></button>";
+        return '<button type="button" data-ward="' + esc(x) + '" aria-pressed="' + (x === selectedWard) + '">' + wcode(x) + '<span class="wp-meta">' + plural(s.ps.length, "project") + "</span>" + (s.tenders.length ? '<span class="wp-meta">' + plural(s.tenders.length, "open tender") + "</span>" : "") + "</button>";
       }).join("") + '</div><p class="axis-note">Newer wards K/North, K/South and P/East are shown inside K/East and P/North, the wards they were carved from.</p></section>' +
       '<section class="panel" id="ward-detail"></section></div><section class="panel" id="ward-compare"></section>';
     mountWardTable(document.getElementById("ward-compare"));
@@ -1810,12 +1810,19 @@
   }
   function wardScorecard(w) {
     var r = wardCard(w), n = WARD_NAMES.length;
-    function rank(k, desc) { var vals = WARD_NAMES.map(function (x) { return wardCard(x)[k]; }); var v = r[k]; return 1 + vals.filter(function (x) { return desc ? x > v : x < v; }).length; }
+    // Rank among wards with some; a zero gets no rank, and a shared place says so.
+    function rank(k, desc) {
+      var vals = WARD_NAMES.map(function (x) { return wardCard(x)[k]; }), v = r[k];
+      if (!v) return null;
+      var place = 1 + vals.filter(function (x) { return desc ? x > v : x < v; }).length;
+      return (vals.filter(function (x) { return x === v; }).length > 1 ? "joint #" : "#") + place + " of " + n;
+    }
+    var citywide = OPEN_TENDERS.filter(function (t) { return !tenderMapWard(t); }).length;
     return '<div class="scorecard">' +
-      '<div><span class="sc-v">' + r.projects + '</span><span class="sc-l">projects</span><span class="sc-r">#' + rank("projects", true) + " of " + n + "</span></div>" +
+      '<div><span class="sc-v">' + r.projects + '</span><span class="sc-l">projects</span><span class="sc-r">' + (rank("projects", true) || "&nbsp;") + "</span></div>" +
       '<div><span class="sc-v' + (r.late ? " alert" : "") + '">' + r.late + '</span><span class="sc-l">delayed or stalled</span><span class="sc-r">' + (r.projects ? Math.round(100 * r.late / r.projects) + "% of its projects" : "&nbsp;") + "</span></div>" +
-      '<div><span class="sc-v">' + (r.value ? crore(r.value) : "—") + '</span><span class="sc-l"><span class="term" tabindex="0" data-tip="Full cost of every project with a part in this ward, not this ward\u2019s share.">cost of projects passing through</span></span><span class="sc-r">#' + rank("value", true) + " of " + n + "</span></div>" +
-      '<div><span class="sc-v">' + r.tenders + '</span><span class="sc-l">open tenders</span><span class="sc-r">#' + rank("tenders", true) + " of " + n + "</span></div>" +
+      '<div><span class="sc-v">' + (r.value ? crore(r.value) : "—") + '</span><span class="sc-l"><span class="term" tabindex="0" data-tip="Full cost of every project with a part in this ward, not this ward\u2019s share.">cost of projects passing through</span></span><span class="sc-r">' + (rank("value", true) || "&nbsp;") + "</span></div>" +
+      '<div><span class="sc-v">' + r.tenders + '</span><span class="sc-l">open tenders tagged to this ward</span><span class="sc-r">' + (rank("tenders", true) || (citywide ? citywide + " others are citywide, with no ward" : "&nbsp;")) + "</span></div>" +
       '<div><span class="sc-v">' + r.consLive + '</span><span class="sc-l">active construction sites</span><span class="sc-r">' + r.cons + " mapped in all</span></div>" +
       '<div><span class="sc-v">' + r.cors + '</span><span class="sc-l">' + gl("Corporator", "corporators") + '</span><span class="sc-r">' + (r.vacant ? r.vacant + " seat vacant" : "all seats filled") + "</span></div>" +
       "</div>";
