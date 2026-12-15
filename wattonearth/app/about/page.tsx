@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "Watt on Earth is led by Ameya, a US-based lead energy engineer bringing audit, HVAC optimisation, BMS and energy-analytics experience to Indian facilities.",
+    "Watt on Earth is founded and led by Ameya, a lead energy engineer with experience in energy audits, HVAC optimisation, BMS and energy analytics.",
   path: "/about",
 });
 
@@ -41,22 +41,24 @@ export default function AboutPage() {
       <SectionHeading
         as="h1"
         eyebrow="About"
-        title="US engineering discipline, applied to Indian facilities."
+        title="Engineering discipline, applied to Indian facilities."
         lead="Watt on Earth exists because most Indian buildings and plants have the data to cut energy and emissions — bills, meters, BMS trends — but rarely the time or specialist eyes to use it."
       />
 
       <div className="mt-20 grid gap-16 lg:grid-cols-[1fr_1.4fr]">
         <div>
-          <h2 className="text-2xl font-semibold">Ameya, founder</h2>
-          <p className="mt-2 text-muted">Lead Energy Engineer, based in the United States</p>
+          <h2 className="text-2xl font-semibold">Ameya, founder &amp; owner</h2>
+          <p className="mt-2 text-muted">Lead Energy Engineer</p>
         </div>
         <div className="space-y-6 text-lg leading-relaxed">
           <p>
-            Ameya is a lead energy engineer in the US, working on energy audits, HVAC optimisation, building automation
-            systems, commissioning, benchmarking, utility programmes and energy data analytics.
+            Ameya founded and runs Watt on Earth. He is a lead energy engineer whose work covers energy audits, HVAC
+            optimisation, building automation systems, commissioning, benchmarking, utility programmes and energy data
+            analytics.
           </p>
           <p>
-            Watt on Earth brings that practice to India — remotely, and priced for the Indian market. The work is
+            Watt on Earth brings that practice to Indian facilities — delivered remotely, and priced for the Indian
+            market. The work is
             data-first: we start from what your facility already records, use video walk-throughs instead of expensive
             site visits where we can, and focus on measures with clear paybacks.
           </p>
