@@ -2298,23 +2298,41 @@
     var E = ENERGY, facts = E.facts || [];
     if (!facts.length) { app.innerHTML = '<section class="lead"><h2>Energy</h2><p>No energy data yet.</p></section>'; return; }
     var heads = (E.headline || []).map(function (h) { var f = enFact(h.id); return f ? '<div class="stat"><span class="label">' + esc(h.label) + '</span><span class="value">' + esc(h.display || enNum(f)) + '</span><span class="sub">' + esc(h.sub || f.period || "") + " " + srcLink(f.source) + "</span></div>" : ""; }).join("");
+    function enTabs() {
+      return (E.sections || []).filter(function (sec) { return facts.some(function (f) { return f.topic === sec.key || (sec.topics || []).indexOf(f.topic) !== -1; }); })
+        .concat((E.gaps || []).length ? [{ key: "gaps", short: "Not published" }] : [], (E.glossary || []).length ? [{ key: "terms", short: "Terms" }] : []);
+    }
+    function enCur() {
+      var ok = enTabs();
+      return ok.some(function (sec) { return sec.key === ui.energyTab; }) ? ui.energyTab : (ok[0] || {}).key;
+    }
     var secs = (E.sections || []).map(function (sec) {
       var fs = facts.filter(function (f) { return f.topic === sec.key || (sec.topics || []).indexOf(f.topic) !== -1; });
       if (!fs.length) return "";
       var charts = (E.charts || []).filter(function (c) { return c.section === sec.key; });
-      return '<section class="panel energy-sec" id="en-' + esc(sec.key) + '"><div class="section-head"><div><div class="eyebrow">' + esc(sec.eyebrow || "Energy") + "</div><h3>" + esc(sec.title) + "</h3></div>" + (sec.lede ? "<p>" + esc(sec.lede) + "</p>" : "") + "</div>" +
+      return '<section class="panel energy-sec" role="tabpanel" aria-labelledby="en-tab-' + esc(sec.key) + '" id="en-' + esc(sec.key) + '"' + (sec.key === enCur() ? "" : " hidden") + '><div class="section-head"><div><div class="eyebrow">' + esc(sec.eyebrow || "Energy") + "</div><h3>" + esc(sec.title) + "</h3></div>" + (sec.lede ? "<p>" + esc(sec.lede) + "</p>" : "") + "</div>" +
         (charts.length ? '<div class="en-charts">' + charts.map(enChart).join("") + "</div>" + '<h4 class="en-sub">All figures, with sources</h4>' : "") +
         '<ul class="en-list">' + fs.map(function (f) {
           return '<li><span class="en-claim">' + esc(f.claim) + '</span><span class="en-meta">' + (f.entity ? esc(f.entity) + " · " : "") + (f.period ? esc(f.period) + " · " : "") + srcLink(f.source, esc(f.source && f.source.publisher || "source")) + "</span></li>";
         }).join("") + "</ul>" + (sec.note ? '<p class="axis-note">' + esc(sec.note) + "</p>" : "") + "</section>";
     }).join("");
-    var jump = '<nav class="subtabs" aria-label="Energy sections">' + (E.sections || []).filter(function (sec) { return facts.some(function (f) { return f.topic === sec.key || (sec.topics || []).indexOf(f.topic) !== -1; }); }).map(function (sec) { return '<a href="#energy" data-enjump="' + esc(sec.key) + '">' + esc(sec.short || sec.title) + "</a>"; }).join("") + "</nav>";
+    var shown = enTabs();
+    var cur = enCur();
+    var jump = '<nav class="subtabs en-tabs" role="tablist" aria-label="Energy sections">' + shown.map(function (sec) { var on = sec.key === cur; return '<a href="#energy" role="tab" id="en-tab-' + esc(sec.key) + '" aria-controls="en-' + esc(sec.key) + '" aria-selected="' + on + '"' + (on ? ' class="on"' : "") + ' data-enjump="' + esc(sec.key) + '">' + esc(sec.short || sec.title) + "</a>"; }).join("") + "</nav>";
     app.innerHTML = '<section class="lead"><div class="eyebrow">Energy</div><h2>' + esc(E.title || "Where Mumbai’s electricity comes from") + "</h2><p>" + esc(E.intro || "") + "</p></section>" +
       (heads ? '<section class="stats">' + heads + "</section>" : "") + jump + secs +
-      ((E.gaps || []).length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Not published</div><h3>What we could not find</h3></div><p>Left out rather than estimated.</p></div><ul class="en-list">' + E.gaps.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></section>" : "") +
+      ((E.gaps || []).length ? '<section class="panel energy-sec" role="tabpanel" aria-labelledby="en-tab-gaps" id="en-gaps"' + (enCur() === "gaps" ? "" : " hidden") + '><div class="section-head"><div><div class="eyebrow">Not published</div><h3>What we could not find</h3></div><p>Left out rather than estimated.</p></div><ul class="en-list">' + E.gaps.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></section>" : "") +
       '<p class="axis-note">Every figure was researched and then re-checked against its source by a second reviewer' + (E.verified ? " (" + esc(fmtDate(E.verified)) + ")" : "") + ". MU = million units (kWh); MW = megawatts. Figures a company filed with the regulator are labelled as the company’s own.</p>" +
-      ((E.glossary || []).length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Key</div><h3>Terms used above</h3></div></div><dl class="facts-list">' + E.glossary.map(function (g) { return "<dt>" + esc(g[0]) + "</dt><dd>" + esc(g[1]) + "</dd>"; }).join("") + "</dl></section>" : "");
-    app.querySelectorAll("[data-enjump]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); var t = document.getElementById("en-" + a.dataset.enjump); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }); });
+      ((E.glossary || []).length ? '<section class="panel energy-sec" role="tabpanel" aria-labelledby="en-tab-terms" id="en-terms"' + (enCur() === "terms" ? "" : " hidden") + '><div class="section-head"><div><div class="eyebrow">Key</div><h3>Terms used above</h3></div></div><dl class="facts-list">' + E.glossary.map(function (g) { return "<dt>" + esc(g[0]) + "</dt><dd>" + esc(g[1]) + "</dd>"; }).join("") + "</dl></section>" : "");
+    // Tabs switch the section in place, without scrolling the page.
+    app.querySelectorAll("[data-enjump]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        ui.energyTab = a.dataset.enjump;
+        app.querySelectorAll("[data-enjump]").forEach(function (b) { var on = b === a; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+        app.querySelectorAll(".energy-sec").forEach(function (sec) { sec.hidden = sec.id !== "en-" + a.dataset.enjump; });
+      });
+    });
   }
   // ---------------------------------------------------------------- BMC budget
   var BUDGET = window.PUBLIC_WORKS_BUDGET || { years: [] };
@@ -2766,13 +2784,13 @@
     document.documentElement.style.setProperty("--fold-h", Math.round(vh * 0.9) + "px");
     var panels = topPanels();
     panels.forEach(function (el) {
-      if (!el.dataset.foldChecked && el.id !== "explorer" && el.offsetHeight > vh * 1.5) { el.classList.add("fold"); }
+      if (!el.dataset.foldChecked && el.id !== "explorer" && !el.classList.contains("energy-sec") && el.offsetHeight > vh * 1.5) { el.classList.add("fold"); }
       if (el.offsetHeight) el.dataset.foldChecked = "1";
       if (el.classList.contains("fold") && !el.querySelector(":scope > .fold-btn")) {
         el.insertAdjacentHTML("beforeend", '<button type="button" class="btn fold-btn" aria-expanded="' + el.classList.contains("open") + '">' + (el.classList.contains("open") ? "Show less" : "Show the whole section") + "</button>");
       }
     });
-    var labelled = panels.filter(function (el) { return panelLabel(el); });
+    var labelled = app.querySelector(".en-tabs") ? [] : panels.filter(function (el) { return panelLabel(el); });
     var bar = app.querySelector(":scope > .jumpbar");
     if (labelled.length < 3) { if (bar) bar.remove(); jumpPanels = []; return; }
     if (bar && bar.dataset.n === String(labelled.length)) return;
