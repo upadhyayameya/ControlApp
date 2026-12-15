@@ -1986,6 +1986,24 @@
       (w ? "" : "</section>");
   }
 
+  // Complaints by type (Praja, from BMC records): what people complain about and what takes longest.
+  function complaintTypes() {
+    var T = CMP && CMP.city.topIssues || [], B = CMP && CMP.byType;
+    if (!T.length) return "";
+    function sh(n) { return n.replace("Solid Waste Management (SWM)", "Garbage and cleaning (solid waste)").replace("Medical Officer Health (MOH)", "Health officer (MOH)").replace("Miscellaneous issues in Civic", "Other civic issues").replace("MCGM Related", "BMC-related (general)"); }
+    var slow = T.slice().sort(function (a, b) { return b.avgDays - a.avgDays; });
+    var table = '<h4 style="margin:18px 0 8px">What people complain about most, ' + (B ? B.year : "2025") + '</h4><div class="table-scroll"><table class="data"><thead><tr><th>Type</th><th class="num">Complaints</th><th class="num">Closed</th><th class="num">Avg days to close</th><th class="num">2023</th></tr></thead><tbody>' +
+      T.map(function (t) { return "<tr><td>" + esc(sh(t.category)) + '</td><td class="num">' + fmtN(t.received) + '</td><td class="num">' + (t.resolvedPct != null ? t.resolvedPct + "%" : "—") + '</td><td class="num">' + (t.avgDays != null ? t.avgDays : "—") + '</td><td class="num sub">' + (t.avgDays2023 != null ? t.avgDays2023 + " days" : "—") + "</td></tr>"; }).join("") + "</tbody></table></div>";
+    var bars = '<h4 style="margin:18px 0 8px">What takes longest to close</h4>' + hbars(slow.map(function (t) { return { label: sh(t.category), value: t.avgDays, display: t.avgDays + " days", color: t.avgDays > CMP.city.avgDays ? "var(--st-delayed)" : "var(--accent)", tip: "<b>" + esc(sh(t.category)) + "</b><br>" + fmtN(t.received) + " complaints · " + t.avgDays + " days on average" + (t.avgDays2023 != null ? " (" + t.avgDays2023 + " in 2023)" : "") }; }), { note: "Average days from complaint to closure. Orange: slower than the city average of " + CMP.city.avgDays + " days." });
+    function subT(title, rows, days) {
+      if (!rows || !rows.length) return "";
+      return '<div><h4 style="margin:14px 0 6px">' + esc(title) + '</h4><div class="table-scroll"><table class="data"><thead><tr><th>Complaint</th><th class="num">Number</th>' + (days ? '<th class="num">Avg days</th><th class="num">Charter</th>' : "") + "</tr></thead><tbody>" +
+        rows.map(function (r) { return "<tr><td>" + esc(r.subtype) + '</td><td class="num">' + fmtN(r.received) + "</td>" + (days ? '<td class="num">' + (r.avgDays != null ? r.avgDays : "—") + '</td><td class="num">' + (r.charterDays != null ? r.charterDays + " d" : "—") + "</td>" : "") + "</tr>"; }).join("") + "</tbody></table></div></div>";
+    }
+    var subs = B ? '<h4 style="margin:22px 0 4px">Inside the biggest complaint types</h4><p class="sub" style="margin:0">Praja breaks down only these three. “Charter” is the time limit BMC sets itself in its Citizens’ Charter.</p><div class="grid-2">' + subT("Garbage and cleaning", B.swm, true) + subT("Drainage", B.drainage, true) + "</div>" + subT("Pollution", B.pollution, false) +
+      '<p class="axis-note">' + esc(B.note) + " " + srcA(B.source) + "</p>" : "";
+    return table + bars + subs;
+  }
   function viewServices() {
     var parts = [];
     if (CMP) {
@@ -1993,8 +2011,8 @@
       var tr = CMP.city.receivedTrend || {};
       parts.push('<section class="panel"><div class="section-head"><div><div class="eyebrow">Complaints · ' + esc(CMP.periodLabel || "2025") + '</div><h3>How quickly each ward closes residents’ complaints</h3></div><p>Average days from complaint to closure, slowest first. City average ' + esc(CMP.city.avgDays) + " days; " + esc(CMP.city.resolvedPct) + "% of " + fmtN(CMP.city.received) + ' complaints closed. Tap a ward to open it.</p></div>' +
         hbars(ws.map(function (w) { var c = CMP.wards[w]; return { label: wardTitle(w), value: c.avgDays, display: c.avgDays + " days", color: c.avgDays > CMP.city.avgDays ? "var(--st-delayed)" : "var(--accent)", attrs: ' data-ward-go="' + esc(w) + '"', tip: "<b>" + esc(wardTitle(w)) + "</b><br>" + fmtN(c.received) + " complaints · " + c.resolvedPct + "% closed" }; }), { note: "Orange: slower than the city average. " + srcA(CMP.source, "Praja Foundation, from BMC’s complaint system") + (CMP.note ? " · " + esc(CMP.note) : "") }) +
-        (Object.keys(tr).length ? '<h4 style="margin:18px 0 8px">Complaints filed each year, whole city</h4>' + hbars(Object.keys(tr).sort().map(function (y) { return { label: y, value: tr[y], display: fmtN(tr[y]) }; })) : "") +
-        ((CMP.city.topIssues || []).length ? '<h4 style="margin:18px 0 8px">What people complain about most</h4><div class="table-scroll"><table class="data"><thead><tr><th>Category</th><th class="num">Received</th><th class="num">Closed</th><th class="num">Avg days</th></tr></thead><tbody>' + CMP.city.topIssues.map(function (t) { return "<tr><td>" + esc(t.category) + '</td><td class="num">' + fmtN(t.received) + '</td><td class="num">' + (t.resolvedPct != null ? t.resolvedPct + "%" : fmtN(t.closed)) + '</td><td class="num">' + (t.avgDays != null ? t.avgDays : "—") + "</td></tr>"; }).join("") + "</tbody></table></div>" : "") +
+        (Object.keys(tr).length ? '<h4 style="margin:18px 0 8px">Complaints filed each year, whole city</h4>' + hbars(Object.keys(tr).filter(function (y) { return /^\d{4}$/.test(y); }).sort().map(function (y) { return { label: y, value: tr[y], display: fmtN(tr[y]) }; })) : "") +
+        complaintTypes() +
         "</section>");
     }
     if (FLOOD) {
