@@ -314,10 +314,10 @@ export function CheckReportDocument({
         )}
 
         <View style={{ marginTop: 16, backgroundColor: C.subtle, borderRadius: 6, padding: 14 }} wrap={false}>
-          <Text style={{ fontSize: 12, fontWeight: 600, lineHeight: 1.3 }}>Next step: a Remote Energy Audit</Text>
+          <Text style={{ fontSize: 12, fontWeight: 600, lineHeight: 1.3 }}>Next step: an Energy Audit</Text>
           <Text style={{ ...s.muted, marginTop: 4 }}>
             Replace screening assumptions with your actual data — end-use breakdown, measures ranked by ₹ savings and payback, and a
-            Scope 1 &amp; 2 baseline. Fixed price, delivered remotely. Book at {site.url}/contact or write to {site.email}.
+            Scope 1 &amp; 2 baseline. Fixed price. Book at {site.url}/contact or write to {site.email}.
           </Text>
         </View>
         {/* Assumptions */}

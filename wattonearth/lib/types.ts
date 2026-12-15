@@ -158,7 +158,7 @@ export interface CheckResult {
 /* Leads                                                               */
 /* ------------------------------------------------------------------ */
 
-export type LeadSource = "contact" | "check" | "newsletter";
+export type LeadSource = "contact" | "check" | "newsletter" | "portal";
 
 export interface Lead {
   source: LeadSource;
@@ -236,11 +236,40 @@ export interface RegulationMilestone {
 /* Services                                                            */
 /* ------------------------------------------------------------------ */
 
+export type ServicePillar = "measure" | "reduce" | "verify" | "comply";
+
+/** Icon names drawn by components/ui/Icon.tsx. */
+export type IconName =
+  | "audit"
+  | "bill"
+  | "hvac"
+  | "bms"
+  | "solar"
+  | "co2"
+  | "chart"
+  | "portal"
+  | "shield"
+  | "globe"
+  | "factory"
+  | "building"
+  | "hotel"
+  | "hospital"
+  | "mall"
+  | "export"
+  | "person"
+  | "check"
+  | "bolt"
+  | "leaf"
+  | "spark";
+
 export interface Service {
   slug: string;
   name: string;
   shortName: string;
-  pillar: "measure" | "reduce" | "verify";
+  pillar: ServicePillar;
+  icon: IconName;
+  /** One-line outcome for cards, e.g. "Find the measures that pay back". */
+  outcome: string;
   tagline: string;
   whoFor: string[];
   deliverables: string[];

@@ -2,13 +2,12 @@
 
 The public site for **wattonearth.in**: an India-focused energy and carbon advisory. Stage 1 generates leads and shows credibility:
 
-- **Home, Services (5), About, Contact, Privacy** with the Watt on Earth logo (traced from the supplied artwork), dark/light theme and a CCTS countdown driven by the tracker data.
+- **Home, Services (13, in four groups: Measure, Reduce, Verify, Comply), the Energy & Carbon Portal page (`/portal`, early-access sign-up), About, Contact, Privacy** with the Watt on Earth logo (traced from the supplied artwork), dark/light theme and a CCTS countdown driven by the tracker data.
 - **Energy & Carbon Check** (`/check`): a free tool that runs entirely in the browser. It gives EPI or SEC against a benchmark band, flags unusual months, estimates a savings range in ₹, calculates Scope 1 & 2 emissions, and shows which of CCTS, CBAM, BRSR and ECBC are likely to apply. The branded PDF report unlocks after a lead form submitted to Formspree.
 - **News** (`/news`): MDX posts with tag and sector filters in the URL, search, pagination, highlighted weekly roundups, RSS, Open Graph images and JSON-LD.
 - **Regulation Tracker** (`/tracker`): timeline and table views of CCTS/CBAM/BRSR/ECBC milestones, each linked to its official source.
 - **Weekly news drafting**: a GitHub Action fetches RSS feeds, drafts summaries with Claude and opens a PR. Every post it creates is a draft.
 
-- **CEM Exam Prep** (`/cem`): free prep for the AEE Certified Energy Manager exam. It has study notes for the 14 Body of Knowledge sections, a question bank with explanations, timed mock exams weighted by the official section percentages, worked problems and a printable formula sheet. Progress is saved in the browser's localStorage, with no account. See [CEM exam prep](#cem-exam-prep).
 
 > ⚠️ **Placeholders.** The Check's emission factors and building benchmarks were verified on 2026-11-18 (see below). Regulatory dates, news feeds, contact details and the three savings-method values are still placeholders. See [Placeholders to replace before launch](#placeholders-to-replace-before-launch). `npm run assumptions` prints the current list, and a banner appears on every page during development until the list is empty.
 
@@ -78,21 +77,6 @@ tests/                unit tests + RSS fixture
 ```
 
 Colours are CSS variables in `app/globals.css` (`:root` for light, `.dark` for dark), mapped to Tailwind names (`bg-bg`, `text-fg`, `text-muted`, `bg-accent` and so on). Change the palette there only. The good/typical/poor status colours were checked for colour-vision separation and contrast, and are always shown with a text label.
-
-## CEM exam prep
-
-Content lives in `data/cem/`. The pages are under `app/cem/` and the components under `components/cem/`. The quiz and progress logic is in `lib/cem/` and is tested in `tests/cem.test.ts`.
-
-| File | What it holds |
-|---|---|
-| `data/cem/exam.ts` | Exam facts and their source (AEE CEM Candidate Handbook v2.15). Re-check them when AEE publishes a new handbook |
-| `data/cem/domains.ts` | The 14 sections with their published weights, key points and formulas |
-| `data/cem/questions.ts` | Multiple-choice bank. **Ids are permanent**, because learner progress is keyed on them, so never reuse one |
-| `data/cem/numericals.ts` | Worked problems with step-by-step solutions |
-
-To add a question, append `{ id, domain, q, options: [4], answer: 0–3, explanation }` to `questions.ts`. Write the correct option anywhere, because option order is shuffled at display time. `npm test` checks every entry's structure and spot-checks the arithmetic behind the explanations. Mock exams draw questions per section in proportion to the midpoint of each published weight range, capped by how many questions each section has.
-
-All questions are original practice material, not AEE items. CEM® is a registered mark of AEE, and the hub page says Watt on Earth is not affiliated with AEE.
 
 ## How to add a news post
 
@@ -241,7 +225,7 @@ The home countdown stays in its "being confirmed" state until at least one CCTS 
 | Where | What |
 |---|---|
 | `lib/site.ts` → `email` | `hello@wattonearth.in` is a placeholder inbox |
-| `data/services.ts` → `priceLabel` (all 5 services) | `null`, so pages show "Fixed fee, confirmed in writing before we start" or similar. Set real prices, for example "From ₹1.5 lakh", when ready |
+| `data/services.ts` → `priceLabel` (all 13 services) | `null`, so pages show "Fixed fee, confirmed in writing before we start" or similar. Set real prices, for example "From ₹1.5 lakh", when ready |
 | `app/about/page.tsx` | Founder bio uses only the facts in the brief. Add surname, photo, credentials or LinkedIn if you want them |
 | `app/privacy/page.tsx` | Plain-language notice. Have it reviewed against the DPDP Act 2023 before launch |
 | `lib/check/exposure.ts` | Screening wording for CCTS/CBAM/BRSR/ECBC relevance. Review it against the notified sector lists and thresholds |
