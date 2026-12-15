@@ -132,7 +132,6 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
 
   <div id="board"><div class="deva">मुंबई सार्वजनिक कामे</div><div class="lat">MUMBAI PUBLIC WORKS</div></div>
   <div id="prog"><i></i></div>
-  <div id="cap"></div>
   <div id="flash"></div>
 </div>
 <script>
@@ -238,7 +237,7 @@ function render(t) {
     const x = seg(t, c.start + 0.2, c.start + 2.0);
     $("cnt").textContent = fmt(164 * eOut(x));
     $("cnt").style.transform = `scale(${1 + 0.06 * Math.sin(Math.PI * seg(t, c.start + 2.0, c.start + 2.3))})`;
-    const chips = $("chips").children, wi = [8, 9, 10, 11];
+    const chips = $("chips").children, wi = [8, 9, 10, 12];
     for (let i = 0; i < 4; i++) pop(chips[i], t, wordAt("count", wi[i]) - 0.08, 0.25, 0.3);
   }
   // sea link (two lines)
@@ -257,7 +256,7 @@ function render(t) {
     $("v-bar1").style.width = (372 * eOut(seg(t, costW, costW + 0.6))) + "px";
     const nowT = v2.start;
     pop($("v-l2"), t, nowT - 0.05, 0.2, 0.6);
-    const big = wordAt("vbsl2", 2) - 0.05;
+    const big = wordAt("vbsl2", 3) - 0.05;
     const nx = seg(t, big, big + 0.7);
     $("v-new").style.opacity = t >= big ? 1 : 0;
     $("v-new").textContent = "₹" + fmt(lerp(7502, 18121, eOut(nx))) + " cr";
@@ -276,8 +275,8 @@ function render(t) {
     pop($("m21"), t, wordAt("metro", 5) - 0.1, 0.3, 0.6);
     const sT = wordAt("metro", 6) + 0.1;
     $("mstrike").style.width = (600 * eOut(seg(t, sT, sT + 0.3))) + "px";
-    const nT = wordAt("metro", 10) - 0.08;
-    pop($("mnowl"), t, wordAt("metro", 9) - 0.05, 0.2, 0.8);
+    const nT = wordAt("metro", 13) - 0.08;
+    pop($("mnowl"), t, wordAt("metro", 10) - 0.05, 0.2, 0.8);
     const x = seg(t, nT, nT + 0.25);
     $("m27").style.opacity = x > 0 ? 1 : 0; $("m27").style.transform = `scale(${lerp(2.2, 1, eOut(x))})`;
     if (t > nT + 0.25) { addShake(shakeAt(t, nT + 0.25, 20)); flash = Math.max(flash, 0.28 * (1 - seg(t, nT + 0.25, nT + 0.5))); }
@@ -326,7 +325,6 @@ function render(t) {
 
   $("stage").style.transform = `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px)`;
   $("flash").style.opacity = flash;
-  captions(t);
 }
 window.render = render;
 window.ready = document.fonts.ready.then(() => { render(0); return true; });
