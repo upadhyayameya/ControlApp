@@ -261,6 +261,7 @@
 
   // ---------------------------------------------------------------- icons (stroke icons, 20px box)
   var IC = {
+    bolt: '<path d="M11 2L4 11h5l-1 7 7-9h-5z"/>',
     pin: '<path d="M10 18s6-5.3 6-10a6 6 0 1 0-12 0c0 4.7 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/>',
     crane: '<path d="M4 18V3h1.5M4 3l12 3M5.5 3L4 6M12 6v4M10.5 10h3v3h-3zM2 18h8"/>',
     people: '<circle cx="7" cy="7" r="2.6"/><path d="M2.5 16c.6-2.7 2.3-4 4.5-4s3.9 1.3 4.5 4"/><circle cx="14" cy="8" r="2.1"/><path d="M12.6 12.3c.4-.2.9-.3 1.4-.3 1.8 0 3.2 1.1 3.6 3.4"/>',
@@ -303,6 +304,7 @@
       ["#latest", "clock", "Latest", "Everything reported recently: project milestones, representatives, schemes, contractors.", feedItems().filter(function (x) { return String(x.date) >= new Date(TODAY - 30 * 864e5).toISOString().slice(0, 10); }).length + " updates in the last 30 days"],
       ["#pulse", "people", "City pulse", "How many people live where, how the city moves, vehicles, voting and how Mumbai rates.", "Population, transport, voting"],
       ["#next", "scheme", "What next", "Projects and reforms official plans, auditors and courts say Mumbai should take on, and where each stands.", "Recommended, with steps"],
+      ["#energy", "bolt", "Energy", "How much electricity Mumbai uses, who supplies and buys it, where it comes from, and the plans.", "Sourced from regulator orders"],
       ["#services", "ward", "City services", "Complaints and how fast each ward closes them, flooding spots, pumping stations and more.", "By ward, with sources"],
       ["#compare", "compare", "Compare", "Two wards or two MLAs side by side, and a table ranking all 24 wards.", "Wards and MLAs"],
     ];
@@ -1676,7 +1678,7 @@
   function noticeText() {
     var last = maxDate(PROJECTS.map(function (p) { return maxDate([p.recheckedAt, p.lastVerified]); }));
     var stale = datasets().filter(function (d) { return d.stale; });
-    return (navigator.onLine === false ? "<b>You are offline: this is the copy saved on your device, and may be out of date.</b> " : "") + "Projects last re-checked against their sources on <b>" + esc(fmtDate(String(last).slice(0, 10))) + "</b>. Air quality updates every 2 hours, tenders daily. " +
+    return (navigator.onLine === false ? "<b>You are offline: this is the copy saved on your device, and may be out of date.</b> " : "") + "Projects last re-checked against their sources on <b>" + esc(fmtDate(String(last).slice(0, 10))) + "</b>. Air quality updates hourly, tenders daily. " +
       (stale.length ? '<a href="#latest">' + esc(stale.map(function (d) { return d.name; }).join(", ")) + (stale.length === 1 ? " is" : " are") + " overdue for a refresh</a>. " : "") +
       "Every item links its source; send corrections.";
   }
@@ -1686,6 +1688,7 @@
       { name: "Projects", what: "status, cost, dates, funders", date: maxDate(PROJECTS.map(function (p) { return maxDate([p.recheckedAt, p.lastVerified]); })), kind: "checked", every: 45, href: "#explorer" },
       { name: "Tenders", what: "BMC tender notices", date: TENDERS.fetchedAt, kind: "fetched", every: 3, href: "#tenders" },
       { name: "Air quality", what: "official monitoring stations", date: AQI.fetchedAt, kind: "fetched", every: 1, href: "#map" },
+      { name: "Energy", what: "electricity supply, demand and plans", date: ENERGY.verified, kind: "checked", every: 180, href: "#energy" },
       { name: "Construction sites", what: "OpenStreetMap", date: CONS.fetchedAt, kind: "fetched", every: 120, href: "#map" },
       { name: "MLA profiles", what: "affidavits, funds, work, news", date: MLA_DATA.workVerified || MLA_DATA.compiled, kind: "checked", every: 120, href: "#mlas" },
       { name: "Corporator and MP records", what: "work, issues, controversies, cases", date: maxDate(recs.map(function (r) { return r.verified; })), kind: "checked", every: 120, href: "#mlas" },
@@ -2226,6 +2229,34 @@
       }).catch(function () { btn.disabled = false; btn.textContent = "Send"; showErr("Couldn’t send. Check your connection and try again."); });
     });
   }
+  // ---------------------------------------------------------------- Energy (electricity)
+  var ENERGY = window.PUBLIC_WORKS_ENERGY || { facts: [] };
+  function enFact(id) { return (ENERGY.facts || []).filter(function (f) { return f.id === id; })[0]; }
+  function enNum(f) {
+    if (!f || f.value == null) return "—";
+    var v = Number(f.value).toLocaleString("en-IN", { maximumFractionDigits: 2 });
+    return /₹|rs/i.test(f.unit || "") ? "₹" + v + " " + String(f.unit).replace(/₹|rs\.?/ig, "").trim() : v + " " + (f.unit || "");
+  }
+  function viewEnergy() {
+    var E = ENERGY, facts = E.facts || [];
+    if (!facts.length) { app.innerHTML = '<section class="lead"><h2>Energy</h2><p>No energy data yet.</p></section>'; return; }
+    var heads = (E.headline || []).map(function (h) { var f = enFact(h.id); return f ? '<div class="stat"><span class="label">' + esc(h.label) + '</span><span class="value">' + esc(h.display || enNum(f)) + '</span><span class="sub">' + esc(h.sub || f.period || "") + " " + srcLink(f.source) + "</span></div>" : ""; }).join("");
+    var secs = (E.sections || []).map(function (sec) {
+      var fs = facts.filter(function (f) { return f.topic === sec.key || (sec.topics || []).indexOf(f.topic) !== -1; });
+      if (!fs.length) return "";
+      return '<section class="panel energy-sec" id="en-' + esc(sec.key) + '"><div class="section-head"><div><div class="eyebrow">' + esc(sec.eyebrow || "Energy") + "</div><h3>" + esc(sec.title) + "</h3></div>" + (sec.lede ? "<p>" + esc(sec.lede) + "</p>" : "") + "</div>" +
+        '<ul class="en-list">' + fs.map(function (f) {
+          return '<li><span class="en-claim">' + esc(f.claim) + '</span><span class="en-meta">' + (f.entity ? esc(f.entity) + " · " : "") + (f.period ? esc(f.period) + " · " : "") + srcLink(f.source, esc(f.source && f.source.publisher || "source")) + "</span></li>";
+        }).join("") + "</ul>" + (sec.note ? '<p class="axis-note">' + esc(sec.note) + "</p>" : "") + "</section>";
+    }).join("");
+    var jump = '<nav class="subtabs" aria-label="Energy sections">' + (E.sections || []).filter(function (sec) { return facts.some(function (f) { return f.topic === sec.key || (sec.topics || []).indexOf(f.topic) !== -1; }); }).map(function (sec) { return '<a href="#energy" data-enjump="' + esc(sec.key) + '">' + esc(sec.short || sec.title) + "</a>"; }).join("") + "</nav>";
+    app.innerHTML = '<section class="lead"><div class="eyebrow">Energy</div><h2>' + esc(E.title || "Where Mumbai’s electricity comes from") + "</h2><p>" + esc(E.intro || "") + "</p></section>" +
+      (heads ? '<section class="stats">' + heads + "</section>" : "") + jump + secs +
+      ((E.gaps || []).length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Not published</div><h3>What we could not find</h3></div><p>Left out rather than estimated.</p></div><ul class="en-list">' + E.gaps.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></section>" : "") +
+      '<p class="axis-note">Every figure was researched and then re-checked against its source by a second reviewer' + (E.verified ? " (" + esc(fmtDate(E.verified)) + ")" : "") + ". MU = million units (kWh); MW = megawatts. Figures a company filed with the regulator are labelled as the company’s own.</p>" +
+      ((E.glossary || []).length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Key</div><h3>Terms used above</h3></div></div><dl class="facts-list">' + E.glossary.map(function (g) { return "<dt>" + esc(g[0]) + "</dt><dd>" + esc(g[1]) + "</dd>"; }).join("") + "</dl></section>" : "");
+    app.querySelectorAll("[data-enjump]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); var t = document.getElementById("en-" + a.dataset.enjump); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }); });
+  }
   // ---------------------------------------------------------------- BMC budget
   var BUDGET = window.PUBLIC_WORKS_BUDGET || { years: [] };
   function srcLink(s, label) { var u = s && safeUrl(s.url); return u ? '<a class="src" href="' + esc(u) + '" target="_blank" rel="noopener" data-tip="' + esc((s.title || "Source") + (s.date ? " · " + fmtDate(s.date) : "")) + '">' + (label || "source") + "</a>" : ""; }
@@ -2286,7 +2317,7 @@
       '<p class="muted" style="font-size:var(--step--1)">Amounts in ₹ crore (1 crore = 10 million). Per-resident figure uses ' + esc(B.population ? B.population.label : "") + " " + srcLink(B.population && B.population.source) + "; the 2011 Census counted " + (B.census2011 ? B.census2011.value.toLocaleString("en-IN") : "") + ". Official documents: " + (B.officialDocs || []).map(function (d) { return srcLink(d, esc(d.title)); }).join(", ") + ".</p>";
     app.querySelectorAll("[data-byear]").forEach(function (b) { b.addEventListener("click", function () { ui.budgetYear = b.dataset.byear; viewBudget(); app.insertAdjacentHTML("afterbegin", moneyTabs("budget")); }); });
   }
-  var VIEWS = { budget: viewBudget, feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
+  var VIEWS = { energy: viewEnergy, budget: viewBudget, feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
   var MONEY = { budget: "Budget", contracts: "Contracts", tenders: "Tenders", funding: "Funding", audits: "Audits" };
   function moneyTabs(active) {
     return '<nav class="subtabs" aria-label="Money">' + Object.keys(MONEY).map(function (k) { return '<a href="#' + k + '"' + (k === active ? ' aria-current="page" class="on"' : "") + ">" + MONEY[k] + (k === "tenders" ? ' <span class="count">' + OPEN_TENDERS.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
@@ -2367,7 +2398,7 @@
 
   document.getElementById("footer").innerHTML =
     '<div class="f-col f-about"><div class="board board-sm"><span class="deva" lang="mr">मुंबई सार्वजनिक कामे</span><span class="latin">Mumbai Public Works</span></div><p>An independent public record of government projects in Mumbai, the people responsible and the money involved. Built from official records and news reports; every fact is re-checked by a second reviewer. Compiled with AI assistance; <a href="#about">how</a>.</p><p class="muted">Data updated ' + esc(fmtDate(dataUpdated())) + ". Costs in ₹ crore (1 crore = 10 million).</p></div>" +
-    '<div class="f-col"><h4>Explore</h4><a href="#area">Your area</a><a href="#overview">Projects</a><a href="#map">Map</a><a href="#wards">BMC wards</a><a href="#mlas">Representatives</a><a href="#latest">Latest updates</a><a href="#services">City services</a><a href="#pulse">City pulse</a><a href="#next">What next</a><a href="#compare">Compare</a></div>' +
+    '<div class="f-col"><h4>Explore</h4><a href="#area">Your area</a><a href="#overview">Projects</a><a href="#map">Map</a><a href="#wards">BMC wards</a><a href="#mlas">Representatives</a><a href="#latest">Latest updates</a><a href="#services">City services</a><a href="#energy">Energy</a><a href="#pulse">City pulse</a><a href="#next">What next</a><a href="#compare">Compare</a></div>' +
     '<div class="f-col"><h4>Money</h4><a href="#contracts">Contracts</a><a href="#tenders">Tenders</a><a href="#funding">Funding</a><a href="#schemes">Schemes</a></div>' +
     '<div class="f-col"><h4>About</h4><a href="#about">Sources and method</a><a href="#about">How we check</a><a href="#glossary">What the words mean</a><a href="#feedback">Feedback and comments</a><span class="muted">Corrections: send the source link.</span></div>';
   var hq = document.getElementById("site-q");
