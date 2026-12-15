@@ -10,15 +10,61 @@ function loadAll() {
   const ctx = { window: {} };
   vm.createContext(ctx);
   for (const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx, { filename: f });
-  return { files, D: ctx.window.PUBLIC_WORKS_DATA, R: ctx.window.PUBLIC_WORKS_ROUTES || {} };
+  return { files, D: ctx.window.PUBLIC_WORKS_DATA, R: ctx.window.PUBLIC_WORKS_ROUTES || {}, E: ctx.window.PUBLIC_WORKS_ENERGY };
 }
 
 const STATUSES = ["Completed", "Partially open", "In progress", "Delayed", "Stalled", "Not started"];
 const FUNDER_TYPES = ["Central Govt", "State Govt", "Municipal", "Multilateral", "Private / PPP"];
 const DATE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
 
-function validate({ D, R }) {
+// Energy charts: every number drawn must appear in the claim text of a fact it cites,
+// sums and remainders are recomputed, and every number in a chart's text must be a cited or declared figure.
+function numsIn(text) {
+  return [...String(text).matchAll(/\d[\d,]*(?:\.\d+)?/g)].map((m) => parseFloat(m[0].replace(/,/g, "")));
+}
+const same = (a, b) => Math.abs(a - b) < 0.005;
+function validateEnergyCharts(E, errors) {
+  if (!E || !E.charts) return;
+  const byId = Object.fromEntries((E.facts || []).map((f) => [f.id, f]));
+  const sections = new Set((E.sections || []).map((s) => s.key));
+  const allClaimNums = (E.facts || []).flatMap((f) => numsIn(f.claim));
+  E.charts.forEach((c, ci) => {
+    const e = (m) => errors.push(`energy chart ${ci + 1} "${c.title}": ${m}`);
+    if (!sections.has(c.section)) e(`unknown section "${c.section}"`);
+    if (!["columns", "bars", "stack"].includes(c.kind)) e(`bad kind "${c.kind}"`);
+    for (const id of c.facts || []) if (!byId[id]) e(`unknown fact "${id}"`);
+    const derived = [];
+    for (const d of c.derived || []) {
+      const s = d.sum.reduce((a, b) => a + b, 0);
+      if (!same(s, d.value)) e(`derived ${d.value} != sum ${s}`);
+      derived.push(d.value, ...d.sum);
+    }
+    const items = c.kind === "stack" ? (c.bars || []).flatMap((b) => b.segs || []) : c.rows || [];
+    if (!items.length) e("no rows");
+    for (const r of items) {
+      const ids = r.facts || c.facts || [];
+      const claimNums = ids.flatMap((id) => (byId[id] ? numsIn(byId[id].claim) : []));
+      const need = r.sum ? r.sum : r.total != null ? [r.total, ...r.minus] : [r.value];
+      for (const n of need) {
+        if (typeof n !== "number" || !isFinite(n)) e(`"${r.label}" has a non-number`);
+        else if (!claimNums.some((x) => same(x, n))) e(`"${r.label}": ${n} not found in cited facts ${ids.join(", ")}`);
+        else derived.push(n);
+      }
+      const v = r.sum ? r.sum.reduce((a, b) => a + b, 0) : r.total != null ? r.total - r.minus.reduce((a, b) => a + b, 0) : r.value;
+      if (!(v > 0)) e(`"${r.label}" value ${v} not positive`);
+      derived.push(Math.round(v * 100) / 100);
+    }
+    // numbers in titles, labels, tips and notes (years and FY spans ignored)
+    const text = [c.title, c.sub, c.note, ...(c.bars || []).map((b) => b.label), ...items.map((r) => r.label + " " + (r.tip || ""))].join(" ")
+      .replace(/\bFY ?\d{4}-\d{2}\b/g, " ").replace(/\b\d{2}-\d{2}\b/g, " ").replace(/\b(19|20)\d{2}(-\d{2})?\b/g, " ")
+      .replace(/\b(LT|HT|EHT)-[IVX]+(\([a-zA-Z]\))?/g, " ").replace(/\bUnits? \d+( and \d+)?/g, " ");
+    for (const n of numsIn(text)) if (!derived.some((x) => same(x, n)) && !allClaimNums.some((x) => same(x, n))) e(`number ${n} in chart text is not in any fact`);
+  });
+}
+
+function validate({ D, R, E }) {
   const errors = [], warnings = [];
+  validateEnergyCharts(E, errors);
   const consts = new Set(D.mlas.map((m) => m.constituency));
   const ids = new Set();
   for (const p of D.projects) {

@@ -2250,4 +2250,148 @@ window.PUBLIC_WORKS_ENERGY = {
    "Solar Energy Corporation of India, a central agency that contracts renewable power and resells it to distribution companies."
   ]
  ]
+ ,
+ "charts": [
+  {"section": "consumption", "kind": "columns", "unit": "MW",
+   "title": "Mumbai's highest demand each year",
+   "sub": "Annual peak demand in megawatts, financial years (April to March)",
+   "facts": ["peak-2"],
+   "rows": [
+    {"label": "15-16", "value": 3368}, {"label": "16-17", "value": 3310}, {"label": "17-18", "value": 3592},
+    {"label": "18-19", "value": 3670}, {"label": "19-20", "value": 3744}, {"label": "20-21", "value": 3038},
+    {"label": "21-22", "value": 3368}, {"label": "22-23", "value": 3851}, {"label": "23-24", "value": 4108}
+   ],
+   "note": "From the state load despatch centre's table in a regulator order. The 2020-21 dip was the Covid year. Tata Power figures reported in the press put the 2026 peak at 4,642 MW; this has not yet appeared in official tables."},
+  {"section": "consumption", "kind": "bars", "unit": "MU",
+   "title": "Electricity sold by each distributor",
+   "sub": "FY 2024-25, million units (provisional figures approved by the regulator)",
+   "facts": ["consumption-6", "consumption-4", "consumption-1"],
+   "rows": [
+    {"label": "Adani Electricity", "value": 10435.16, "facts": ["consumption-6"]},
+    {"label": "Tata Power", "value": 5926.82, "facts": ["consumption-4"]},
+    {"label": "BEST", "value": 4858.49, "facts": ["consumption-1"]}
+   ],
+   "note": "Tata Power's figure includes 1,605.37 MU sold to customers who switched to Tata but are still on Adani's wires. Areas supplied by the state utility MSEDCL, such as Mulund and Bhandup, are not included."},
+  {"section": "users", "kind": "bars", "unit": "MU",
+   "title": "Who uses BEST's electricity",
+   "sub": "Island city, FY 2024-25, million units by customer type (provisional)",
+   "facts": ["users-2", "users-3", "users-4"],
+   "rows": [
+    {"label": "Homes", "value": 2221.84, "facts": ["users-2"]},
+    {"label": "Shops and offices", "sum": [899.67, 188.88, 411.00, 220.32], "facts": ["users-3"], "tip": "Commercial tariffs LT-II(a), (b), (c) and HT-II added together"},
+    {"label": "Industry", "sum": [144.62, 108.34, 77.71], "facts": ["users-4"], "tip": "Tariffs HT-I, LT-III(A) and LT-III(b) added together"},
+    {"label": "EV charging", "value": 44.44, "facts": ["users-4"]},
+    {"label": "Street lights", "value": 17.67, "facts": ["users-4"]},
+    {"label": "Railways, metro, monorail", "value": 2.47, "facts": ["users-4"]}
+   ],
+   "note": "Of BEST's 4,858.49 MU total. The rest is sold under tariff categories not covered by the figures we checked. Adani and Tata do not publish an equally complete split."},
+  {"section": "buying", "kind": "stack", "unit": "MU",
+   "title": "Where BEST bought its power",
+   "sub": "FY 2023-24, million units, as BEST reported to the regulator",
+   "facts": ["buying-16", "buying-17"],
+   "bars": [
+    {"label": "BEST", "segs": [
+     {"label": "Tata Power's plants", "value": 3335.24, "facts": ["buying-17"]},
+     {"label": "Manikaran Power (trader)", "value": 827.19, "facts": ["buying-17"]},
+     {"label": "Power exchange (IEX)", "value": 723.82, "facts": ["buying-17"]},
+     {"label": "Other sources", "total": 5112.02, "minus": [3335.24, 827.19, 723.82], "facts": ["buying-16", "buying-17"]}
+    ]}
+   ],
+   "note": "BEST's own claimed figures, before the regulator's final check. Other sources is the total minus the three named sources."},
+  {"section": "buying", "kind": "bars", "unit": "Rs/kWh",
+   "title": "What it costs each distributor to supply one unit",
+   "sub": "Average cost of supply approved for FY 2025-26, rupees per unit (kWh)",
+   "facts": ["tariffs-6", "tariffs-10", "tariffs-2"],
+   "rows": [
+    {"label": "Adani Electricity", "value": 9.00, "facts": ["tariffs-6"]},
+    {"label": "BEST", "value": 8.67, "facts": ["tariffs-10"]},
+    {"label": "Tata Power", "value": 7.56, "facts": ["tariffs-2"]}
+   ]},
+  {"section": "buying", "kind": "bars", "unit": "Rs/kWh",
+   "title": "What homes pay per unit, on average",
+   "sub": "Average billing rate for residential customers, FY 2025-26, rupees per unit",
+   "facts": ["tariffs-8", "tariffs-12", "tariffs-4"],
+   "rows": [
+    {"label": "Adani Electricity", "value": 9.27, "facts": ["tariffs-8"]},
+    {"label": "BEST", "value": 8.39, "facts": ["tariffs-12"]},
+    {"label": "Tata Power", "value": 7.57, "facts": ["tariffs-4"]}
+   ],
+   "note": "An average across all residential slabs. A small household pays less per unit and a large one pays more."},
+  {"section": "sourcing", "kind": "stack", "unit": "MW",
+   "title": "Long-term power contracts, by type",
+   "sub": "Megawatts. Each row is a different slice, so read the labels",
+   "facts": ["sourcing-8", "sourcing-10", "sourcing-11"],
+   "bars": [
+    {"label": "Adani Electricity: all long-term contracts, FY 2025-26", "segs": [
+     {"label": "Thermal (coal or gas)", "value": 500, "facts": ["sourcing-8"]},
+     {"label": "Wind-solar hybrid", "value": 700, "facts": ["sourcing-8"]},
+     {"label": "Other renewables", "sum": [45, 40, 4.5], "facts": ["sourcing-8"], "tip": "45 MW wind, 40 MW solar, 4.5 MW small hydro"}
+    ]},
+    {"label": "Tata Power: its share of Tata's Mumbai plants", "segs": [
+     {"label": "Thermal (coal or gas)", "value": 482, "facts": ["sourcing-11"]},
+     {"label": "Hydro", "value": 218, "facts": ["sourcing-11"]}
+    ]},
+    {"label": "BEST: its share of Tata's Mumbai plants", "segs": [
+     {"label": "Thermal (coal or gas)", "value": 448, "facts": ["sourcing-10"]},
+     {"label": "Hydro", "value": 229, "facts": ["sourcing-10"]}
+    ]}
+   ],
+   "note": "Tata Power and BEST also have other contracts (for example BEST's 125 MW from Sai Wardha and its solar contracts through SECI), listed below."},
+  {"section": "sourcing", "kind": "bars", "unit": "%",
+   "title": "How much of their power must be renewable",
+   "sub": "Minimum share set by the state regulator for distributors",
+   "facts": ["sourcing-13"],
+   "rows": [
+    {"label": "FY 2024-25", "value": 29.91, "facts": ["sourcing-13"]},
+    {"label": "FY 2025-26", "value": 33.01, "facts": ["sourcing-13"]},
+    {"label": "FY 2029-30", "value": 43.33, "facts": ["sourcing-13"]}
+   ]},
+  {"section": "generation", "kind": "stack", "unit": "MW",
+   "title": "Power plants dedicated to Mumbai",
+   "sub": "Installed capacity, megawatts",
+   "facts": ["generation-1", "generation-9", "deficit-1"],
+   "bars": [
+    {"label": "All dedicated plants", "segs": [
+     {"label": "Trombay, Tata Power (coal and gas, in the city)", "value": 930, "facts": ["generation-1"]},
+     {"label": "Tata Power hydro (Bhira, Bhivpuri, Khopoli)", "value": 447, "facts": ["generation-1"]},
+     {"label": "Dahanu, Adani Power (coal)", "value": 500, "facts": ["generation-9"]}
+    ]}
+   ],
+   "note": "Only Trombay is inside the city. The hydro stations and Dahanu are outside it but supply Mumbai."},
+  {"section": "generation", "kind": "bars", "unit": "MU",
+   "title": "What Tata Power's Mumbai plants generated",
+   "sub": "FY 2023-24, million units (actuals approved by the regulator)",
+   "facts": ["generation-6", "generation-7", "generation-8"],
+   "rows": [
+    {"label": "Trombay Units 5 and 7", "value": 3925.69, "facts": ["generation-6"]},
+    {"label": "Hydro stations", "value": 1551.86, "facts": ["generation-7"]},
+    {"label": "Trombay Unit 8", "value": 1405.43, "facts": ["generation-8"]}
+   ]},
+  {"section": "deficit", "kind": "stack", "unit": "MW",
+   "title": "Can Mumbai meet its peak on its own?",
+   "sub": "Megawatts, 2023",
+   "facts": ["peak-1", "deficit-1", "deficit-2"],
+   "derived": [{"value": 3782, "sum": [1877, 1905]}],
+   "bars": [
+    {"label": "Peak demand, June 2023", "segs": [
+     {"label": "Peak demand", "value": 4108, "facts": ["peak-1"], "ink": true}
+    ]},
+    {"label": "Local plants plus import lines", "segs": [
+     {"label": "Plants dedicated to Mumbai", "value": 1877, "facts": ["deficit-1"]},
+     {"label": "Usable capacity of lines into the city", "value": 1905, "facts": ["deficit-2"]}
+    ]}
+   ],
+   "note": "Even if every dedicated plant ran at full capacity, the two would add up to 3,782 MW, below the 4,108 MW peak. That is why the regulator called local generation essential. The 1,000 MW Kudus–Aarey line was added in 2026."},
+  {"section": "plans", "kind": "bars", "unit": "MW",
+   "title": "Peak demand: the record so far, and where it is heading",
+   "sub": "Megawatts. Hatched bars are projections",
+   "facts": ["peak-1", "peak-4", "peak-9", "plans-15"],
+   "rows": [
+    {"label": "Record in official tables, June 2023", "value": 4108, "facts": ["peak-1"]},
+    {"label": "2026 peak, Tata Power figures in the press", "value": 4642, "facts": ["peak-4"]},
+    {"label": "Central Electricity Authority projection, FY 2031-32", "value": 5452, "facts": ["peak-9"], "proj": true},
+    {"label": "Tata Power projection, 2031", "value": 6500, "facts": ["plans-15"], "proj": true}
+   ],
+   "note": "The two projections come from different bodies and use different methods. Tata Power links its higher figure mainly to data centres."}
+ ]
 };
