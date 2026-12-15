@@ -807,3 +807,4 @@ a.src { font-size: 0.75rem; color: var(--ink-3); text-decoration: underline; tex
 .sw { width: 10px; height: 10px; border-radius: 2px; flex: none; }
 .energy-sec[hidden] { display: none !important; }
 .en-tabs { margin-bottom: 12px; }
+section.panel.tabbed[hidden] { display: none !important; }

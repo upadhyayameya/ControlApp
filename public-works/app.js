@@ -2392,10 +2392,28 @@
       '<div class="grid-2">' + (edu.length ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Education</div><h3>Schools budget (separate)</h3></div></div><dl class="facts-list">' + edu.map(function (e) { return "<dt>" + esc(e.year) + "</dt><dd><b>" + cr2(e.total) + "</b> " + esc(e.basis) + " " + srcLink(e.source) + "</dd>"; }).join("") + "</dl></section>" : "") +
       (res ? '<section class="panel"><div class="section-head"><div><div class="eyebrow">Savings</div><h3>Fixed deposits</h3></div></div><p><b>' + cr2(res.value) + "</b> as of " + esc(fmtDate(res.asOf)) + ". " + esc(res.note) + " " + srcLink(res.source) + "</p></section>" : "") + "</div>" +
       '<p class="muted" style="font-size:var(--step--1)">Amounts in ₹ crore (1 crore = 10 million). Per-resident figure uses ' + esc(B.population ? B.population.label : "") + " " + srcLink(B.population && B.population.source) + "; the 2011 Census counted " + (B.census2011 ? B.census2011.value.toLocaleString("en-IN") : "") + ". Official documents: " + (B.officialDocs || []).map(function (d) { return srcLink(d, esc(d.title)); }).join(", ") + ".</p>";
-    app.querySelectorAll("[data-byear]").forEach(function (b) { b.addEventListener("click", function () { ui.budgetYear = b.dataset.byear; viewBudget(); app.insertAdjacentHTML("afterbegin", moneyTabs("budget")); }); });
+    app.querySelectorAll("[data-byear]").forEach(function (b) { b.addEventListener("click", function () { ui.budgetYear = b.dataset.byear; viewBudget(); app.insertAdjacentHTML("afterbegin", moneyTabs("budget")); pageTabs("budget"); }); });
   }
   var VIEWS = { energy: viewEnergy, budget: viewBudget, feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
   var MONEY = { budget: "Budget", contracts: "Contracts", tenders: "Tenders", funding: "Funding", audits: "Audits" };
+  // In-page tabs: turn a page's labelled sections into tabs that switch in place (no scrolling).
+  // Used on the Money pages; the Energy page builds its own.
+  function pageTabs(key) {
+    var old = app.querySelector(".page-tabs"); if (old) old.remove();
+    var panels = topPanels().filter(function (el) { return panelLabel(el); });
+    if (panels.length < 2) return;
+    ui.pageTab = ui.pageTab || {};
+    panels.forEach(function (el, i) { if (!el.id) el.id = "pt-" + key + "-" + (i + 1); el.classList.add("tabbed"); el.classList.remove("fold", "open"); var fb = el.querySelector(":scope > .fold-btn"); if (fb) fb.remove(); el.setAttribute("role", "tabpanel"); el.setAttribute("aria-labelledby", "tab-" + el.id); });
+    var cur = panels.some(function (el) { return el.id === ui.pageTab[key]; }) ? ui.pageTab[key] : panels[0].id;
+    var host = panels[0]; while (host.parentNode !== app) host = host.parentNode;
+    host.insertAdjacentHTML("beforebegin", '<nav class="subtabs en-tabs page-tabs" role="tablist" aria-label="Sections on this page">' + panels.map(function (el) {
+      var on = el.id === cur;
+      return '<a href="' + esc(location.hash || "#") + '" role="tab" id="tab-' + esc(el.id) + '" aria-controls="' + esc(el.id) + '" aria-selected="' + on + '"' + (on ? ' class="on"' : "") + ' data-ptab="' + esc(el.id) + '">' + esc(panelLabel(el)) + "</a>";
+    }).join("") + "</nav>");
+    function show(id) { panels.forEach(function (el) { el.hidden = el.id !== id; }); app.querySelectorAll(".page-tabs [data-ptab]").forEach(function (a) { var on = a.dataset.ptab === id; a.classList.toggle("on", on); a.setAttribute("aria-selected", on); }); }
+    show(cur);
+    app.querySelectorAll(".page-tabs [data-ptab]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); ui.pageTab[key] = a.dataset.ptab; show(a.dataset.ptab); }); });
+  }
   function moneyTabs(active) {
     return '<nav class="subtabs" aria-label="Money">' + Object.keys(MONEY).map(function (k) { return '<a href="#' + k + '"' + (k === active ? ' aria-current="page" class="on"' : "") + ">" + MONEY[k] + (k === "tenders" ? ' <span class="count">' + OPEN_TENDERS.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
   }
@@ -2441,7 +2459,7 @@
     if (tab !== "map" && leafletMap) { leafletMap.remove(); leafletMap = null; }
     ui.limit = PAGE_N;
     VIEWS[tab]();
-    if (MONEY[tab]) app.insertAdjacentHTML("afterbegin", moneyTabs(tab));
+    if (MONEY[tab]) { app.insertAdjacentHTML("afterbegin", moneyTabs(tab)); if (tab !== "tenders" && tab !== "audits") pageTabs(tab); }
     window.scrollTo(0, 0);
   }
   function route() {
@@ -2784,13 +2802,13 @@
     document.documentElement.style.setProperty("--fold-h", Math.round(vh * 0.9) + "px");
     var panels = topPanels();
     panels.forEach(function (el) {
-      if (!el.dataset.foldChecked && el.id !== "explorer" && !el.classList.contains("energy-sec") && el.offsetHeight > vh * 1.5) { el.classList.add("fold"); }
+      if (!el.dataset.foldChecked && el.id !== "explorer" && !el.classList.contains("energy-sec") && !el.classList.contains("tabbed") && el.offsetHeight > vh * 1.5) { el.classList.add("fold"); }
       if (el.offsetHeight) el.dataset.foldChecked = "1";
       if (el.classList.contains("fold") && !el.querySelector(":scope > .fold-btn")) {
         el.insertAdjacentHTML("beforeend", '<button type="button" class="btn fold-btn" aria-expanded="' + el.classList.contains("open") + '">' + (el.classList.contains("open") ? "Show less" : "Show the whole section") + "</button>");
       }
     });
-    var labelled = app.querySelector(".en-tabs") ? [] : panels.filter(function (el) { return panelLabel(el); });
+    var labelled = app.querySelector(".en-tabs, .page-tabs") ? [] : panels.filter(function (el) { return panelLabel(el); });
     var bar = app.querySelector(":scope > .jumpbar");
     if (labelled.length < 3) { if (bar) bar.remove(); jumpPanels = []; return; }
     if (bar && bar.dataset.n === String(labelled.length)) return;
