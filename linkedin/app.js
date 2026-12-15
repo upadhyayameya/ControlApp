@@ -282,7 +282,7 @@ $("seriesName").addEventListener("input", () => { store.set("eps.series.name", $
 
 /* ---------- topic tabs and brief ---------- */
 function renderTabs() { $("tabs").innerHTML = T.map((t) => `<button class="tab" data-t="${t.id}" aria-pressed="${t.id === st.topic}">${esc(t.label)}</button>`).join(""); }
-$("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-t]"); if (!b) return; st.topic = b.dataset.t; st.chart = null; st.head = null; st.objAuto = true; draftEdited = null; save(); renderBrief(); });
+$("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-t]"); if (!b) return; st.topic = b.dataset.t; st.chart = null; st.head = null; st.objAuto = true; draftEdited = null; save(); window.carReset?.(); renderBrief(); });
 let cur = null;
 function chartId() { const t = topic(); if (!t.charts.includes(st.chart)) st.chart = t.charts[0]; return st.chart; }
 function facts() {
@@ -381,6 +381,7 @@ const FORMATS = [
   { id: "future", label: "Future", help: "Where this is heading: the trend in the chart, what would change it, what you'll watch." },
   { id: "learning", label: "Learning & application", help: "Teach one concept through the object, show a worked number, give one thing to do this week." },
   { id: "compare", label: "Solutions compared", help: "The problem, why it happens, what India is doing, how the US and Europe tackle the same thing, and what each fix costs in energy. Ends with your pick." },
+  { id: "carousel", label: "Carousel quiz", help: "A short post that sets up the swipeable carousel below: the quiz question, a nudge to guess in the comments, and your closing question. Attach the carousel PDF as a document." },
   { id: "other", label: "Engineering maths", help: "One worked calculation from the topic, step by step, with the assumptions on show." },
 ];
 function renderFormats() { $("formats").innerHTML = FORMATS.map((x) => `<button class="chip" data-f="${x.id}" aria-pressed="${st.format === x.id}">${esc(x.label)}</button>`).join(""); $("formatHelp").textContent = FORMATS.find((x) => x.id === st.format).help; }
@@ -394,7 +395,7 @@ function build() {
   const story = h ? `${h.title}${src}.` : "";
   const lead = F[0]?.text || t.dek;
   const bullets = F.length ? F.map((x) => `→ ${x.text}`).join("\n") : "";
-  const sources = [...new Set(F.map((x) => x.source).filter(Boolean))];
+  const sources = [...new Set([...(fm === "carousel" && t.story ? [t.story.quiz.source] : []), ...F.map((x) => x.source)].filter(Boolean))];
   const srcLine = sources.length ? `Sources: ${sources.join("; ")}.` : "";
   const tags = [...(E.themes[t.theme]?.tags || ["#Energy"]), "#EverydayEnergy"].slice(0, 5).join(" ");
   const ask = "What would you add? I read every comment.";
@@ -420,11 +421,16 @@ function build() {
       c.take || "My pick for [city/plant]: [the one or two measures you'd do first, and why].",
       c.ask || "What would you do first? I read every comment.");
   }
+  if (fm === "carousel" && t.story) {
+    const q = t.story.quiz;
+    P.push(tag, `Quick quiz before you swipe: ${q.q}`, q.options.map((o, i) => `${"ABCD"[i]}) ${o}`).join("\n"), "Drop your guess in the comments first, then swipe through the carousel for the answer, the maths and the everyday version.", story && `Why now: ${story}`, "[One line on why this matters to you or your clients.]", t.story.ask);
+  }
   P.push(tags, srcLine);
   return P.filter(Boolean).join("\n\n");
 }
 function poll() { const p = E.themes[topic().theme]?.poll || E.themes.world.poll; return { q: p[0], options: p[1] }; }
 function renderPost() {
+  window.renderCarousel?.();
   $("draft").value = draftEdited ?? build();
   const no = log().length + 1;
   $("postSub").textContent = `${$("seriesName").value.trim() || "Energy in everyday things"} · #${no}`; $("epNo").textContent = `#${no}`;
@@ -495,4 +501,6 @@ $("trVal").addEventListener("input", renderTr); $("trUnit").addEventListener("ch
 /* ---------- boot ---------- */
 $("fresh").textContent = `Headlines ${N.fetched || "–"} · monthly data to ${D.ember?.latest ? mLong(D.ember.latest) : "–"}`;
 renderFormats(); renderBrief(); renderTr(); renderLog();
+// Shared with carousel.js, which loads after this file.
+window.EPS = { $, esc, store, toast, log, topic, obj, engList, used, draw, col, lc, get cur() { return cur; } };
 }
