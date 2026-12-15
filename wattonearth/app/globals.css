@@ -158,3 +158,16 @@ body {
     clip-path: none;
   }
 }
+
+/* Soft warm glow behind the home hero (decorative). */
+.hero-glow::before {
+  content: "";
+  position: absolute;
+  inset: -20% -10% auto auto;
+  width: 70rem;
+  height: 50rem;
+  background:
+    radial-gradient(closest-side, color-mix(in oklab, var(--accent) 18%, transparent), transparent 70%),
+    radial-gradient(closest-side at 30% 70%, color-mix(in oklab, var(--accent-soft) 80%, transparent), transparent 70%);
+  pointer-events: none;
+}

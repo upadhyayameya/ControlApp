@@ -2,7 +2,7 @@
 
 The public site for **wattonearth.in**: an India-focused energy and carbon advisory. Stage 1 generates leads and shows credibility:
 
-- **Home, Services (5), About, Contact, Privacy** with the Watt on Earth logo (traced from the supplied artwork), dark/light theme and a CCTS countdown driven by the tracker data.
+- **Home, Services (13, in four groups: Measure, Reduce, Verify, Comply), the Energy & Carbon Portal page (`/portal`, early-access sign-up), About, Contact, Privacy** with the Watt on Earth logo (traced from the supplied artwork), dark/light theme and a CCTS countdown driven by the tracker data.
 - **Energy & Carbon Check** (`/check`): a free tool that runs entirely in the browser. It gives EPI or SEC against a benchmark band, flags unusual months, estimates a savings range in ₹, calculates Scope 1 & 2 emissions, and shows which of CCTS, CBAM, BRSR and ECBC are likely to apply. The branded PDF report unlocks after a lead form submitted to Formspree.
 - **News** (`/news`): MDX posts with tag and sector filters in the URL, search, pagination, highlighted weekly roundups, RSS, Open Graph images and JSON-LD.
 - **Regulation Tracker** (`/tracker`): timeline and table views of CCTS/CBAM/BRSR/ECBC milestones, each linked to its official source.

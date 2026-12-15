@@ -12,6 +12,7 @@ export const site = {
   locale: "en_IN",
   nav: [
     { href: "/services", label: "Services" },
+    { href: "/portal", label: "Portal" },
     { href: "/check", label: "Energy & Carbon Check" },
     { href: "/tracker", label: "Regulation Tracker" },
     { href: "/news", label: "News" },

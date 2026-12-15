@@ -35,6 +35,7 @@ export function Footer() {
         <nav aria-label="Company">
           <h2 className="text-sm font-medium">Company</h2>
           <ul className="mt-4 space-y-3 text-sm text-muted">
+            <li><Link href="/portal" className="hover:text-fg">Energy &amp; Carbon Portal</Link></li>
             <li><Link href="/check" className="hover:text-fg">Energy &amp; Carbon Check</Link></li>
             <li><Link href="/tracker" className="hover:text-fg">Regulation Tracker</Link></li>
             <li><Link href="/news" className="hover:text-fg">News</Link></li>

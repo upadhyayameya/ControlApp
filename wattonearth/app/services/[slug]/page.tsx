@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Icon } from "@/components/ui/Icon";
 import { ButtonLink, Card, Container, Eyebrow } from "@/components/ui/primitives";
-import { getService, services } from "@/data/services";
+import { getService, pillars, services } from "@/data/services";
 import { regimeInfo, trackerHref } from "@/lib/regulations";
 import { pageMetadata } from "@/lib/seo";
 
@@ -28,7 +29,10 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
   const { slug } = await params;
   const s = getService(slug);
   if (!s) notFound();
-  const others = services.filter((o) => o.slug !== s.slug).slice(0, 3);
+  const pillar = pillars.find((p) => p.key === s.pillar);
+  const samePillar = services.filter((o) => o.slug !== s.slug && o.pillar === s.pillar);
+  const others = [...samePillar, ...services.filter((o) => o.slug !== s.slug && o.pillar !== s.pillar)].slice(0, 3);
+  const isPortal = s.slug === "energy-carbon-portal";
 
   return (
     <Container className="py-20 sm:py-28">
@@ -39,9 +43,15 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         / <span aria-current="page">{s.shortName}</span>
       </nav>
       <div className="mt-8 max-w-3xl">
-        <Eyebrow>{s.pillar}</Eyebrow>
-        <h1 className="mt-4 text-4xl font-semibold leading-tight tracking-tight sm:text-6xl">{s.name}</h1>
-        <p className="mt-6 text-xl leading-relaxed text-muted">{s.tagline}</p>
+        <div className="flex items-center gap-4">
+          <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent-soft text-accent">
+            <Icon name={s.icon} className="h-6 w-6" />
+          </span>
+          <Eyebrow>{pillar?.title ?? s.pillar}</Eyebrow>
+        </div>
+        <h1 className="mt-6 text-4xl font-semibold leading-tight tracking-tight sm:text-6xl">{s.name}</h1>
+        <p className="mt-5 text-2xl font-medium leading-snug">{s.outcome}</p>
+        <p className="mt-5 text-xl leading-relaxed text-muted">{s.tagline}</p>
       </div>
 
       <div className="mt-16 grid gap-12 lg:grid-cols-[2fr_1fr]">
@@ -84,13 +94,14 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
           <Card>
             <h2 className="text-sm font-medium uppercase tracking-[0.15em] text-muted">Pricing</h2>
             <p className="mt-3 text-lg font-medium">{s.priceLabel ?? pricingText[s.pricingModel]}</p>
-            <ButtonLink href={`/contact?service=${s.slug}`} className="mt-6 w-full">
-              Request a proposal
+            <ButtonLink href={isPortal ? "/portal#early-access" : `/contact?service=${s.slug}`} className="mt-6 w-full">
+              {isPortal ? "Request early access" : "Request a proposal"}
             </ButtonLink>
             <ButtonLink href="/check" variant="secondary" className="mt-3 w-full">
               Try the free Check first
             </ButtonLink>
           </Card>
+          {s.relatedRegimes.length > 0 && (
           <Card>
             <h2 className="text-sm font-medium uppercase tracking-[0.15em] text-muted">Related regulation</h2>
             <ul className="mt-4 space-y-4">
@@ -104,6 +115,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
               ))}
             </ul>
           </Card>
+          )}
         </aside>
       </div>
 
@@ -112,8 +124,9 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         <ul className="mt-6 grid gap-4 sm:grid-cols-3">
           {others.map((o) => (
             <li key={o.slug}>
-              <Link href={`/services/${o.slug}`} className="block rounded-xl border border-line p-5 hover:border-fg">
-                <span className="font-medium">{o.shortName}</span>
+              <Link href={`/services/${o.slug}`} className="block h-full rounded-xl border border-line p-5 hover:border-fg">
+                <Icon name={o.icon} className="h-5 w-5 text-accent" />
+                <span className="mt-3 block font-medium">{o.shortName}</span>
                 <span className="mt-2 block text-sm text-muted line-clamp-2">{o.tagline}</span>
               </Link>
             </li>

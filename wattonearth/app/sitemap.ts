@@ -6,6 +6,7 @@ import { absoluteUrl } from "@/lib/site";
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: absoluteUrl("/"), changeFrequency: "weekly", priority: 1 },
+    { url: absoluteUrl("/portal"), changeFrequency: "monthly", priority: 0.9 },
     { url: absoluteUrl("/check"), changeFrequency: "monthly", priority: 0.9 },
     { url: absoluteUrl("/services"), changeFrequency: "monthly", priority: 0.8 },
     { url: absoluteUrl("/tracker"), changeFrequency: "weekly", priority: 0.8 },
