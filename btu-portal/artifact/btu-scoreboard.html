@@ -535,13 +535,19 @@ const CONFIG = {
     "2026-09": [["2026-09-01", "2026-09-06"], ["2026-09-07", "2026-09-13"], ["2026-09-14", "2026-09-20"], ["2026-09-21", "2026-09-30"]],
     "2026-10": [["2026-10-01", "2026-10-11"], ["2026-10-12", "2026-10-18"], ["2026-10-19", "2026-10-25"], ["2026-10-26", "2026-10-31"]],
     "2026-11": [["2026-11-01", "2026-11-08"], ["2026-11-09", "2026-11-15"], ["2026-11-16", "2026-11-22"], ["2026-11-23", "2026-11-30"]],
+    // December follows the workbook's pattern (Mon–Sun weeks; a stub of under 5 days joins its neighbour). Confirm against the December workbook.
+    "2026-12": [["2026-12-01", "2026-12-06"], ["2026-12-07", "2026-12-13"], ["2026-12-14", "2026-12-20"], ["2026-12-21", "2026-12-31"]],
   },
   // goals["2026-11"].pa_submitted["BGE Tune-Up"] = { count, incentive, share }. None set yet.
   goals: {
     repeatsCountedAsNew: false,
     "2026-10": OCT_2026_GOALS,
     "2026-11": NOV_2026_GOALS,
+    // No December workbook yet. The workbook carries goals forward unchanged month to month, so November's are used and labelled.
+    "2026-12": NOV_2026_GOALS,
+    carried: { "2026-12": "2026-11" },
     sources: {
+      "2026-12": "December goals have not been sent yet, so November's goals (HBS Weekly Scoreboard workbook, Nov 11/23) are carried forward, as the workbook itself does month to month.",
       "2026-10": "October goals from the HBS Weekly Scoreboard workbook (Tune-Up Factory tab).",
       "2026-11": "November goals from the HBS Weekly Scoreboard workbook (Nov 11/23, Tune-Up Factory tab). Totals are the sum of the program goals; the Closeouts $ total covers the six programs with a dollar goal (not Prescriptive or Georgia). Preapprovals Approved $ goals are the Sales / New Work goals from the Company Results tab.",
     },
@@ -1675,6 +1681,7 @@ const COMPANY_GOALS = {
 const COMPANY_SOURCES = {
   "2026-10": "Goals from the HBS Weekly Scoreboard workbook, Company Results tab. They have not changed since September.",
   "2026-11": "Goals from the HBS Weekly Scoreboard workbook (Nov 11/23), Company Results tab.",
+  "2026-12": "December goals have not been sent yet, so November's Company Results goals are carried forward.",
 };
 const isWgl = (u) => /wgl|washington/i.test(u || "");
 function companyEvs(src, month) {
@@ -2557,6 +2564,9 @@ function closeDrawer() {
 /* ---------------------------------- page shell ------------------------------------------- */
 function renderAlerts() {
   const out = [];
+  const carriedFrom = CONFIG.goals.carried?.[state.month];
+  if (carriedFrom) out.push(`<div class="alert info">${ICON.info}<span><b>${esc(monthName(state.month))} goals are carried from ${esc(monthName(carriedFrom))}.</b> No ${esc(monthName(state.month))} workbook has been sent yet. Send Claude the month's workbook to set the real goals and week dates.</span></div>`);
+  else if (!CONFIG.goals[state.month] && MODEL) out.push(`<div class="alert warn">${ICON.warn}<span><b>No goals or week dates are set for ${esc(monthName(state.month))}.</b> Pace, Company results and the goal columns stay empty until Claude is sent the month's workbook.</span></div>`);
   for (const w of monthWeeks(state.month).warnings) out.push(`<div class="alert bad">${ICON.warn}<span><b>Week setup.</b> ${esc(w)}</span></div>`);
   if (MODEL) for (const i of MODEL.issues.filter((x) => x.kind === "refresh_error")) out.push(`<div class="alert warn">${ICON.warn}<span>${esc(i.msg)}</span></div>`);
   if (ALERT) out.push(ALERT);
