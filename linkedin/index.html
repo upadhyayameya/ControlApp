@@ -4,110 +4,116 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Energy post studio</title>
-<meta name="claude:search" content="A LinkedIn post builder for the energy sector. Pick a headline from this week's energy news, explain it with an everyday object such as a fridge, a water tank or a ceiling fan, add a data point, and choose a format (case study, current affairs, poll, post, thought, future, learning, other) to get an editable draft. Includes energy charts for India and the world, an everyday-units translator and a numbered series log.">
+<meta name="claude:search" content="A LinkedIn post builder for the energy sector. Nine topic briefs (India power, USA, world energy, AI and data centres, regulations, tariffs, efficiency, carbon, renewables), each with live charts, sourced facts, worked engineering numbers and this week's headlines. Pick an everyday object and a format to get an editable draft, and turn any chart into a post image.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE work tool for one engineer writing a weekly LinkedIn series; calm, precise, newsroom-desk
-   IDEA a grid control-room desk: incoming feed on the left, the translator in the middle, the outgoing post on the right
-   PICTURE the live post itself, drawn as it will appear in the feed, with the "see more" fold and blanks still to fill
-   COLOUR deep grid green ground up top, white desk below, lime-white for selections, coral only for blanks and warnings
-   TYPE Inter Tight 700 for titles, Inter for text
-   LAYOUT three desk columns (topic, angle, post) under a modest title; 2 columns at 720px; stacked below 600px in order post-first */
+/* VOICE work tool for one engineer writing a weekly LinkedIn series; a newspaper graphics desk, calm and exact
+   IDEA a briefing book: one tab per beat, each opening on its finding, the chart, the sourced facts and the worked numbers
+   PICTURE the topic's chart drawn large under its finding, switchable, exportable as a square post image
+   COLOUR deep grid green header, white desk, lime-white for selections, coral only for blanks; fuels and countries keep fixed colours
+   TYPE Inter Tight 700 for titles and findings, Inter for text
+   LAYOUT tabs across the top; chart (wide) beside facts and numbers; then headlines, object, format and the draft; phone stacks in that order */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0e1513);--ink:light-dark(#12201c,#e8efec);--mute:light-dark(#4d5d58,#9fb0aa);
---line:light-dark(#d9e1de,#2a3734);--panel:light-dark(#f4f7f5,#15201d);--card:light-dark(#ffffff,#18241f);
---deep:#00463c;--deep2:#0b5a4d;--lime:light-dark(#e6f5c8,#2b3d1d);--limeink:light-dark(#21400e,#dff3bf);
---coral:#ff6f59;--coralbg:light-dark(#ffe7e2,#3d1f1a);--coralink:light-dark(#8a2414,#ffb4a6);
---s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);--s5:light-dark(#ee7fac,#e24d8b)}
+--line:light-dark(#dfe6e3,#2a3734);--panel:light-dark(#f4f7f5,#15201d);--card:light-dark(#ffffff,#18241f);
+--deep:#00463c;--lime:light-dark(#e6f5c8,#2b3d1d);--limeink:light-dark(#21400e,#dff3bf);
+--coral:#ff6f59;--coralbg:light-dark(#ffe7e2,#3d1f1a);--coralink:light-dark(#8a2414,#ffb4a6);--s1:light-dark(#257de0,#338ced)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
-h1{font-size:clamp(32px,4.4vw,46px)}
-h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:6px}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4vw,42px)}
+h2{font-size:clamp(22px,2.6vw,30px);text-wrap:balance}
 h3{font-size:17px;margin-bottom:8px}
 a{color:inherit}
 button,select,input,textarea{font:inherit;color:inherit}
-.band{padding:clamp(24px,3.4vw,48px) max(5vw,16px)}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.top{background:var(--deep);color:#f2f8f5}
-.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 32px;align-items:end}
-.top p{margin:10px 0 0;max-width:62ch;color:#cfe3dc}
+.top{background:var(--deep);color:#f2f8f5;padding-bottom:0}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 32px;align-items:end}
+.top p{margin:8px 0 0;max-width:64ch;color:#cfe3dc}
 .meta{display:grid;gap:6px;justify-items:end;text-align:right;font-size:14px;color:#cfe3dc}
-.meta b{color:#e6f5c8;font-weight:600}
+.meta b{color:#e6f5c8}
 .series{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .series input[type=text]{background:#0b5a4d;border:1px solid #3c7d70;border-radius:8px;padding:8px 10px;color:#fff;width:15em;font-size:16px}
-.desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.25fr);gap:18px;align-items:start}
-.col{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:14px}
-.step{display:flex;gap:10px;align-items:baseline}
-.step span{flex:none;width:26px;height:26px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font:600 14px Inter}
-.step h3{margin:0}
+.tabs{display:flex;gap:4px;overflow-x:auto;margin-top:22px;grid-column:1/-1;scrollbar-width:thin}
+.tab{flex:none;border:0;background:transparent;color:#cfe3dc;padding:12px 14px;border-radius:10px 10px 0 0;font-weight:600;cursor:pointer;min-height:44px;font-size:15px}
+.tab[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+.tab:hover{color:#fff}.tab[aria-pressed=true]:hover{color:var(--ink)}
+.brief{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;align-items:start}
+.dek{color:var(--mute);margin:6px 0 14px;max-width:70ch}
+.finding{font:700 clamp(19px,2vw,23px)/1.3 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;margin:0 0 12px;text-wrap:pretty}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:36px}
-.chip[aria-pressed=true]{background:var(--lime);color:var(--limeink);border-color:color-mix(in srgb,var(--limeink) 40%,transparent);font-weight:600}
-.chip:focus-visible,.btn:focus-visible,.pick:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
-.list{display:grid;gap:6px;max-height:440px;overflow:auto;padding-right:4px}
-.pick{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;cursor:pointer}
-.pick[aria-pressed=true]{background:var(--lime);color:var(--limeink);border-color:transparent}
-.pick small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
-.pick[aria-pressed=true] small{color:inherit;opacity:.8}
-.pick .tag{font-size:12px;font-weight:600;color:var(--deep2);background:var(--lime);border-radius:6px;padding:1px 6px;margin-left:6px}
-.field{display:grid;gap:6px}
-.field label{font-size:14px;font-weight:600}
-select,input[type=text],input[type=number],input[type=url],textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-size:16px;width:100%}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:38px}
+.chip[aria-pressed=true]{background:var(--lime);color:var(--limeink);border-color:transparent;font-weight:600}
+.tab:focus-visible,.chip:focus-visible,.btn:focus-visible,.pick:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
+.ct{font-size:15px;font-weight:600;margin:14px 0 4px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;margin:4px 0}
+.legend span{display:flex;gap:6px;align-items:center}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;flex:none;margin-right:4px;vertical-align:-1px}
+.fig{position:relative;height:380px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 4px 14px rgb(0 0 0/.14);display:none;white-space:nowrap;z-index:2}
+.note{font-size:13px;color:var(--mute);margin:0}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 14px;font-weight:600;cursor:pointer;min-height:44px;font-size:15px}
 .btn.main{background:var(--deep);border-color:var(--deep);color:#fff}
-.btn:active{transform:translateY(1px)}
-.note{font-size:13px;color:var(--mute);margin:0}
-.eq{display:grid;gap:4px;font-size:14px}
-.eq div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:4px 0}
-.eq b{white-space:nowrap;font-variant-numeric:tabular-nums}
-/* post preview */
-.post{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 0 var(--line)}
+.btn.sm{min-height:36px;padding:6px 10px;font-size:14px}
+.imgout img{width:100%;max-width:420px;border:1px solid var(--line);border-radius:8px;display:block;margin-top:10px}
+.side{display:grid;gap:22px}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.facts label{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;cursor:pointer;font-size:15px}
+.facts input{width:18px;height:18px;margin-top:3px}
+.facts small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.eng{display:grid;gap:3px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+.eng code{font:13px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;color:var(--mute)}
+.eng span{font-weight:700}
+.tbl{overflow-x:auto;max-height:340px;overflow-y:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sec{border-top:1px solid var(--line)}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:start}
+.col{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px}
+.step{display:flex;gap:10px;align-items:baseline}
+.step span{flex:none;width:26px;height:26px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font:600 14px Inter}
+.step h3{margin:0}
+.list{display:grid;gap:6px;max-height:420px;overflow:auto;padding-right:4px}
+.pick{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.pick[aria-pressed=true]{background:var(--lime);color:var(--limeink);border-color:transparent}
+.pick small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.pick[aria-pressed=true] small{color:inherit;opacity:.85}
+.pick .tag{font-size:12px;font-weight:600;color:var(--limeink);background:var(--lime);border-radius:6px;padding:1px 6px;margin-left:6px}
+select,input[type=text],input[type=number],textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-size:16px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:12px}
 .ph{display:flex;gap:10px;align-items:center;padding:14px 16px 6px}
-.av{width:44px;height:44px;border-radius:50%;background:var(--deep);color:#e6f5c8;display:grid;place-items:center;font:700 16px "Inter Tight"}
+.av{width:44px;height:44px;border-radius:50%;background:var(--deep);color:#e6f5c8;display:grid;place-items:center;font:700 15px "Inter Tight"}
 .ph b{display:block;font-size:15px}.ph small{color:var(--mute);font-size:13px}
-.post textarea{border:0;border-radius:0;background:transparent;min-height:380px;resize:vertical;padding:8px 16px;line-height:1.5;font-size:15px}
+.post textarea{border:0;border-radius:0;background:transparent;width:100%;min-height:420px;resize:vertical;padding:8px 16px;line-height:1.5;font-size:15px}
 .fold{margin:0 16px;border-top:1px dashed var(--mute);font-size:12px;color:var(--mute);padding-top:2px}
-.poll{margin:8px 16px 12px;border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:8px}
-.poll div{border:1px solid var(--s1);color:var(--s1);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px;display:flex;justify-content:space-between}
-.poll div small{font-weight:400;color:var(--mute)}
+.poll{margin:8px 16px 12px;border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:8px;font-size:14px}
+.poll small{font-weight:400;color:var(--mute)}
+.poll div{border:1px solid var(--s1);color:var(--s1);border-radius:999px;padding:6px 14px;font-weight:600;display:flex;justify-content:space-between}
 .pf{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
-.warn{background:var(--coralbg);color:var(--coralink);border-radius:8px;padding:8px 10px;font-size:14px}
-.ok{background:var(--lime);color:var(--limeink);border-radius:8px;padding:8px 10px;font-size:14px}
+.warn{background:var(--coralbg);color:var(--coralink);border-radius:8px;padding:6px 10px;font-size:14px}
+.ok{background:var(--lime);color:var(--limeink);border-radius:8px;padding:6px 10px;font-size:14px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--deep);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .toast.on{opacity:1}
-/* data desk */
-.data{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start}
-.fig{position:relative;height:360px}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-svg text{font:13px Inter,sans-serif;fill:var(--mute)}
-svg .lab{font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
-.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 4px 14px rgb(0 0 0/.12);display:none;white-space:nowrap}
-.legend{display:flex;gap:6px;flex-wrap:wrap}
-.legend label{display:flex;gap:6px;align-items:center;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:6px 10px;cursor:pointer;min-height:36px}
-.sw{width:12px;height:12px;border-radius:3px;flex:none}
-.nug{display:grid;gap:8px}
-.nug button{text-align:left}
-.imgout img{width:100%;max-width:420px;border:1px solid var(--line);border-radius:8px;display:block}
-.tbl{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{font-weight:600;color:var(--mute)}
-td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+.eq{display:grid;gap:4px;font-size:14px;margin-top:10px}
+.eq div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:4px 0}
+.eq small{display:block;color:var(--mute);font-size:12px}
+.eq b{white-space:nowrap;font-variant-numeric:tabular-nums}
 .bars{display:grid;gap:6px}
-.bar{display:grid;grid-template-columns:12em minmax(0,1fr) 2.5em;gap:8px;align-items:center;font-size:14px}
+.bar{display:grid;grid-template-columns:11em minmax(0,1fr) 2em;gap:8px;align-items:center;font-size:14px}
 .bar i{display:block;height:12px;border-radius:0 4px 4px 0;background:var(--s1)}
-.three{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
-.sec{border-top:1px solid var(--line)}
-.sec>.wrap>p.lead{margin:0 0 18px;color:var(--mute);max-width:70ch}
-@media(max-width:1060px){.desk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.col.out{grid-column:1/-1;order:-1}}
-@media(max-width:860px){.data,.three{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.top .wrap{grid-template-columns:minmax(0,1fr)}.meta{justify-items:start;text-align:left}.series{justify-content:flex-start}.desk{grid-template-columns:minmax(0,1fr)}.post textarea{min-height:320px}.bar{grid-template-columns:7.5em minmax(0,1fr) 2.2em}.fig{height:300px}}
+.bar b{text-align:right}
+@media(max-width:1060px){.desk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.col.out{grid-column:1/-1}.tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:860px){.brief,.tools{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.top .wrap{grid-template-columns:minmax(0,1fr)}.meta{justify-items:start;text-align:left}.series{justify-content:flex-start}.desk{grid-template-columns:minmax(0,1fr)}.fig{height:320px}.post textarea{min-height:340px}.bar{grid-template-columns:8em minmax(0,1fr) 2em}}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
 </head>
@@ -116,114 +122,97 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="wrap">
     <div>
       <h1>Energy post studio</h1>
-      <p>Pick a story from this week's energy news, explain it with something everyone has at home, and back it with data. Out comes a LinkedIn draft for your series.</p>
+      <p>Nine beats, each with live data, sourced facts and worked numbers. Pick one, relate it to something everyone has at home, and get a LinkedIn draft for your series.</p>
     </div>
     <div class="meta">
       <div class="series"><label for="seriesName">Series</label><input id="seriesName" type="text" value="Energy in everyday things"></div>
       <div>Next post: <b id="epNo">#1</b></div>
       <div id="fresh"></div>
     </div>
+    <nav class="tabs" id="tabs" aria-label="Topics"></nav>
   </div>
 </header>
 
 <main>
-<section class="band" aria-label="Post builder">
+<section class="band" aria-label="Topic brief">
+  <div class="wrap brief">
+    <div>
+      <p class="dek" id="dek"></p>
+      <p class="finding" id="finding" aria-live="polite"></p>
+      <div class="chips" id="chartTabs" role="group" aria-label="Charts for this topic"></div>
+      <p class="ct" id="chartTitle"></p>
+      <div id="legend"></div>
+      <div class="fig" id="fig"><svg id="chart" role="img"></svg><div class="tip" id="tip"></div></div>
+      <p class="note" id="chartSrc" style="margin-top:8px"></p>
+      <div class="row" style="margin-top:10px"><button class="btn" id="makeImg">Make post image</button><button class="btn" id="showTable">Show the numbers</button></div>
+      <div class="tbl" id="tableView" hidden></div>
+      <div class="imgout" id="imgOut"></div>
+    </div>
+    <div class="side">
+      <div>
+        <h3>Key facts</h3>
+        <p class="note" style="margin-bottom:10px">Ticked facts go into your draft. Each one links to its source.</p>
+        <ul class="facts" id="facts"></ul>
+      </div>
+      <div>
+        <h3>Engineering numbers</h3>
+        <div style="display:grid;gap:8px" id="eng"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-label="Post builder">
   <div class="wrap desk">
     <div class="col">
-      <div class="step"><span>1</span><h3>Pick a topic from the news</h3></div>
-      <div class="chips" id="themes" role="group" aria-label="News themes"></div>
-      <div class="list" id="news" role="list"></div>
-      <details>
-        <summary>Or write your own topic</summary>
-        <div class="field" style="margin-top:8px"><label for="ownTitle">Topic or headline</label><input id="ownTitle" type="text" placeholder="e.g. Our hotel cut chiller power by 18%"></div>
-        <div class="field" style="margin-top:8px"><label for="ownUrl">Link (optional)</label><input id="ownUrl" type="url" placeholder="https://"></div>
-        <button class="btn" id="useOwn" style="margin-top:8px">Use this topic</button>
-      </details>
+      <div class="step"><span>1</span><h3>Add a news hook (optional)</h3></div>
+      <p class="note" id="headsWhen"></p>
+      <div class="list" id="heads"></div>
     </div>
-
     <div class="col">
       <div class="step"><span>2</span><h3>Relate it to an everyday object</h3></div>
-      <div class="list" id="objects" style="max-height:300px"></div>
+      <div class="list" id="objects" style="max-height:290px"></div>
       <div class="step"><span>3</span><h3>Choose the format</h3></div>
       <div class="chips" id="formats" role="group" aria-label="Post format"></div>
       <p class="note" id="formatHelp"></p>
-      <div class="step"><span>4</span><h3>Add the data</h3></div>
-      <div class="field"><label for="nugget">Data point</label><select id="nugget"></select></div>
-      <div id="eqBox"></div>
     </div>
-
     <div class="col out">
-      <div class="step"><span>5</span><h3>Your draft</h3></div>
+      <div class="step"><span>4</span><h3>Your draft</h3></div>
       <div class="post">
-        <div class="ph"><div class="av" aria-hidden="true">You</div><div><b>You</b><small id="postSub">Energy in everyday things · #1</small></div></div>
+        <div class="ph"><div class="av" aria-hidden="true">You</div><div><b>You</b><small id="postSub"></small></div></div>
         <textarea id="draft" aria-label="Post text, editable" spellcheck="true"></textarea>
-        <div class="fold" id="fold">The feed shows about the first 210 characters before “…see more”. Make that opening count.</div>
+        <div class="fold">The feed shows about the first 210 characters before “…see more”.</div>
         <div id="pollBox"></div>
-        <div class="pf"><span id="count">0 / 3,000 characters</span><span id="blanks"></span></div>
+        <div class="pf"><span id="count"></span><span id="blanks"></span></div>
       </div>
       <div id="linkBox"></div>
       <div class="row">
         <button class="btn main" id="copyPost">Copy post</button>
-        <button class="btn" id="copyPrompt" title="A detailed brief to paste into Claude for a polished version">Copy brief for Claude</button>
+        <button class="btn" id="copyPrompt">Copy brief for Claude</button>
         <button class="btn" id="save">Save to series</button>
         <button class="btn" id="reset">Rebuild draft</button>
       </div>
-      <p class="note">Edits stay in this browser. “Rebuild draft” starts again from your choices. Fill every [bracket] with your own experience before posting; the studio never invents results.</p>
+      <p class="note">Fill every [bracket] with your own experience before posting; the studio never invents results. Edits stay in this browser.</p>
     </div>
   </div>
 </section>
 
-<section class="band sec" aria-labelledby="dataH">
-  <div class="wrap">
-    <h2 id="dataH">Data desk</h2>
-    <p class="lead" id="dataLead"></p>
-    <div class="data">
-      <div>
-        <div class="row" style="margin-bottom:10px">
-          <select id="metric" aria-label="Metric" style="width:auto;max-width:100%"></select>
-        </div>
-        <div class="legend" id="countries" style="margin-bottom:8px"></div>
-        <h3 id="chartTitle"></h3>
-        <div class="fig" id="fig"><svg id="chart" role="img"></svg><div class="tip" id="tip"></div></div>
-        <p class="note" id="chartSrc"></p>
-        <div class="row" style="margin-top:10px"><button class="btn" id="makeImg">Make post image</button><button class="btn" id="useTrend">Use trend in draft</button></div>
-        <div class="imgout" id="imgOut" style="margin-top:10px"></div>
-        <h3 style="margin-top:22px">Ready-made data points</h3>
-        <p class="note" style="margin-bottom:8px">Computed straight from the dataset. Click one to put it in your draft and chart it.</p>
-        <div class="nug" id="nugs"></div>
-      </div>
-      <div>
-        <h3>Everyday translator</h3>
-        <div class="row">
-          <input id="trVal" type="number" value="45" step="any" aria-label="Amount" style="width:8em">
-          <select id="trUnit" aria-label="Unit" style="width:auto"></select>
-        </div>
-        <div class="eq" id="trOut" style="margin-top:10px"></div>
-        <p class="note" style="margin-top:8px">Typical Indian household figures, rounded. Every line shows its sum so you can quote it. Edit <code>data/everyday.js</code> to use your own.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band sec" aria-labelledby="logH">
-  <div class="wrap three">
+<section class="band sec" aria-label="Tools and series log">
+  <div class="wrap tools">
     <div>
-      <h2 id="logH">Your series</h2>
-      <p class="note" style="margin-bottom:10px">Saved in this browser only. Mark a post as published once it is live.</p>
-      <div class="tbl"><table class="stack"><thead><tr><th>#</th><th>Saved</th><th>Format</th><th>Topic</th><th>Object</th><th>Live</th><th></th></tr></thead><tbody id="log"></tbody></table></div>
+      <h3>Everyday translator</h3>
+      <div class="row"><input id="trVal" type="number" value="45" step="any" aria-label="Amount" style="width:8em"><select id="trUnit" aria-label="Unit"></select></div>
+      <div class="eq" id="trOut"></div>
+      <p class="note" style="margin-top:8px">Typical Indian household figures, rounded; each line shows its sum.</p>
+    </div>
+    <div>
+      <h3>Your series</h3>
+      <div class="tbl" style="max-height:none"><table><thead><tr><th class="n">#</th><th>Saved</th><th>Format</th><th>Topic</th><th>Live</th><th></th></tr></thead><tbody id="log"></tbody></table></div>
     </div>
     <div>
       <h3>Format balance</h3>
       <div class="bars" id="balance"></div>
-      <h3 style="margin-top:22px">A weekly rhythm that works</h3>
-      <table><tbody>
-        <tr><th>Mon</th><td>Current affairs: last week's biggest headline, explained with an object</td></tr>
-        <tr><th>Tue</th><td>Poll: one question, four options, from the same theme</td></tr>
-        <tr><th>Wed</th><td>Learning &amp; application: one concept and what to do with it this week</td></tr>
-        <tr><th>Thu</th><td>Case study from your own projects, with measured numbers</td></tr>
-        <tr><th>Fri</th><td>Thought or future: your view, backed by a trend chart</td></tr>
-      </tbody></table>
-      <p class="note" style="margin-top:8px">Post the link to the source in the first comment: LinkedIn tends to show posts with outside links to fewer people.</p>
+      <p class="note" style="margin-top:12px">Put source links in the first comment: LinkedIn tends to show posts with outside links to fewer people.</p>
     </div>
   </div>
 </section>
@@ -231,8 +220,10 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="data/stats.js"></script>
+<script src="data/deep.js"></script>
 <script src="data/news.js"></script>
 <script src="data/everyday.js"></script>
+<script src="data/topics.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
