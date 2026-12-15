@@ -1,0 +1,32 @@
+# Lint, type-check, test and build CEM Prep on every PR that touches it.
+name: CEM Prep CI
+
+on:
+  pull_request:
+    paths:
+      - "cem-prep/**"
+      - ".github/workflows/cem-prep-ci.yml"
+  push:
+    branches: [main]
+    paths:
+      - "cem-prep/**"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: cem-prep
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: cem-prep/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
