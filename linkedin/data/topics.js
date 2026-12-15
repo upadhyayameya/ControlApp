@@ -5,6 +5,7 @@
 window.TOPICS = [
   {
     id: "india-power", label: "India power", theme: "india-power", objects: ["local-train", "tap-bucket"],
+    story: {"quiz": {"q": "India hit a record 270.82 GW of power demand on 21 May 2026. How many 1.5-ton ACs is that, all running at once?", "options": ["18 lakh", "1.8 crore", "18 crore", "180 crore"], "answer": 2, "big": "18 crore ACs", "why": "270.82 GW ÷ 1.5 kW per AC ≈ 18 crore. India's record peak is, above all, a cooling story.", "source": "Ministry of Power via News On AIR"}, "pict": {"n": 50, "icon": "bolt", "label": "Half of India's installed power capacity is now non-fossil: 242.8 of 484.8 GW (June 2025)."}, "ask": "Half of the capacity is clean, yet coal still makes most of the units. What closes that gap fastest: storage, transmission, or demand that follows the sun?"},
     dek: "India's demand keeps setting records, coal still does most of the work, and solar is growing fastest.",
     charts: ["in-mix", "in-demand", "in-states"],
     facts: [
@@ -19,6 +20,7 @@ window.TOPICS = [
   },
   {
     id: "usa", label: "USA", theme: "usa", objects: ["tap-bucket", "restaurant-bill"],
+    story: {"quiz": {"q": "How much faster is US electricity use expected to grow in 2026 than its 2005–2019 average?", "options": ["About the same", "2× faster", "5× faster", "19× faster"], "answer": 3, "big": "19× faster", "why": "EIA expects 1.9% growth in 2026, against 0.1% a year in 2005–2019. Data centres are the main driver.", "source": "US EIA"}, "pict": {"n": 79, "icon": "sun", "label": "79 of every 100 GW of new US capacity planned for 2026 are solar (51%) or batteries (28%)."}, "ask": "The US is meeting its data-centre boom mostly with solar and batteries. Could India's grid do the same?"},
     dek: "After 15 flat years, US electricity demand is growing again, driven by data centres, and bills are rising.",
     charts: ["us-price", "us-states", "us-mix", "us-demand"],
     facts: [
@@ -32,6 +34,7 @@ window.TOPICS = [
   },
   {
     id: "world", label: "World energy", theme: "world", objects: ["terrace-clothes", "car-mileage"],
+    story: {"quiz": {"q": "In 2025, which source made the most of the world's electricity?", "options": ["Coal", "Renewables", "Gas", "Nuclear"], "answer": 1, "big": "Renewables, 33.8%", "why": "Renewables supplied 33.8% of the world's electricity in 2025, just ahead of coal at 33.0%. It's the first time.", "source": "Ember, Global Electricity Review 2026"}, "pict": {"n": 34, "icon": "sun", "label": "34 of every 100 units of the world's electricity came from renewables in 2025."}, "ask": "Renewables just overtook coal worldwide; in India coal still makes about two-thirds. How many years until India crosses that line?"},
     dek: "In 2025, renewables overtook coal as the world's largest source of electricity.",
     charts: ["w-coal-re", "w-solar", "co2-pc"],
     facts: [
@@ -44,6 +47,7 @@ window.TOPICS = [
   },
   {
     id: "ai", label: "AI & data centres", theme: "ai", objects: ["restaurant-bill", "fridge"],
+    story: {"quiz": {"q": "A data centre with a PUE of 1.54 draws how much power for every 1 kW its servers use?", "options": ["1 kW", "1.54 kW", "2 kW", "0.54 kW"], "answer": 1, "big": "1.54 kW", "why": "The extra 0.54 kW goes on cooling, power conversion and lighting. 1.54 was the industry average in 2025.", "source": "Uptime Institute, Global Data Center Survey 2025"}, "pict": {"n": 35, "icon": "bolt", "label": "35 of every 100 units a typical data centre draws (0.54 of 1.54) never reach a server."}, "ask": "Every 0.1 of PUE on a 100 MW site is worth crores a year. So why has the industry average been stuck near 1.5 for six years?"},
     dek: "Data centres are the fastest-growing big electricity user; cooling and PUE decide how much of that is overhead.",
     charts: ["ai-iea", "ai-us", "ai-pue"],
     factCharts: [
@@ -62,6 +66,7 @@ window.TOPICS = [
   },
   {
     id: "regulation", label: "Regulations", theme: "regulation", objects: ["puc", "health-checkup", "customs"],
+    story: {"quiz": {"q": "From FY27, how many listed Indian companies must have their BRSR Core sustainability data assured?", "options": ["150", "250", "500", "1,000"], "answer": 3, "big": "1,000 companies", "why": "SEBI's glide path: the top 150 listed companies in FY24, 250 in FY25, 500 in FY26 and 1,000 in FY27.", "source": "SEBI circular, 28 March 2025"}, "pict": {"n": 99, "icon": "dot", "label": "Over 99% of in-scope CBAM emissions stay covered, even after the EU exempted about 182,000 small importers."}, "ask": "Carbon reporting is now a compliance line, not a CSR page. Is your plant's energy data good enough to be audited?"},
     dek: "Carbon targets, border taxes, disclosure and building codes are all moving from voluntary to mandatory.",
     charts: ["reg-timeline"],
     factCharts: [
@@ -89,6 +94,7 @@ window.TOPICS = [
   },
   {
     id: "tariffs", label: "Electricity tariffs", theme: "tariffs", objects: ["auto-fare", "washing-machine", "local-train"],
+    story: {"quiz": {"q": "Under India's time-of-day rules, how much cheaper must solar-hour power be than the normal tariff for C&I users?", "options": ["At least 5%", "At least 10%", "At least 20%", "At least 50%"], "answer": 2, "big": "At least 20%", "why": "Solar hours at least 20% below the normal rate, peak hours at least 20% above it. Peak power can cost 1.5× midday power.", "source": "PIB / Ministry of Power, Electricity (Rights of Consumers) Amendment Rules 2023"}, "pict": {"n": 40, "icon": "bolt", "label": "At least 40 points of the normal rate separate the solar-hour and peak tariffs (−20% vs +20%)."}, "ask": "If your peak power cost 1.5× your midday power, which loads would you move first?"},
     dek: "The same unit of electricity can cost several times more at 7 pm than at 2 pm, and tariffs are starting to say so.",
     charts: ["t-iex", "us-states", "us-price"],
     facts: [
@@ -103,6 +109,7 @@ window.TOPICS = [
   },
   {
     id: "efficiency", label: "Efficiency & audits", theme: "efficiency", objects: ["fan-regulator", "fridge", "health-checkup", "weighing-scale"],
+    story: {"quiz": {"q": "Slow a fan or pump down to 80% speed. Roughly what share of full power does it now need?", "options": ["80%", "64%", "51%", "20%"], "answer": 2, "big": "About 51%", "why": "Fan and pump power follows the cube of speed: 0.8³ = 0.51. That's the whole case for VFDs (ideal case; real savings are a little lower).", "source": "Fan and pump affinity laws"}, "pict": {"n": 51, "icon": "bolt", "label": "A fan at 80% speed needs only about 51 units of power for every 100 at full speed."}, "ask": "Most AHUs and pumps I see still run flat out, with a damper or valve doing the throttling. Why do you think that is?"},
     dek: "The cheapest unit is the one you don't use: motors, chillers and controls are where the savings are.",
     charts: ["e-affinity", "e-chiller", "ai-pue"],
     facts: [
@@ -117,6 +124,7 @@ window.TOPICS = [
   },
   {
     id: "carbon", label: "Carbon & compliance", theme: "carbon", objects: ["car-mileage", "customs", "data-plan", "puc"],
+    story: {"quiz": {"q": "About how much CO₂ does India's grid emit for every unit (kWh) of electricity you use?", "options": ["71 g", "350 g", "710 g", "1.5 kg"], "answer": 2, "big": "≈ 710 g per unit", "why": "CEA puts the grid emission factor at 0.710 t CO₂/MWh for FY2024-25. A building using 10 lakh units a year has about 710 t of Scope 2 emissions.", "source": "Central Electricity Authority, CO₂ Baseline Database v21.0"}, "pict": {"n": 47, "icon": "dot", "label": "India aims to cut the emissions intensity of its GDP by 47% from 2005 levels by 2035."}, "ask": "Your electricity bill is now also your carbon bill. Does your company track kWh and tonnes of CO₂ on the same sheet?"},
     dek: "Where and when you use a unit of electricity decides its carbon, and buyers, lenders and the EU are starting to ask.",
     charts: ["c-states", "c-grid", "co2-pc"],
     facts: [
@@ -130,6 +138,7 @@ window.TOPICS = [
   },
   {
     id: "renewables", label: "Power & renewables", theme: "renewables", objects: ["terrace-clothes", "water-tank", "power-bank"],
+    story: {"quiz": {"q": "How much solar capacity did India add in FY2025-26?", "options": ["4.5 GW", "15 GW", "44.6 GW", "100 GW"], "answer": 2, "big": "44.61 GW", "why": "A record 44.61 GW of solar and 6.05 GW of wind. Non-fossil additions totalled 55.3 GW, against 29.5 GW the year before.", "source": "MNRE, via PIB"}, "pict": {"n": 81, "icon": "sun", "label": "81 of every 100 GW of non-fossil capacity India added in FY26 were solar (44.61 of 55.3 GW)."}, "ask": "India is adding solar faster than ever, yet the evening peak still runs on coal. Is storage the next bottleneck?"},
     dek: "India added record solar in FY26; storage is the next bottleneck, because the sun sets at the evening peak.",
     charts: ["r-cap", "r-states", "r-share"],
     facts: [
@@ -144,6 +153,7 @@ window.TOPICS = [
   },
   {
     id: "water", label: "Water & cities", theme: "water", objects: ["tanker", "leaky-pipe"],
+    story: {"quiz": {"q": "Mumbai supplies about 4,100 million litres of water a day. How much of it is lost or never billed?", "options": ["About 5%", "About 15%", "About 34%", "About 50%"], "answer": 2, "big": "≈ 1,394 million litres a day", "why": "About 34% of Mumbai's supply is lost or unbilled, mostly theft and faulty meters. The Netherlands loses 6.5%.", "source": "BMC via Free Press Journal (Oct 2026); EurEau 2026"}, "pict": {"n": 34, "icon": "drop", "label": "34 of every 100 litres Mumbai supplies are lost or never billed."}, "ask": "Before the next dam or desalination plant, should a city have to fix its own losses first?"},
     dek: "Navi Mumbai goes to one morning water slot from 11 December, after a year of cuts. Every fix on the table, from mending leaks to desalination, has a price in kWh.",
     charts: ["w-morbe", "w-nrw", "w-energy", "w-limits"],
     factCharts: [

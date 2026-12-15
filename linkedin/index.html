@@ -98,6 +98,15 @@ select,input[type=text],input[type=number],textarea{background:var(--card);borde
 .poll small{font-weight:400;color:var(--mute)}
 .poll div{border:1px solid var(--s1);color:var(--s1);border-radius:999px;padding:6px 14px;font-weight:600;display:flex;justify-content:space-between}
 .pf{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.car{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:28px;align-items:start}
+.car .stage{aspect-ratio:4/5;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;touch-action:pan-y;cursor:grab}
+.car .stage svg{display:block}
+.car .nav{display:flex;align-items:center;gap:10px;margin-top:10px}
+.car .nav span{flex:1;text-align:center;font-size:14px;color:var(--mute)}
+#carPick{display:flex;flex-wrap:wrap;gap:8px}
+#carPick label{display:inline-flex;align-items:center;gap:6px}
+#carQuiz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+@media (max-width:760px){.car{grid-template-columns:1fr}}
 .warn{background:var(--coralbg);color:var(--coralink);border-radius:8px;padding:6px 10px;font-size:14px}
 .ok{background:var(--lime);color:var(--limeink);border-radius:8px;padding:6px 10px;font-size:14px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--deep);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
@@ -158,6 +167,24 @@ select,input[type=text],input[type=number],textarea{background:var(--card);borde
         <h3>Engineering numbers</h3>
         <div style="display:grid;gap:8px" id="eng"></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-label="Infographic carousel">
+  <div class="wrap car">
+    <div>
+      <div class="stage" id="carStage" tabindex="0" aria-label="Carousel preview: swipe or use the arrow keys"></div>
+      <div class="nav"><button class="btn" id="carPrev" aria-label="Previous slide">←</button><span id="carPos"></span><button class="btn" id="carNext" aria-label="Next slide">→</button></div>
+    </div>
+    <div>
+      <div class="step"><span>★</span><h3>Infographic carousel</h3></div>
+      <p class="note">A swipeable LinkedIn document post: a quiz to guess, the answer, 100 icons, the chart, the everyday version, the maths, and a question to argue about. It follows the topic, chart, facts and object you pick. LinkedIn can't run interactive graphics in a post; a carousel, with readers guessing in the comments, is the closest it gets.</p>
+      <div id="carQuiz"></div>
+      <h3 style="margin-top:18px">Slides to include</h3>
+      <div id="carPick"></div>
+      <div class="row" style="margin-top:16px"><button class="btn main" id="carPdf">Download PDF for LinkedIn</button><button class="btn" id="carPng">Download this slide (PNG)</button></div>
+      <p class="note">On LinkedIn: Start a post → More (…) → Add a document → upload the PDF and give it a title such as the quiz question. Pair it with the <b>Carousel quiz</b> format below. 1080 × 1350 px slides.</p>
     </div>
   </div>
 </section>
@@ -225,5 +252,6 @@ select,input[type=text],input[type=number],textarea{background:var(--card);borde
 <script src="data/everyday.js"></script>
 <script src="data/topics.js"></script>
 <script src="app.js"></script>
+<script src="carousel.js"></script>
 </body>
 </html>
