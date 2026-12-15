@@ -805,3 +805,5 @@ a.src { font-size: 0.75rem; color: var(--ink-3); text-decoration: underline; tex
 .slegend li { display: inline-flex; align-items: center; gap: 6px; }
 .slegend b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .sw { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.energy-sec[hidden] { display: none !important; }
+.en-tabs { margin-bottom: 12px; }
