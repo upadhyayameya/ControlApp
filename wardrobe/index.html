@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Our Closet</title>
+  <meta name="description" content="Our shared wardrobe: every piece of clothing and accessory, a trial room to try outfits on, and saved looks for every occasion." />
+  <meta name="theme-color" content="#2b2320" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home" aria-label="Our Closet, home">
+      <img src="icon.svg" alt="" width="28" height="28" />
+      <span>Our Closet</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#home" data-nav="home">Today</a>
+      <a href="#closet" data-nav="closet">Closet</a>
+      <a href="#trial" data-nav="trial">Trial room</a>
+      <a href="#looks" data-nav="looks">Looks</a>
+      <a href="#trips" data-nav="trips">Trips</a>
+      <a href="#insights" data-nav="insights">Insights</a>
+      <a href="#settings" data-nav="settings" aria-label="Settings">Settings</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <nav class="bottom-nav" aria-label="Sections">
+    <a href="#home" data-nav="home"><span aria-hidden="true">☀️</span>Today</a>
+    <a href="#closet" data-nav="closet"><span aria-hidden="true">👚</span>Closet</a>
+    <a href="#trial" data-nav="trial"><span aria-hidden="true">🪞</span>Try on</a>
+    <a href="#looks" data-nav="looks"><span aria-hidden="true">✨</span>Looks</a>
+    <a href="#more" data-nav="more"><span aria-hidden="true">☰</span>More</a>
+  </nav>
+
+  <dialog id="dlg" aria-labelledby="dlg-title"><div id="dlg-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p style="padding:2rem">Our Closet needs JavaScript turned on.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
