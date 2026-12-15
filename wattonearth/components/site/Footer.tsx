@@ -38,7 +38,6 @@ export function Footer() {
             <li><Link href="/check" className="hover:text-fg">Energy &amp; Carbon Check</Link></li>
             <li><Link href="/tracker" className="hover:text-fg">Regulation Tracker</Link></li>
             <li><Link href="/news" className="hover:text-fg">News</Link></li>
-            <li><Link href="/cem" className="hover:text-fg">CEM Exam Prep</Link></li>
             <li><Link href="/about" className="hover:text-fg">About</Link></li>
             <li><Link href="/contact" className="hover:text-fg">Contact</Link></li>
             <li><Link href="/privacy" className="hover:text-fg">Privacy</Link></li>
