@@ -181,10 +181,21 @@ function pdf(jpegs) {
   return new Blob(parts, { type: "application/pdf" });
 }
 const slug = () => `${topic().id}-${new Date().toISOString().slice(0, 10)}`;
-function download(href, name) { const a = document.createElement("a"); a.href = href; a.download = name; document.body.append(a); a.click(); a.remove(); }
+// Inside the Claude artifact viewer, files go through the platform's downloads capability;
+// opened from disk, a plain download link works.
+let dl = null; window.claude?.use?.("downloads").then((n) => { dl = n; }, () => {});
+async function download(data, name) {
+  const blob = typeof data === "string" ? new Blob([b64bytes(data)], { type: data.slice(5, data.indexOf(";")) }) : data;
+  if (dl) {
+    try { await dl.save({ filename: name, data: blob }); return true; }
+    catch (e) { if (e?.code !== "declined") toast(e?.code === "host_unavailable" ? "This app can't save files: open the studio in a browser" : "Couldn't save the file here"); return false; }
+  }
+  if (window.claude) { toast("Saving files isn't available in this view"); return false; }
+  const url = URL.createObjectURL(blob), a = document.createElement("a"); a.href = url; a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000); return true;
+}
 $("carPdf").addEventListener("click", async () => {
   const live = liveSlides(); $("carPdf").disabled = true; $("carPdf").textContent = "Making the PDF…";
-  try { const jp = []; for (let i = 0; i < live.length; i++) jp.push(b64bytes(await raster(live[i].make(i + 1, live.length)))); const url = URL.createObjectURL(pdf(jp)); download(url, `carousel-${slug()}.pdf`); setTimeout(() => URL.revokeObjectURL(url), 60000); toast(`PDF ready: ${live.length} slides. Upload it on LinkedIn as a document.`); }
+  try { const jp = []; for (let i = 0; i < live.length; i++) jp.push(b64bytes(await raster(live[i].make(i + 1, live.length)))); if (await download(pdf(jp), `carousel-${slug()}.pdf`)) toast(`PDF saved: ${live.length} slides. Upload it on LinkedIn as a document.`); }
   catch { toast("Couldn't make the PDF in this browser"); }
   $("carPdf").disabled = false; $("carPdf").textContent = "Download PDF for LinkedIn";
 });
