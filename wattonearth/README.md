@@ -225,7 +225,7 @@ The home countdown stays in its "being confirmed" state until at least one CCTS 
 | Where | What |
 |---|---|
 | `lib/site.ts` → `email` | `hello@wattonearth.in` is a placeholder inbox |
-| `data/services.ts` → `priceLabel` (all 5 services) | `null`, so pages show "Fixed fee, confirmed in writing before we start" or similar. Set real prices, for example "From ₹1.5 lakh", when ready |
+| `data/services.ts` → `priceLabel` (all 13 services) | `null`, so pages show "Fixed fee, confirmed in writing before we start" or similar. Set real prices, for example "From ₹1.5 lakh", when ready |
 | `app/about/page.tsx` | Founder bio uses only the facts in the brief. Add surname, photo, credentials or LinkedIn if you want them |
 | `app/privacy/page.tsx` | Plain-language notice. Have it reviewed against the DPDP Act 2023 before launch |
 | `lib/check/exposure.ts` | Screening wording for CCTS/CBAM/BRSR/ECBC relevance. Review it against the notified sector lists and thresholds |
