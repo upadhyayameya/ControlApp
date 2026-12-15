@@ -1,6 +1,6 @@
 # Instagram carousel posts
 
-Four carousels (1080×1350 slides) in the same look as the intro reel, built from the dashboard data:
+Five carousels (1080×1350 slides) in the same look as the intro reel, built from the dashboard data:
 
 | post | slides | what |
 |---|---|---|
@@ -8,9 +8,10 @@ Four carousels (1080×1350 slides) in the same look as the intro reel, built fro
 | `02-bigger-bill` | 7 | Five cost overruns, original vs current |
 | `03-where-they-stand` | 4 | All projects by status and by sector |
 | `04-spotlight-versova-bandra-sea-link` | 7 | One project in depth |
+| `05-2026-wrapped` | 6 | The year: what opened, what missed a 2026 deadline, what's due by 31 Dec |
 
 ```bash
-node public-works/social/posts/build.cjs [outDir]   # default: public-works/social/posts/out (git-ignored)
+node public-works/social/posts/build.cjs [outDir] [slugPrefix]   # e.g. … out 05; default: public-works/social/posts/out (git-ignored)
 ```
 
 Each post folder gets `01.jpg`… and `caption.txt`. Figures are read from `public-works/data`, and the

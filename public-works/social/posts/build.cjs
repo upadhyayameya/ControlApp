@@ -57,6 +57,8 @@ const T = {
     `<div class="step ${k === o.items.length - 1 ? "last" : ""}"><em>${i[0]}</em><b>₹${inr(i[1])} cr</b></div>`).join('<div class="arrow">↓</div>')}</div>${o.note ? `<p class="note">${o.note}</p>` : ""}`,
   progress: (o) => `<div class="kick">${o.kicker}</div><h2>${o.title}</h2><div class="prog">${o.items.map((i) =>
     `<div class="pr"><div class="pl"><span>${i[0]}</span><b>${i[1]}%</b></div><span class="track"><i style="width:${i[1]}%"></i></span></div>`).join("")}</div>${o.note ? `<p class="note">${o.note}</p>` : ""}`,
+  score: (o) => `<div class="cover">${o.kicker ? `<div class="kick">${o.kicker}</div>` : ""}<h1>${o.title}</h1>${o.sub ? `<p class="sub">${o.sub}</p>` : ""}<div class="score">${o.rows.map((r) => `<div class="sc ${r[2]}"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div></div>`,
+  list: (o) => `<div class="kick">${o.kicker}</div><h2>${o.title}</h2><div class="list ${o.tone}">${o.items.map((i) => `<div class="li"><em>${i[0]}</em><div><b>${i[1]}</b>${i[2] ? `<span>${i[2]}</span>` : ""}</div></div>`).join("")}</div>${o.note ? `<p class="note" style="margin-top:26px">${o.note}</p>` : ""}`,
   cta: (o) => `<div class="cta"><div class="logo"><span class="deva">मुंबई सार्वजनिक कामे</span><span class="l1">MUMBAI</span><span class="l2">PUBLIC WORKS</span></div>
     <h2>${o.title}</h2><div class="acts">${o.acts.map((a) => `<div class="act"><span class="ic">${a[0]}</span><span>${a[1]}</span></div>`).join("")}</div></div>`,
 };
@@ -225,6 +227,84 @@ Do you live along the route? 👇
   });
 }
 
+// 5. 2026, wrapped (status as of the data's last check; post in the last week of December)
+{
+  const done = D.projects.filter((p) => /^2026/.test(p.completedDate || "")).map((p) => p.id).sort();
+  expect("projects completed in 2026", done.join(), "BMCI-02,BMCI-07,CENT-06,MORE-26,MUM-020,STATE-09");
+  const due = (id, date, status) => { const p = P(id); expect(`${id} current deadline`, p.revisedTargetDate || p.targetDate, date); expect(`${id} status`, p.status, status); return p; };
+  // Deadline in 2026 already passed, not finished
+  due("BMCS-02", "2026-04", "Delayed"); due("BMCS-10", "2026-05", "Delayed"); due("BMCS-15", "2026-06", "Delayed");
+  due("MORE-27", "2026-06", "Delayed"); due("STATE-02", "2026-09", "Delayed"); due("BMCI-08", "2026-11", "Delayed");
+  // Due by 31 December 2026
+  due("MUM-008", "2026-12", "Partially open"); due("MUM-007", "2026", "Delayed"); due("BMCI-03", "2026-12-31", "Delayed");
+  due("BMCS-17", "2026-12", "Delayed"); due("MORE-07", "2026-12", "In progress");
+  expect("Deonar progress note", P("BMCS-15").summary.includes("93% complete"), true);
+  expect("Mahalaxmi August status", /western deck was done/.test(P("BMCI-03").summary) && /165 m eastern span on railway land has not started/.test(DL["BMCI-03"].latest.what), true);
+  const src = "Status as of our last check (Nov–Dec 2026). Sources for every project on the site.";
+  posts.push({
+    slug: "05-2026-wrapped",
+    slides: [
+      [{ t: "score", kicker: "Year in review", title: "Mumbai's 2026,<br><span class='y'>wrapped.</span>", rows: [["6", "projects opened", "ok"], ["6", "missed a 2026 deadline", "bad"], ["5", "due by 31 December", "wait"]] }, src],
+      [{ t: "list", tone: "ok", kicker: "Opened in 2026", title: "What Mumbai got this year", items: [
+        ["Jan", "Khar–Borivali 6th rail line", "Last stretch, Kandivali–Borivali, done"],
+        ["Jan", "Bandra East skywalk", "680 m, station to BKC and the highway"],
+        ["Feb", "Bellasis bridge, Tardeo", "Rebuilt in about 15 months"],
+        ["Aug", "SCLR extension, Kurla–Vakola", "Completes the 10.3 km network"],
+        ["Oct", "Sion rail overbridge", "After missing May and August"],
+        ["Oct", "Vidyavihar rail overbridge", "First planned in 1991"]] }, "Sources: Free Press Journal; Mumbai Live; Swarajya; ThePrint (PTI)"],
+      [{ t: "facts", kicker: "Project of the year", title: "Bellasis bridge: <span class='y'>early.</span>", items: [["Jun 2024", "the 1893 bridge over the Western Railway is taken down"], ["Oct 2024", "work starts"], ["Feb 2026", "open, with four months of contract time to spare"], ["Yes", "it can be done"]] }, "Source: Free Press Journal"],
+      [{ t: "list", tone: "bad", kicker: "Missed a 2026 deadline", title: "Promised this year. Not delivered.", items: [
+        ["Apr", "Siddharth Hospital, Goregaon", "306 beds. Rebuild started in 2023"],
+        ["May", "Bhandup multispeciality hospital", "360 beds"],
+        ["Jun", "Deonar waste-to-energy plant", "93% built; trial runs from December"],
+        ["Jun", "Kurla–BKC skywalk", "Approved in 2021 with an 18-month deadline"],
+        ["Sep", "Mumbai Monorail restart", "Shut since September 2025"],
+        ["Nov", "Byculla bridge", "Its fifth missed deadline"]] }, "Month = the deadline missed. Sources: Free Press Journal; Lokmat Times; Business Standard; BMC budget 2025-26"],
+      [{ t: "list", tone: "wait", kicker: "Down to the wire", title: "Due by 31 December", items: [
+        ["Metro 9", "Kashigaon to Mira-Bhayander", "First stretch opened in April"],
+        ["Metro 6", "Lokhandwala to Vikhroli", "Promised for the second half of 2026"],
+        ["Bridge", "Mahalaxmi cable-stayed bridge", "West half built; the railway span hadn't started by August"],
+        ["Waste", "Mulund dumping ground clean-up", "BMC has already asked for time to April 2027"],
+        ["Zoo", "Byculla Zoo tunnel aquarium", "50 m long, 70 marine species"]] }, "Sources: Free Press Journal; Swarajya"],
+      [ctaSlide("We'll check on 1 January. Follow to see who made it.", "Send this to someone still waiting"), ""],
+    ],
+    caption: `Mumbai's 2026, wrapped 🗓️
+
+✅ 6 projects opened
+❌ 6 missed a 2026 deadline
+⏳ 5 are due by 31 December
+
+OPENED
+🚆 Khar–Borivali 6th line (Jan)
+🚶 Bandra East skywalk (Jan)
+🌉 Bellasis bridge (Feb), finished with four months to spare 👏
+🛣️ SCLR extension, Kurla–Vakola (Aug)
+🌉 Sion rail overbridge (Oct), after missing May and August
+🌉 Vidyavihar rail overbridge (Oct), first planned in 1991
+
+MISSED (deadline in brackets)
+🏥 Siddharth Hospital, Goregaon (Apr)
+🏥 Bhandup multispeciality hospital (May)
+♻️ Deonar waste-to-energy plant (Jun)
+🚶 Kurla–BKC skywalk (Jun)
+🚝 Monorail restart (Sep)
+🌉 Byculla bridge (Nov)
+
+DUE BY 31 DECEMBER
+🚇 Metro 9 to Mira-Bhayander · 🚇 Metro 6 · 🌉 Mahalaxmi bridge · ♻️ Mulund dumping ground · 🐠 Byculla Zoo aquarium
+
+We'll check on 1 January. Follow to see who made it.
+
+Status as of our last check (Nov–Dec 2026). Every claim links to its source on the site.
+
+Which one are you waiting for? 👇
+📍 Find your ward: link in bio
+🔁 Send this to someone still waiting
+
+#mumbai #mumbai2026 #yearinreview #mumbaiinfrastructure #bmc #mmrda #mumbaimetro #mumbaimonorail #mumbaikar #civictech #opendata #mumbainews`,
+  });
+}
+
 if (problems.length) { console.error("Data no longer matches the post text:\n  " + problems.join("\n  ")); process.exit(1); }
 
 // ---------- render ----------
@@ -232,7 +312,8 @@ if (problems.length) { console.error("Data no longer matches the post text:\n  "
   const { chromium } = require("playwright");
   const browser = await chromium.launch();
   const pg = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
-  for (const post of posts) {
+  const only = process.argv[3];
+  for (const post of posts.filter((p) => !only || p.slug.startsWith(only))) {
     const dir = path.join(OUT, post.slug); fs.mkdirSync(dir, { recursive: true });
     for (const f of fs.readdirSync(dir)) fs.unlinkSync(path.join(dir, f));
     const tmp = path.join(dir, "_slide.html");
