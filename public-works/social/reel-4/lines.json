@@ -6,8 +6,8 @@
  },
  {
   "key": "score",
-  "text": "Praja Foundation publishes a report card on Mumbai's MLAs. It scores their work in the Assembly: showing up, and asking questions. Education is worth one mark out of a hundred.",
-  "dur": 11.349
+  "text": "Praja Foundation grades Mumbai's MLAs out of a hundred, on showing up and asking questions. Education is worth just one mark.",
+  "dur": 8.299
  },
  {
   "key": "top",
@@ -23,6 +23,21 @@
   "key": "avg",
   "text": "Graduates averaged fifty-four. Non-graduates, fifty-six.",
   "dur": 3.797
+ },
+ {
+  "key": "qs",
+  "text": "But here's the bigger story. Three Assemblies ago, Mumbai's MLAs asked nearly eight thousand questions. In the same stretch now? Twenty-two hundred.",
+  "dur": 8.96
+ },
+ {
+  "key": "work",
+  "text": "Quality of those questions? An average of twelve, out of thirty-seven. Spending their fund? Every single one got full marks.",
+  "dur": 7.317
+ },
+ {
+  "key": "rich",
+  "text": "And by their own affidavits, all thirty-six are crorepatis. Twenty-five have pending criminal cases.",
+  "dur": 6.315
  },
  {
   "key": "cta",

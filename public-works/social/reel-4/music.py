@@ -69,11 +69,14 @@ CHORDS = [(57, [69, 72, 76]), (53, [65, 69, 72]), (48, [64, 67, 72]), (55, [67, 
 BEAT = 0.5; BAR = 2.0
 
 hook_slam = word_time("hook", 3) - 0.06 + 0.24
-score_hit = word_time("score", 24) - 0.06 + 0.22
+score_hit = word_time("score", 19) - 0.06 + 0.22
 top_hit = word_time("top", 4)
 bottom_hit = word_time("bottom", 5) - 0.08 + 0.24
 avg_hit = L["avg"]["end"] + 0.1 + 0.22
 brk0, brk1 = L["top"]["end"] - 0.3, bottom_hit - 0.24   # breakdown + riser into the bottom score
+qs_hit = L["qs"]["end"] + 0.05 + 0.22
+work_hit = word_time("work", 18) - 0.06 + 0.22
+rich_hit = word_time("rich", 6) - 0.06 + 0.22
 end_hit = L["cta"]["end"] + 0.1
 
 def in_break(t): return brk0 <= t < brk1
@@ -136,7 +139,7 @@ def impact(big=1.0):
     boom = np.sin(2 * np.pi * np.cumsum(38 + 60 * np.exp(-t / 0.08)) / SR) * np.exp(-t / 0.55)
     crack = lp(rng.normal(0, 1, n), 5000) * np.exp(-t / 0.09)
     return np.tanh(1.8 * (boom + 0.35 * crack)) * big
-for tt, g in [(hook_slam, 0.85), (score_hit, 0.55), (top_hit, 0.45), (bottom_hit, 0.9), (avg_hit, 0.6), (end_hit, 0.75)]:
+for tt, g in [(hook_slam, 0.85), (score_hit, 0.55), (top_hit, 0.45), (bottom_hit, 0.9), (avg_hit, 0.6), (qs_hit, 0.8), (work_hit, 0.55), (rich_hit, 0.7), (end_hit, 0.75)]:
     add(impact(), tt, g)
 
 # whoosh on scene changes
@@ -153,4 +156,4 @@ out *= fade[:, None]
 out = np.tanh(out * 1.2)
 out = out / np.max(np.abs(out)) * 0.9
 sf.write("music.wav", out[: int(TOTAL * SR)], SR)
-print("music", round(TOTAL, 2), "s; impacts at", [round(x, 2) for x in (hook_slam, score_hit, top_hit, bottom_hit, avg_hit, end_hit)])
+print("music", round(TOTAL, 2), "s; impacts at", [round(x, 2) for x in (hook_slam, score_hit, top_hit, bottom_hit, avg_hit, qs_hit, work_hit, rich_hit, end_hit)])

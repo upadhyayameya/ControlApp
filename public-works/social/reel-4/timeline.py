@@ -1,7 +1,7 @@
 """Lay the narration lines on a timeline: a scene opens 0.2 s before its line and closes 0.1 s after it."""
 import json
 lines = json.load(open("lines.json"))
-GAP = {"hook": 0.7, "score": 0.5, "top": 0.5, "bottom": 0.6, "avg": 0.6, "cta": 0.3}  # extra hold after these lines  # extra hold after these lines
+GAP = {"hook": 0.7, "score": 0.5, "top": 0.5, "bottom": 0.6, "avg": 0.6, "qs": 0.7, "work": 0.6, "rich": 0.7, "cta": 0.3}  # extra hold after these lines
 t, out = 0.0, []
 for l in lines:
     s0 = t; start = s0 + (0.25 if not out else 0.2); end = start + l["dur"]

@@ -56,6 +56,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
 .mb .tr{position:absolute;left:0;right:150px;top:46px;height:44px;border-radius:10px;background:rgba(255,255,255,.1)}
 .mb .tr i{display:block;height:100%;width:0;border-radius:10px;background:#3fdc6a}
 .mb b{position:absolute;right:0;top:12px;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:84px;line-height:1}
+.vb{position:absolute;bottom:0;width:180px;border-radius:14px 14px 0 0;height:0}
+.vbl{position:absolute;width:180px;text-align:center;font:800 34px/1.2 Inter}
+.vbl small{display:block;font:600 26px Inter;opacity:.7}
+.vbn{position:absolute;width:180px;text-align:center;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:70px;line-height:1;opacity:0}
+.dots{position:absolute;left:80px;right:80px;display:grid;grid-template-columns:repeat(9,1fr);gap:22px}
+.dots i{display:block;aspect-ratio:1;border-radius:50%;background:rgba(0,0,0,.14)}
 </style></head>
 <body><div id="stage">
 
@@ -109,7 +115,51 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
     <div class="src" style="top:1650px">33 MLAs scored; the Speaker and two ministers were not. Source: Praja Foundation 2026; ADR</div>
   </div>
 
-  <!-- 6 cta -->
+  <!-- 6 questions asked, by Assembly -->
+  <div class="scene k-bg" id="s-qs">
+    <div class="abs L kick" style="top:330px;color:var(--y)">Questions MLAs asked</div>
+    <div class="abs L" style="top:395px;font:600 32px/1.35 Inter;color:var(--mute)">Same stretch of each Assembly term</div>
+    <div class="abs disp" id="qn" style="left:80px;top:470px;font-size:260px;opacity:0">7,955</div>
+    <div id="qbars" class="abs" style="left:80px;right:80px;top:850px;height:550px">
+      <div class="vb" style="left:0;background:#6b7785" data-h="1.0"></div>
+      <div class="vb" style="left:240px;background:#6b7785" data-h="0.5534"></div>
+      <div class="vb" style="left:480px;background:#6b7785" data-h="0.2585"></div>
+      <div class="vb" style="left:720px;background:#f4c300" data-h="0.2782"></div>
+      <div class="vbn" style="left:0;bottom:560px">7,955</div><div class="vbn" style="left:240px;bottom:314px">4,402</div><div class="vbn" style="left:480px;bottom:152px">2,056</div><div class="vbn" style="left:720px;bottom:163px;color:var(--y)">2,213</div>
+    </div>
+    <div class="vbl" style="left:80px;top:1420px">12th<small>2009–14</small></div><div class="vbl" style="left:320px;top:1420px">13th<small>2014–19</small></div><div class="vbl" style="left:560px;top:1420px">14th<small>2019–24</small></div><div class="vbl" style="left:800px;top:1420px;color:var(--y)">NOW<small>15th</small></div>
+    <div class="abs" id="qst" style="left:520px;top:520px;transform:rotate(-6deg);opacity:0"><span class="stamp" style="font-size:150px;background:#ff5a4a;color:#fff">−72%</span></div>
+    <div class="src" style="top:1590px">The Assembly sat 40 days in this period. Source: Praja Foundation, Mumbai MLA Report Card 2026, Foreword p. 4</div>
+  </div>
+
+  <!-- 7 quality of questions vs spending the fund -->
+  <div class="scene b-bg" id="s-work">
+    <div class="abs L kick" style="top:330px;color:#9cc8ff">Average marks, 33 MLAs</div>
+    <div class="abs L" id="w1" style="top:430px;opacity:0">
+      <div style="font:800 46px Inter">Quality of questions</div>
+      <div class="disp" style="font-size:300px;color:#ff8a7e"><span id="wq">12</span><span style="font-size:130px;color:#fff;opacity:.8">/37</span></div>
+      <div style="height:56px;border-radius:12px;background:rgba(255,255,255,.12);margin-top:10px"><i id="wqb" style="display:block;height:100%;width:0;border-radius:12px;background:#ff5a4a"></i></div>
+    </div>
+    <div class="abs L" id="w2" style="top:960px;opacity:0">
+      <div style="font:800 46px Inter">Spending their fund</div>
+      <div class="disp" style="font-size:300px;color:#7ee29a"><span id="wf">5</span><span style="font-size:130px;color:#fff;opacity:.8">/5</span></div>
+      <div style="height:56px;border-radius:12px;background:rgba(255,255,255,.12);margin-top:10px"><i id="wfb" style="display:block;height:100%;width:0;border-radius:12px;background:#3fdc6a"></i></div>
+    </div>
+    <div class="abs" id="wst" style="left:170px;top:1450px;transform:rotate(-4deg);opacity:0"><span class="stamp" style="font-size:110px;background:#fff">33 OF 33 FULL MARKS</span></div>
+    <div class="src" style="top:1650px">Fund marks: at least 91% of ₹6.8 crore used. Source: Praja Foundation, Mumbai MLA Report Card 2026</div>
+  </div>
+
+  <!-- 8 assets and pending cases -->
+  <div class="scene c-bg" id="s-rich">
+    <div class="abs L kick" style="top:330px">By their own affidavits</div>
+    <div class="abs L disp" id="r1" style="top:400px;font-size:300px;opacity:0">36<span style="font-size:150px">/36</span></div>
+    <div class="abs L disp" id="r1b" style="top:660px;font-size:120px;opacity:0">CROREPATIS</div>
+    <div class="dots" id="rdots" style="top:860px"></div>
+    <div class="abs L" id="r2" style="top:1330px;opacity:0;display:flex;align-items:center;gap:30px"><span class="disp" style="font-size:200px;color:#d42a1f">25</span><span style="font:800 54px/1.15 Inter">declare pending<br>criminal cases</span></div>
+    <div class="src" style="top:1600px;color:#111">2024 election affidavits, via ADR (myneta.info). Pending cases are not convictions. All 36 Mumbai MLAs.</div>
+  </div>
+
+  <!-- 9 cta -->
   <div class="scene y-bg" id="s-cta">
     <div class="abs L disp" id="q1" style="top:340px;font-size:150px;text-align:center">HOW DID YOUR<br>MLA SCORE?</div>
     <div class="abs" id="q2" style="left:0;right:0;text-align:center;top:700px;opacity:0"><span class="tag disp" style="font-size:110px">LINK IN BIO ↑</span></div>
@@ -156,7 +206,7 @@ function slam(el, t, a, base, from = 2.4, d = 0.22) {
   return a + d;
 }
 function shake(t, a, amp = 18) { const x = seg(t, a, a + 0.35); if (x <= 0 || x >= 1) return [0, 0]; const k = (1 - x) * amp; return [Math.sin(t * 90) * k, Math.cos(t * 77) * k]; }
-const DARK = ["s-score", "s-top", "s-bot", "s-avg"];
+const DARK = ["s-score", "s-top", "s-bot", "s-avg", "s-qs", "s-work"];
 let t_ = 0;
 function render(t) {
   t_ = t;
@@ -175,11 +225,11 @@ function render(t) {
   if (vis("s-score", s.s0, s.s1)) {
     $("sx").style.opacity = seg(t, wt("score", 2), wt("score", 2) + 0.3);
     [...$("bars").children].forEach((r, i) => {
-      const a = wt("score", 9) + i * 0.22, x = eOut(seg(t, a, a + 0.5));
+      const a = wt("score", 8) + i * 0.22, x = eOut(seg(t, a, a + 0.5));
       r.style.opacity = seg(t, a, a + 0.15); const bar = r.querySelector("i"); bar.style.width = (+bar.dataset.w * x) + "%";
-      if (i === 6) { const on = t >= wt("score", 21) - 0.1; r.style.transform = on ? `scale(${1 + 0.06 * Math.sin(Math.PI * seg(t, wt("score", 21) - 0.1, wt("score", 21) + 0.3))})` : ""; }
+      if (i === 6) { const on = t >= wt("score", 15) - 0.1; r.style.transform = on ? `scale(${1 + 0.06 * Math.sin(Math.PI * seg(t, wt("score", 15) - 0.1, wt("score", 15) + 0.3))})` : ""; }
     });
-    const st = slam($("sst"), t, wt("score", 24) - 0.06, "rotate(-5deg)", 2.4); HITS.score = st; if (t > st) hit(st, 18, 0.2);
+    const st = slam($("sst"), t, wt("score", 19) - 0.06, "rotate(-5deg)", 2.4); HITS.score = st; if (t > st) hit(st, 18, 0.2);
   }
   const tp = L.top;
   if (vis("s-top", tp.s0, tp.s1)) {
@@ -203,6 +253,35 @@ function render(t) {
     $("al2").style.opacity = seg(t, c, c + 0.2); $("an2").style.opacity = cx > 0 ? 1 : 0;
     $("ab2").style.width = (920 * cx) + "px"; $("an2").textContent = (56.0 * cx).toFixed(1);
     const st = slam($("ast"), t, v.end + 0.1, "rotate(-5deg)", 2.4); HITS.avg = st; if (t > st) hit(st, 20, 0.25);
+  }
+  const q = L.qs;
+  if (vis("s-qs", q.s0, q.s1)) {
+    const a = wt("qs", 9), bars = [...$("qbars").querySelectorAll(".vb")], nums = [...$("qbars").querySelectorAll(".vbn")];
+    bars.forEach((el, i) => { const b0 = i < 3 ? a + i * 0.35 : wt("qs", 20) - 0.1, x = eOut(seg(t, b0, b0 + 0.45)); el.style.height = (550 * +el.dataset.h * x) + "px"; nums[i].style.opacity = seg(t, b0 + 0.3, b0 + 0.5); });
+    $("qn").style.opacity = seg(t, wt("qs", 12) - 0.1, wt("qs", 12) + 0.1);
+    const d = wt("qs", 20) - 0.1, dx = eOut(seg(t, d, d + 0.6));
+    $("qn").textContent = Math.round(lerp(7955, 2213, dx)).toLocaleString("en-IN");
+    $("qn").style.color = dx > 0 ? "#f4c300" : "#fff";
+    const st = slam($("qst"), t, q.end + 0.05, "rotate(-6deg)", 2.4); HITS.qs = st; if (t > st) hit(st, 20, 0.25);
+  }
+  const w = L.work;
+  if (vis("s-work", w.s0, w.s1)) {
+    $("w1").style.opacity = seg(t, w.start - 0.1, w.start + 0.15);
+    const a = wt("work", 5), ax = eOut(seg(t, a, a + 0.8));
+    $("wq").textContent = Math.round(12 * ax); $("wqb").style.width = (100 * 12.18 / 37 * ax) + "%";
+    $("w2").style.opacity = seg(t, wt("work", 11) - 0.1, wt("work", 11) + 0.15);
+    const c = wt("work", 14), cx = eOut(seg(t, c, c + 0.6));
+    $("wf").textContent = Math.round(5 * cx); $("wfb").style.width = (100 * cx) + "%";
+    const st = slam($("wst"), t, wt("work", 18) - 0.06, "rotate(-4deg)", 2.4); HITS.work = st; if (t > st) hit(st, 18, 0.2);
+  }
+  const r = L.rich;
+  if (vis("s-rich", r.s0, r.s1)) {
+    const dots = $("rdots"); if (!dots.children.length) for (let i = 0; i < 36; i++) dots.appendChild(document.createElement("i"));
+    const a = slam($("r1"), t, wt("rich", 6) - 0.06, "", 2.2, 0.22); HITS.rich = a; if (t > a) hit(a, 18, 0.2);
+    pop($("r1b"), t, wt("rich", 8) - 0.1, 0.28, 0.6);
+    const g = wt("rich", 6);
+    [...dots.children].forEach((el, i) => { el.style.background = t > g + i * 0.012 ? (t > wt("rich", 9) - 0.1 + i * 0.04 && i < 25 ? "#d42a1f" : "#111") : "rgba(0,0,0,.14)"; });
+    $("r2").style.opacity = seg(t, wt("rich", 9) - 0.1, wt("rich", 9) + 0.15);
   }
   const e = L.cta;
   if (vis("s-cta", e.s0, e.s1)) {
