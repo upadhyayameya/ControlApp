@@ -1,0 +1,59 @@
+{
+ "total": 35.221,
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Mumbai's top-rated MLA? Tenth pass.",
+   "dur": 2.688,
+   "start": 0.25,
+   "end": 2.938,
+   "s0": 0.0,
+   "s1": 3.738
+  },
+  {
+   "key": "score",
+   "text": "Praja scores every MLA on showing up and asking questions. Education is worth one mark out of a hundred.",
+   "dur": 6.827,
+   "start": 3.938,
+   "end": 10.765,
+   "s0": 3.738,
+   "s1": 11.365
+  },
+  {
+   "key": "top",
+   "text": "Amin Patel of Moomba-day-vee topped the list, with eighty-three. Aslam Shaikh, eighth pass, came second.",
+   "dur": 5.995,
+   "start": 11.565,
+   "end": 17.56,
+   "s0": 11.365,
+   "s1": 18.16
+  },
+  {
+   "key": "bottom",
+   "text": "At the bottom: Prakaash Soorvay of Magathane, with twenty-eight. He's a graduate.",
+   "dur": 4.565,
+   "start": 18.36,
+   "end": 22.925,
+   "s0": 18.16,
+   "s1": 23.625
+  },
+  {
+   "key": "avg",
+   "text": "Graduates averaged fifty-four. Non-graduates, fifty-six.",
+   "dur": 3.797,
+   "start": 23.825,
+   "end": 27.622,
+   "s0": 23.625,
+   "s1": 28.322
+  },
+  {
+   "key": "cta",
+   "text": "So how did your MLA score? Tag them in the comments, and follow Mumbai Public Works.",
+   "dur": 5.099,
+   "start": 28.522,
+   "end": 33.621,
+   "s0": 28.322,
+   "s1": 35.221
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script src="timeline.js"></script>
+<style>
+:root{--y:#f4c300;--red:#ff4545;--ink:#0b0d11;--w:#f5f7fa;--mute:#9aa6b2;--g:#7ee29a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:var(--w)}
+.disp{font-family:"Anek Latin",sans-serif;font-stretch:75%;font-weight:800;line-height:.9;letter-spacing:-.01em}
+.abs{position:absolute}
+.L{left:80px;right:80px}
+.scene{position:absolute;inset:0;opacity:0}
+.kick{font:800 40px Inter;letter-spacing:.14em;text-transform:uppercase}
+.y-bg{background:#f4c300;color:#111}
+.g-bg{background:radial-gradient(1100px 1300px at 80% 15%,#1f7a3a 0%,#0c3a1c 75%)}
+.c-bg{background:#f3eee2;color:#111}
+.r-bg{background:radial-gradient(1100px 1300px at 80% 15%,#ff5a4a 0%,#c4231b 80%)}
+.k-bg{background:radial-gradient(1100px 1300px at 80% 15%,#232a33 0%,#07080a 75%)}
+#board{position:absolute;left:60px;right:60px;top:70px;height:132px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#111;color:var(--y)}
+#board.inv{background:var(--y);color:#111}
+#board .deva{font-family:"Anek Devanagari",sans-serif;font-weight:700;font-size:34px;line-height:1}
+#board .lat{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:66px;line-height:.95;letter-spacing:.02em}
+#prog{position:absolute;left:60px;right:60px;top:218px;height:6px;background:rgba(0,0,0,.18);border-radius:3px;overflow:hidden}
+#prog.inv{background:rgba(255,255,255,.18)}
+#prog i{display:block;height:100%;width:0;background:#111}
+#prog.inv i{background:var(--y)}
+/* hook */
+#map{position:absolute;left:470px;top:440px;width:801px;height:1561px;transform-origin:0 0;transform:scale(.82)}
+#map path{fill:rgba(0,0,0,.06);stroke:rgba(0,0,0,.35);stroke-width:2}
+.tag{display:inline-block;background:#111;color:var(--y);padding:22px 40px 6px;border-radius:16px}
+.row{display:flex;align-items:center;gap:26px;margin-bottom:22px;opacity:0}
+.row .n{flex:0 0 120px;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:74px;line-height:1}
+.row .t{font:800 46px/1.15 Inter}
+.row .s{display:block;font:500 32px Inter;opacity:.75;margin-top:4px}
+.pill{display:flex;align-items:center;gap:30px;border-radius:20px;padding:22px 30px;margin-bottom:20px;opacity:0}
+.pill b{flex:0 0 auto;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:110px;line-height:.85;min-width:120px;text-align:center}
+.pill span{font:800 44px/1.15 Inter}
+.pill em{display:block;font:700 30px Inter;font-style:normal;letter-spacing:.08em;opacity:.8;margin-top:6px}
+.stamp{font-family:"Anek Latin";font-stretch:75%;font-weight:800;background:var(--y);color:#111;border-radius:16px;padding:16px 36px 2px;line-height:1}
+.src{position:absolute;left:80px;right:80px;top:1580px;font:500 28px/1.35 Inter;opacity:.7}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.b-bg{background:radial-gradient(1100px 1300px at 80% 15%,#1d6fd1 0%,#0a2e66 78%)}
+.drop{position:absolute;top:470px;width:220px;height:300px}
+.bar{position:absolute;left:80px;height:120px;border-radius:16px;width:0}
+.lbl{position:absolute;left:80px;font:800 38px Inter;letter-spacing:.1em}
+.num{position:absolute;font-family:"Anek Latin";font-stretch:75%;font-weight:800;line-height:1}
+.stamp{white-space:nowrap}
+.card{position:absolute;left:80px;right:80px;border-radius:26px;padding:34px 40px;opacity:0}
+.card .rk{font:800 30px Inter;letter-spacing:.1em;opacity:.8}
+.card .nm{font:800 64px/1.1 Inter;margin-top:8px}
+.card .sc{position:absolute;right:40px;top:30px;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:130px;line-height:1}
+.card .ed{display:inline-block;margin-top:18px;font:800 40px Inter;padding:10px 22px;border-radius:12px}
+.mb{position:absolute;left:80px;right:80px;height:96px;opacity:0}
+.mb em{position:absolute;left:0;top:0;font:700 34px Inter;font-style:normal}
+.mb .tr{position:absolute;left:0;right:150px;top:46px;height:44px;border-radius:10px;background:rgba(255,255,255,.1)}
+.mb .tr i{display:block;height:100%;width:0;border-radius:10px;background:#3fdc6a}
+.mb b{position:absolute;right:0;top:12px;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:84px;line-height:1}
+</style></head>
+<body><div id="stage">
+
+  <!-- 1 hook -->
+  <div class="scene y-bg" id="s-hook">
+    <div class="abs L kick" style="top:330px">Praja MLA Report Card 2026</div>
+    <div class="abs L disp" id="h1" style="top:410px;font-size:150px">MUMBAI'S<br>TOP-RATED MLA?</div>
+    <div class="abs" id="hcap" style="left:640px;top:1170px;width:300px;height:300px;opacity:0"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></div>
+    <div class="abs disp" id="h2" style="left:64px;top:780px;font-size:430px;transform-origin:20% 60%;opacity:0">10TH</div>
+    <div class="abs" id="h3" style="left:80px;top:1220px;transform:rotate(-4deg);opacity:0"><span class="tag disp" style="font-size:230px">PASS.</span></div>
+    <div class="src">Amin Patel, Mumbadevi. Education from his 2024 election affidavit. Source: Praja Foundation; ADR</div>
+  </div>
+
+  <!-- 2 how Praja scores -->
+  <div class="scene k-bg" id="s-score">
+    <div class="abs L kick" style="top:330px;color:var(--y)">How Praja scores an MLA</div>
+    <div class="abs L disp" style="top:400px;font-size:130px">MARKS OUT OF 100</div>
+    <div id="bars"><div class="mb" style="top:620px"><em>Quality of questions</em><div class="tr"><i data-w="100.0"></i></div><b>37</b></div><div class="mb" style="top:738px"><em>Number of questions</em><div class="tr"><i data-w="75.7"></i></div><b>28</b></div><div class="mb" style="top:856px"><em>Attendance</em><div class="tr"><i data-w="45.9"></i></div><b>17</b></div><div class="mb" style="top:974px"><em>Criminal record</em><div class="tr"><i data-w="27.0"></i></div><b>10</b></div><div class="mb" style="top:1092px"><em>Using their fund</em><div class="tr"><i data-w="13.5"></i></div><b>5</b></div><div class="mb" style="top:1210px"><em>Tax and PAN</em><div class="tr"><i data-w="5.4"></i></div><b>2</b></div><div class="mb" style="top:1328px"><em>Education</em><div class="tr"><i data-w="2.7" style="background:#ff5a4a"></i></div><b style="color:#ff8a7e">1</b></div></div>
+    <div class="abs" id="sst" style="left:250px;top:1460px;transform:rotate(-5deg);opacity:0"><span class="stamp" style="font-size:150px;background:#ff5a4a;color:#fff">EDUCATION: 1</span></div>
+    <div class="src" style="top:1700px">Source: Praja Foundation, Mumbai MLA Report Card 2026, pp. 64-65</div>
+  </div>
+
+  <!-- 3 top -->
+  <div class="scene g-bg" id="s-top">
+    <div class="abs L kick" style="top:330px;color:var(--g)">Top of 33 Mumbai MLAs</div>
+    <div class="card" id="t1" style="top:430px;background:#fff;color:#111"><div class="rk">#1 · MUMBADEVI · INC</div><div class="nm">Amin Patel</div><div class="ed" style="background:#f4c300">10TH PASS</div><div class="sc" style="color:#1f7a3a">82.9</div></div>
+    <div class="card" id="t2" style="top:800px;background:#fff;color:#111"><div class="rk">#2 · MALAD WEST · INC</div><div class="nm">Aslam Shaikh</div><div class="ed" style="background:#f4c300">8TH PASS</div><div class="sc" style="color:#1f7a3a">80.6</div></div>
+    <div class="abs L" id="t3" style="top:1190px;font:700 40px/1.4 Inter;opacity:0">#3 Jyoti Gaikwad, Dharavi, 80.3 · Postgraduate</div>
+    <div class="src">Scores out of 100. Source: Praja Foundation, Mumbai MLA Report Card 2026</div>
+  </div>
+
+  <!-- 4 bottom -->
+  <div class="scene r-bg" id="s-bot">
+    <div class="abs L kick" style="top:330px">Bottom of 33</div>
+    <div class="card" id="b1" style="top:430px;background:#111;color:#fff"><div class="rk">#33 · MAGATHANE · SHIV SENA</div><div class="nm">Prakash Surve</div><div class="ed" id="bed" style="background:#fff;color:#111;opacity:0">GRADUATE</div><div class="sc" style="color:#ff8a7e">28.5</div></div>
+    <div class="abs disp" id="b28" style="left:80px;top:850px;font-size:420px;opacity:0">28<span style="font-size:160px">/100</span></div>
+    <div class="src">Source: Praja Foundation, Mumbai MLA Report Card 2026; education from 2024 election affidavit (ADR)</div>
+  </div>
+
+  <!-- 5 averages -->
+  <div class="scene k-bg" id="s-avg">
+    <div class="abs L kick" style="top:330px;color:var(--y)">Average Praja score</div>
+    <div class="lbl" id="al1" style="top:470px;color:var(--g);opacity:0">GRADUATES (15)</div>
+    <div class="bar" id="ab1" style="top:530px;background:#3fdc6a"></div>
+    <div class="num" id="an1" style="left:80px;top:670px;font-size:220px;color:var(--g);opacity:0">53.7</div>
+    <div class="lbl" id="al2" style="top:930px;color:var(--y);opacity:0">NON-GRADUATES (18)</div>
+    <div class="bar" id="ab2" style="top:990px;background:#f4c300"></div>
+    <div class="num" id="an2" style="left:80px;top:1130px;font-size:220px;color:var(--y);opacity:0">56.0</div>
+    <div class="abs" id="ast" style="left:300px;top:1380px;transform:rotate(-5deg);opacity:0"><span class="stamp" style="font-size:130px;background:#fff">NO CLEAR LINK</span></div>
+    <div class="src" style="top:1650px">33 MLAs scored; the Speaker and two ministers were not. Source: Praja Foundation 2026; ADR</div>
+  </div>
+
+  <!-- 6 cta -->
+  <div class="scene y-bg" id="s-cta">
+    <div class="abs L disp" id="q1" style="top:340px;font-size:150px;text-align:center">HOW DID YOUR<br>MLA SCORE?</div>
+    <div class="abs" id="q2" style="left:0;right:0;text-align:center;top:700px;opacity:0"><span class="tag disp" style="font-size:110px">TAG THEM BELOW ↓</span></div>
+    <div class="abs" id="logo" style="left:140px;right:140px;top:1000px;height:300px;background:#111;color:var(--y);border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0">
+      <div style="font-family:'Anek Devanagari';font-weight:800;font-size:62px;line-height:1">मुंबई सार्वजनिक कामे</div>
+      <div class="disp" style="font-size:132px;letter-spacing:.02em">MUMBAI</div>
+      <div class="disp" style="font-size:84px;letter-spacing:.04em">PUBLIC WORKS</div>
+    </div>
+    <div class="abs" id="fbtn" style="left:290px;width:500px;top:1360px;height:130px;border-radius:24px;background:#0095f6;color:#fff;font:800 62px/130px Inter;text-align:center;opacity:0">Follow</div>
+    <div class="abs" id="tap" style="left:480px;top:1365px;width:120px;height:120px;border-radius:50%;border:8px solid #111;opacity:0"></div>
+    <div class="abs" id="bio" style="left:0;right:0;text-align:center;top:1560px;font:700 42px Inter;color:rgba(0,0,0,.6)">Every MLA's score · link in bio</div>
+  </div>
+
+  <div id="board"><div class="deva">मुंबई सार्वजनिक कामे</div><div class="lat">MUMBAI PUBLIC WORKS</div></div>
+  <div id="prog"><i></i></div>
+  <div id="flash"></div>
+</div>
+<script>
+const T = window.TL, L = {};
+T.lines.forEach(l => L[l.key] = l);
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = x => 1 - Math.pow(1 - x, 3);
+const eBack = x => { const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+const W = {};
+T.lines.forEach(l => { const ws = l.text.split(/\s+/), tot = ws.reduce((s, w) => s + w.length + 1, 0); let acc = 0; W[l.key] = ws.map(w => { const a = l.start + (acc / tot) * l.dur; acc += w.length + 1; return a; }); });
+const wt = (k, i) => W[k][i];
+window.HITS = {};
+function vis(id, a, b) {
+  const v = Math.min(seg(t_, a, a + 0.12), 1 - seg(t_, b - 0.1, b));
+  $(id).style.opacity = (t_ >= a && t_ <= b) ? v : 0;
+  return t_ >= a && t_ <= b;
+}
+function pop(el, t, a, d = 0.28, from = 0.4) {
+  const x = seg(t, a, a + d);
+  el.style.opacity = x > 0 ? Math.min(1, x * 3) : 0;
+  el.style.transform = (el.dataset.base || "") + ` scale(${lerp(from, 1, eBack(x))})`;
+}
+function slam(el, t, a, base, from = 2.4, d = 0.22) {
+  const x = seg(t, a, a + d);
+  el.style.opacity = x > 0 ? 1 : 0; el.style.transform = `${base} scale(${lerp(from, 1, eOut(x))})`;
+  return a + d;
+}
+function shake(t, a, amp = 18) { const x = seg(t, a, a + 0.35); if (x <= 0 || x >= 1) return [0, 0]; const k = (1 - x) * amp; return [Math.sin(t * 90) * k, Math.cos(t * 77) * k]; }
+const DARK = ["s-score", "s-top", "s-bot", "s-avg"];
+let t_ = 0;
+function render(t) {
+  t_ = t;
+  let sx = 0, sy = 0, flash = 0;
+  const hit = (a, amp, f) => { const s = shake(t, a, amp); sx += s[0]; sy += s[1]; if (t > a) flash = Math.max(flash, f * (1 - seg(t, a, a + 0.25))); };
+  $("prog").firstChild.style.width = (100 * t / T.total) + "%";
+
+  const h = L.hook;
+  if (vis("s-hook", h.s0, h.s1)) {
+    pop($("h1"), t, h.s0 + 0.05, 0.3, 0.8);
+    const a = slam($("h2"), t, wt("hook", 3) - 0.06, "", 2.5, 0.24); HITS.hook = a; if (t > a) hit(a, 24, 0.3);
+    pop($("hcap"), t, wt("hook", 3) + 0.15, 0.3, 0.3);
+    $("h3").dataset.base = "rotate(-4deg)"; pop($("h3"), t, wt("hook", 4) - 0.05, 0.28, 0.4);
+  }
+  const s = L.score;
+  if (vis("s-score", s.s0, s.s1)) {
+    [...$("bars").children].forEach((r, i) => {
+      const a = s.start + 0.3 + i * 0.22, x = eOut(seg(t, a, a + 0.5));
+      r.style.opacity = seg(t, a, a + 0.15); const bar = r.querySelector("i"); bar.style.width = (+bar.dataset.w * x) + "%";
+      if (i === 6) { const on = t >= wt("score", 10) - 0.1; r.style.transform = on ? `scale(${1 + 0.06 * Math.sin(Math.PI * seg(t, wt("score", 10) - 0.1, wt("score", 10) + 0.3))})` : ""; }
+    });
+    const st = slam($("sst"), t, wt("score", 13) - 0.06, "rotate(-5deg)", 2.4); HITS.score = st; if (t > st) hit(st, 18, 0.2);
+  }
+  const tp = L.top;
+  if (vis("s-top", tp.s0, tp.s1)) {
+    $("t1").dataset.base = ""; pop($("t1"), t, tp.start - 0.05, 0.3, 0.6);
+    $("t2").dataset.base = ""; pop($("t2"), t, wt("top", 9) - 0.1, 0.3, 0.6);
+    $("t3").style.opacity = seg(t, tp.end - 0.2, tp.end + 0.2);
+    HITS.top = wt("top", 8);
+  }
+  const b = L.bottom;
+  if (vis("s-bot", b.s0, b.s1)) {
+    $("b1").dataset.base = ""; pop($("b1"), t, wt("bottom", 3) - 0.1, 0.3, 0.6);
+    const a = slam($("b28"), t, wt("bottom", 8) - 0.08, "", 2.2, 0.24); HITS.bottom = a; if (t > a) hit(a, 20, 0.25);
+    pop($("bed"), t, wt("bottom", 11) - 0.08, 0.3, 0.3);
+  }
+  const v = L.avg;
+  if (vis("s-avg", v.s0, v.s1)) {
+    const a = v.start - 0.05, ax = eOut(seg(t, a, a + 0.7));
+    $("al1").style.opacity = seg(t, a, a + 0.2); $("an1").style.opacity = ax > 0 ? 1 : 0;
+    $("ab1").style.width = (920 * 53.7 / 56 * ax) + "px"; $("an1").textContent = (53.7 * ax).toFixed(1);
+    const c = wt("avg", 3) - 0.1, cx = eOut(seg(t, c, c + 0.7));
+    $("al2").style.opacity = seg(t, c, c + 0.2); $("an2").style.opacity = cx > 0 ? 1 : 0;
+    $("ab2").style.width = (920 * cx) + "px"; $("an2").textContent = (56.0 * cx).toFixed(1);
+    const st = slam($("ast"), t, v.end + 0.1, "rotate(-5deg)", 2.4); HITS.avg = st; if (t > st) hit(st, 20, 0.25);
+  }
+  const e = L.cta;
+  if (vis("s-cta", e.s0, e.s1)) {
+    pop($("q1"), t, e.s0 + 0.05, 0.3, 0.7);
+    pop($("q2"), t, wt("cta", 6) - 0.05, 0.28, 0.5);
+    pop($("logo"), t, wt("cta", 12) - 0.2, 0.3, 0.6);
+    pop($("fbtn"), t, wt("cta", 12) - 0.05, 0.28, 0.5);
+    const tapT = wt("cta", 13) + 0.1, tx = seg(t, tapT, tapT + 0.45);
+    $("tap").style.opacity = tx > 0 && tx < 1 ? (1 - tx) : 0; $("tap").style.transform = `scale(${lerp(0.3, 1.6, tx)})`;
+    const on = t >= tapT + 0.12;
+    $("fbtn").textContent = on ? "Following ✓" : "Follow"; $("fbtn").style.background = on ? "#262c33" : "#0095f6";
+    $("bio").style.opacity = seg(t, e.end - 0.2, e.end + 0.3);
+  }
+  const dark = DARK.some(id => +$(id).style.opacity > 0.5);
+  $("board").className = dark ? "inv" : ""; $("prog").className = dark ? "inv" : "";
+  $("stage").style.transform = `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px)`;
+  $("flash").style.opacity = flash;
+}
+window.render = render;
+window.ready = document.fonts.ready.then(() => { render(0); return true; });
+</script></body></html>
