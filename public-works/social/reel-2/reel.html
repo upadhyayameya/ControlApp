@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script src="geo.js"></script>
+<script src="timeline.js"></script>
+<style>
+:root{--y:#f4c300;--red:#ff4545;--ink:#0b0d11;--w:#f5f7fa;--mute:#9aa6b2;--g:#7ee29a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:var(--w)}
+.disp{font-family:"Anek Latin",sans-serif;font-stretch:75%;font-weight:800;line-height:.9;letter-spacing:-.01em}
+.abs{position:absolute}
+.L{left:80px;right:80px}
+.scene{position:absolute;inset:0;opacity:0}
+.kick{font:800 40px Inter;letter-spacing:.14em;text-transform:uppercase}
+.y-bg{background:#f4c300;color:#111}
+.g-bg{background:radial-gradient(1100px 1300px at 80% 15%,#1f7a3a 0%,#0c3a1c 75%)}
+.c-bg{background:#f3eee2;color:#111}
+.r-bg{background:radial-gradient(1100px 1300px at 80% 15%,#ff5a4a 0%,#c4231b 80%)}
+.k-bg{background:radial-gradient(1100px 1300px at 80% 15%,#232a33 0%,#07080a 75%)}
+#board{position:absolute;left:60px;right:60px;top:70px;height:132px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#111;color:var(--y)}
+#board.inv{background:var(--y);color:#111}
+#board .deva{font-family:"Anek Devanagari",sans-serif;font-weight:700;font-size:34px;line-height:1}
+#board .lat{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:66px;line-height:.95;letter-spacing:.02em}
+#prog{position:absolute;left:60px;right:60px;top:218px;height:6px;background:rgba(0,0,0,.18);border-radius:3px;overflow:hidden}
+#prog.inv{background:rgba(255,255,255,.18)}
+#prog i{display:block;height:100%;width:0;background:#111}
+#prog.inv i{background:var(--y)}
+/* hook */
+#map{position:absolute;left:470px;top:440px;width:801px;height:1561px;transform-origin:0 0;transform:scale(.82)}
+#map path{fill:rgba(0,0,0,.06);stroke:rgba(0,0,0,.35);stroke-width:2}
+.tag{display:inline-block;background:#111;color:var(--y);padding:22px 40px 6px;border-radius:16px}
+.row{display:flex;align-items:center;gap:26px;margin-bottom:22px;opacity:0}
+.row .n{flex:0 0 120px;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:74px;line-height:1}
+.row .t{font:800 46px/1.15 Inter}
+.row .s{display:block;font:500 32px Inter;opacity:.75;margin-top:4px}
+.pill{display:flex;align-items:center;gap:30px;border-radius:20px;padding:22px 30px;margin-bottom:20px;opacity:0}
+.pill b{flex:0 0 auto;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:110px;line-height:.85;min-width:120px;text-align:center}
+.pill span{font:800 44px/1.15 Inter}
+.pill em{display:block;font:700 30px Inter;font-style:normal;letter-spacing:.08em;opacity:.8;margin-top:6px}
+.stamp{font-family:"Anek Latin";font-stretch:75%;font-weight:800;background:var(--y);color:#111;border-radius:16px;padding:16px 36px 2px;line-height:1}
+.src{position:absolute;left:80px;right:80px;top:1580px;font:500 28px/1.35 Inter;opacity:.7}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head>
+<body><div id="stage">
+
+  <!-- 1 hook: Mumbai's 2026, wrapped -->
+  <div class="scene y-bg" id="s-hook">
+    <svg id="map" viewBox="0 0 801 1561"></svg>
+    <div class="abs disp" id="h1" style="left:80px;top:330px;font-size:150px">MUMBAI'S</div>
+    <div class="abs disp" id="h2" style="left:64px;top:470px;font-size:520px;transform-origin:20% 60%">2026</div>
+    <div class="abs" id="h3" style="left:80px;top:960px;transform:rotate(-4deg);transform-origin:0 50%"><span class="tag disp" style="font-size:190px">WRAPPED</span></div>
+    <div class="abs" id="hrows" style="left:80px;top:1240px;width:640px">
+      <div class="pill" style="background:#111;color:#fff"><b style="color:var(--g)">6</b><span>opened</span></div>
+      <div class="pill" style="background:#111;color:#fff"><b style="color:var(--red)">6</b><span>missed a deadline</span></div>
+      <div class="pill" style="background:#111;color:#fff"><b style="color:var(--y)">5</b><span>due by 31 Dec</span></div>
+    </div>
+  </div>
+
+  <!-- 2 opened -->
+  <div class="scene g-bg" id="s-opened">
+    <div class="abs L kick" style="top:320px;color:var(--g)">Opened in 2026</div>
+    <div class="abs disp" id="o6" style="right:40px;top:230px;font-size:760px;color:rgba(126,226,154,.16)">6</div>
+    <div class="abs L disp" id="otitle" style="top:390px;font-size:150px">WHAT MUMBAI GOT</div>
+    <div class="abs L" id="orows" style="top:640px">
+      <div class="row"><div class="n" style="color:var(--g)">JAN</div><div class="t">Khar–Borivali 6th line</div></div>
+      <div class="row"><div class="n" style="color:var(--g)">JAN</div><div class="t">Bandra East skywalk</div></div>
+      <div class="row"><div class="n" style="color:var(--g)">FEB</div><div class="t">Bellasis bridge, Tardeo</div></div>
+      <div class="row"><div class="n" style="color:var(--g)">AUG</div><div class="t">SCLR extension</div></div>
+      <div class="row"><div class="n" style="color:var(--g)">OCT</div><div class="t">Sion rail overbridge</div></div>
+      <div class="row"><div class="n" style="color:var(--g)">OCT</div><div class="t">Vidyavihar overbridge</div></div>
+    </div>
+    <div class="src">Sources: Free Press Journal; Mumbai Live; Swarajya; ThePrint (PTI)</div>
+  </div>
+
+  <!-- 3 Bellasis -->
+  <div class="scene c-bg" id="s-bell">
+    <div class="abs L kick" style="top:330px;color:#1f7a3a">Project of the year</div>
+    <div class="abs L disp" id="b1" style="top:400px;font-size:170px">BELLASIS<br>BRIDGE</div>
+    <div class="abs L" style="top:780px;font:700 36px Inter;opacity:.7">Rebuilt over the Western Railway, Tardeo</div>
+    <div class="abs" style="left:80px;top:930px;width:920px;height:90px;border-radius:14px;background:repeating-linear-gradient(-45deg,rgba(31,122,58,.18) 0 14px,transparent 14px 28px);border:4px solid #1f7a3a"></div>
+    <div class="abs" id="bfill" style="left:80px;top:930px;height:90px;width:0;border-radius:14px 0 0 14px;background:#1f7a3a"></div>
+    <div class="abs" style="left:80px;top:1040px;font:700 32px Inter;opacity:.7">Oct 2024 · work starts</div>
+    <div class="abs" id="bopen" style="left:540px;top:1040px;font:800 32px Inter;color:#1f7a3a;opacity:0">Feb 2026 · open ↑</div>
+    <div class="abs" id="bdead" style="right:80px;top:870px;font:700 30px Inter;opacity:.7">deadline ↓</div>
+    <div class="abs disp" id="bbig" style="left:80px;top:1120px;font-size:240px;color:#1f7a3a;opacity:0">4 MONTHS</div>
+    <div class="abs" id="bstamp" style="left:480px;top:1370px;transform:rotate(-7deg);opacity:0"><span class="stamp" style="font-size:150px;background:#111;color:var(--y)">EARLY.</span></div>
+    <div class="src">Source: Free Press Journal</div>
+  </div>
+
+  <!-- 4 Vidyavihar -->
+  <div class="scene k-bg" id="s-vid">
+    <div class="abs L kick" style="top:330px;color:var(--y)">Vidyavihar rail overbridge</div>
+    <div class="abs L" id="vopen" style="top:420px;opacity:0"><span class="stamp" style="font-size:96px;background:var(--g)">OPENED OCT 2026</span></div>
+    <div class="abs L" id="vl" style="top:680px;font:800 48px Inter;letter-spacing:.12em;color:var(--mute);opacity:0">FIRST PLANNED IN</div>
+    <div class="abs disp" id="v91" style="left:70px;top:740px;font-size:470px;color:var(--y);opacity:0">1991</div>
+    <div class="abs L disp" id="v35" style="top:1200px;font-size:150px;color:var(--red);opacity:0">35 YEARS LATER</div>
+    <div class="src">Construction began in 2018. Source: Free Press Journal</div>
+  </div>
+
+  <!-- 5+6 missed -->
+  <div class="scene r-bg" id="s-miss">
+    <div class="abs disp" id="m6" style="left:0;right:0;text-align:center;top:300px;font-size:760px;transform-origin:50% 0">6</div>
+    <div class="abs L disp" id="mt" style="top:1000px;text-align:center;font-size:130px">MISSED THEIR<br>2026 DEADLINE</div>
+    <div class="abs L" id="mrows" style="top:600px">
+      <div class="pill" style="background:#fff;color:#c4231b"><b>8</b><span>Siddharth Hospital, Goregaon<em>MONTHS LATE</em></span></div>
+      <div class="pill" style="background:#fff;color:#c4231b"><b>7</b><span>Bhandup hospital<em>MONTHS LATE</em></span></div>
+      <div class="pill" style="background:#fff;color:#c4231b"><b>3</b><span>Monorail restart<em>MONTHS LATE · SHUT SINCE SEP 2025</em></span></div>
+      <div class="pill" style="background:#111;color:#fff"><b style="color:var(--y)">5th</b><span>Byculla bridge<em>DEADLINE MISSED, NOV 2026</em></span></div>
+    </div>
+    <div class="src" id="msrc">Months late as of Dec 2026. Sources: Free Press Journal; Lokmat Times; Business Standard; BMC budget 2025-26</div>
+  </div>
+
+  <!-- 7+8 due -->
+  <div class="scene k-bg" id="s-due">
+    <div class="abs L kick" style="top:330px;color:var(--y)">Down to the wire</div>
+    <div class="abs" id="cal" style="left:80px;top:410px;width:400px;height:440px;border-radius:30px;background:#fff;color:#111;overflow:hidden;transform-origin:50% 0">
+      <div style="height:120px;background:var(--red);color:#fff;font:800 70px/124px Inter;text-align:center;letter-spacing:.08em">DEC</div>
+      <div class="disp" style="font-size:300px;text-align:center;line-height:320px">31</div>
+    </div>
+    <div class="abs disp" id="d5" style="left:530px;top:420px;font-size:330px;color:var(--y);opacity:0">5</div>
+    <div class="abs disp" id="d5l" style="left:530px;top:720px;font-size:90px;opacity:0">STILL DUE</div>
+    <div class="abs L" id="drows" style="top:930px">
+      <div class="row"><div class="t" style="font-size:52px">Metro 9 to Mira-Bhayander</div></div>
+      <div class="row"><div class="t" style="font-size:52px">Metro 6, Lokhandwala–Vikhroli</div></div>
+      <div class="row"><div class="t" style="font-size:52px">Mahalaxmi cable-stayed bridge</div></div>
+      <div class="row"><div class="t" style="font-size:52px">Mulund dumping ground clean-up</div></div>
+      <div class="row"><div class="t" style="font-size:52px">Byculla Zoo tunnel aquarium</div></div>
+    </div>
+    <div class="abs" id="dstamp" style="left:120px;top:1370px;transform:rotate(-5deg);opacity:0"><span class="stamp" style="font-size:118px">WE'LL CHECK ON 1 JAN</span></div>
+  </div>
+
+  <!-- 9 cta -->
+  <div class="scene y-bg" id="s-cta">
+    <div class="abs" id="logo" style="left:140px;right:140px;top:380px;height:300px;background:#111;color:var(--y);border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div style="font-family:'Anek Devanagari';font-weight:800;font-size:62px;line-height:1">मुंबई सार्वजनिक कामे</div>
+      <div class="disp" style="font-size:132px;letter-spacing:.02em">MUMBAI</div>
+      <div class="disp" style="font-size:84px;letter-spacing:.04em">PUBLIC WORKS</div>
+    </div>
+    <div class="abs" id="fbtn" style="left:290px;width:500px;top:760px;height:130px;border-radius:24px;background:#0095f6;color:#fff;font:800 62px/130px Inter;text-align:center">Follow</div>
+    <div class="abs" id="tap" style="left:480px;top:765px;width:120px;height:120px;border-radius:50%;border:8px solid #111;opacity:0"></div>
+    <div class="abs disp" id="c1" style="left:0;right:0;text-align:center;top:1000px;font-size:120px">TO SEE WHO</div>
+    <div class="abs" id="c2" style="left:0;right:0;text-align:center;top:1130px"><span class="tag disp" style="font-size:150px">MADE IT</span></div>
+    <div class="abs" id="bio" style="left:0;right:0;text-align:center;top:1440px;font:700 42px Inter;color:rgba(0,0,0,.6)">Every project, every ward · link in bio</div>
+  </div>
+
+  <div id="board"><div class="deva">मुंबई सार्वजनिक कामे</div><div class="lat">MUMBAI PUBLIC WORKS</div></div>
+  <div id="prog"><i></i></div>
+  <div id="flash"></div>
+</div>
+<script>
+const G = window.GEO, T = window.TL, L = {};
+T.lines.forEach(l => L[l.key] = l);
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = x => 1 - Math.pow(1 - x, 3);
+const eBack = x => { const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+
+// map
+const NS = "http://www.w3.org/2000/svg", map = $("map");
+G.wards.forEach(w => { const p = document.createElementNS(NS, "path"); p.setAttribute("d", w.d); map.appendChild(p); });
+const COL = { ok: "#1f7a3a", bad: "#c4231b", wait: "#111" };
+const dots = G.pts.map(q => { const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", q.x); c.setAttribute("cy", q.y); c.setAttribute("fill", COL[q.kind]); c.setAttribute("stroke", "#f4c300"); c.setAttribute("stroke-width", 5); c.dataset.kind = q.kind; map.appendChild(c); return c; });
+
+// word timing: each word's onset, by its share of the line's characters
+const W = {};
+T.lines.forEach(l => { const ws = l.text.split(/\s+/), tot = ws.reduce((s, w) => s + w.length + 1, 0); let acc = 0; W[l.key] = ws.map(w => { const a = l.start + (acc / tot) * l.dur; acc += w.length + 1; return a; }); });
+const wt = (k, i) => W[k][i];
+
+function vis(id, a, b) {
+  const v = Math.min(seg(t_, a, a + 0.12), 1 - seg(t_, b - 0.1, b));
+  $(id).style.opacity = (t_ >= a && t_ <= b) ? v : 0;
+  return t_ >= a && t_ <= b;
+}
+function pop(el, t, a, d = 0.28, from = 0.4) {
+  const x = seg(t, a, a + d);
+  el.style.opacity = x > 0 ? Math.min(1, x * 3) : 0;
+  el.style.transform = (el.dataset.base || "") + ` scale(${lerp(from, 1, eBack(x))})`;
+}
+function slide(el, t, a, d = 0.3, dx = -120) {
+  const x = seg(t, a, a + d);
+  el.style.opacity = x > 0 ? Math.min(1, x * 2.5) : 0;
+  el.style.transform = `translateX(${lerp(dx, 0, eOut(x))}px)`;
+}
+function shake(t, a, amp = 18) { const x = seg(t, a, a + 0.35); if (x <= 0 || x >= 1) return [0, 0]; const k = (1 - x) * amp; return [Math.sin(t * 90) * k, Math.cos(t * 77) * k]; }
+const DARK = ["s-opened", "s-vid", "s-miss", "s-due"];
+let t_ = 0;
+function render(t) {
+  t_ = t;
+  let sx = 0, sy = 0, flash = 0;
+  const hit = (a, amp, f) => { const s = shake(t, a, amp); sx += s[0]; sy += s[1]; if (t > a) flash = Math.max(flash, f * (1 - seg(t, a, a + 0.25))); };
+  $("prog").firstChild.style.width = (100 * t / T.total) + "%";
+
+  // hook
+  const h = L.hook;
+  if (vis("s-hook", h.s0, h.s1)) {
+    pop($("h1"), t, 0.15, 0.25, 0.7);
+    const a = wt("hook", 1) - 0.05, x = seg(t, a, a + 0.28);
+    $("h2").style.opacity = x > 0 ? 1 : 0; $("h2").style.transform = `scale(${lerp(2.6, 1, eOut(x))})`;
+    if (x >= 1) hit(a + 0.28, 24, 0.3);
+    $("h3").dataset.base = "rotate(-4deg)"; pop($("h3"), t, wt("hook", 2) - 0.05, 0.3, 0.3);
+    [...$("hrows").children].forEach((r, i) => slide(r, t, wt("hook", 2) + 0.15 + i * 0.12, 0.28));
+    dots.forEach((d, i) => { const a2 = 0.5 + i * 0.05, y = seg(t, a2, a2 + 0.2); d.setAttribute("r", (16 * eBack(y)).toFixed(1)); d.style.opacity = y > 0 ? 1 : 0; });
+  }
+  // opened
+  const o = L.opened;
+  if (vis("s-opened", o.s0, o.s1)) {
+    pop($("otitle"), t, o.s0 + 0.05, 0.25, 0.8);
+    $("o6").style.transform = `scale(${lerp(1.3, 1, eOut(seg(t, o.s0, o.s0 + 0.4)))})`;
+    [...$("orows").children].forEach((r, i) => slide(r, t, o.start + 0.25 + i * 0.2, 0.25));
+  }
+  // Bellasis
+  const b = L.bellasis;
+  if (vis("s-bell", b.s0, b.s1)) {
+    pop($("b1"), t, b.s0 + 0.05, 0.3, 0.8);
+    const f0 = b.start + 0.2, fx = seg(t, f0, f0 + 1.3);
+    $("bfill").style.width = (920 * 0.79 * eOut(fx)) + "px";
+    $("bopen").style.opacity = seg(t, f0 + 1.1, f0 + 1.4);
+    const big = wt("bellasis", 4) - 0.1;
+    pop($("bbig"), t, big, 0.28, 1.6);
+    if (t > big + 0.28) hit(big + 0.28, 16, 0.2);
+    const st = wt("bellasis", 8) - 0.08, sxp = seg(t, st, st + 0.2);
+    $("bstamp").style.opacity = sxp > 0 ? 1 : 0; $("bstamp").style.transform = `rotate(-7deg) scale(${lerp(2.4, 1, eOut(sxp))})`;
+    if (sxp >= 1) hit(st + 0.2, 22, 0.25);
+  }
+  // Vidyavihar
+  const v = L.vidya;
+  if (vis("s-vid", v.s0, v.s1)) {
+    $("vopen").dataset.base = ""; pop($("vopen"), t, wt("vidya", 3) - 0.1, 0.3, 0.5);
+    pop($("vl"), t, wt("vidya", 6) - 0.05, 0.25, 0.8);
+    const y0 = wt("vidya", 10) - 0.1, yx = seg(t, y0, y0 + 0.25);
+    $("v91").style.opacity = yx > 0 ? 1 : 0; $("v91").style.transform = `scale(${lerp(2.2, 1, eOut(yx))})`;
+    if (yx >= 1) hit(y0 + 0.25, 20, 0.25);
+    pop($("v35"), t, v.end - 0.05, 0.3, 0.4);
+  }
+  // missed (two lines, one scene)
+  const m = L.missed, m2 = L.missed2;
+  if (vis("s-miss", m.s0, m2.s1)) {
+    const a = m.start - 0.05, x = seg(t, a, a + 0.28);
+    const up = eOut(seg(t, m2.s0 - 0.1, m2.s0 + 0.35));
+    $("m6").style.opacity = x > 0 ? lerp(1, 0.16, up) : 0;
+    $("m6").style.transform = `scale(${lerp(2.4, 1, eOut(x))})`;
+    if (x >= 1 && t < m2.s0) hit(a + 0.28, 22, 0.3);
+    $("mt").style.opacity = seg(t, wt("missed", 1), wt("missed", 1) + 0.2) * (1 - up);
+    $("mt").style.transform = `translateY(${lerp(30, 0, eOut(seg(t, wt("missed", 1), wt("missed", 1) + 0.25)))}px)`;
+    const rows = [...$("mrows").children], at = [wt("missed2", 0), wt("missed2", 1) + 0.1, wt("missed2", 3), wt("missed2", 7)];
+    rows.forEach((r, i) => slide(r, t, at[i] - 0.08, 0.28));
+    const last = at[3] - 0.08 + 0.28; if (t > last) hit(last, 14, 0);
+    $("msrc").style.opacity = 0.7 * seg(t, m2.start, m2.start + 0.4);
+  }
+  // due (two lines, one scene)
+  const d = L.due, d2 = L.bet;
+  if (vis("s-due", d.s0, d2.s1)) {
+    const cx = seg(t, d.s0 + 0.05, d.s0 + 0.45);
+    $("cal").style.transform = `perspective(900px) rotateX(${lerp(-95, 0, eOut(cx))}deg)`;
+    pop($("d5"), t, d.start - 0.05, 0.28, 0.3);
+    pop($("d5l"), t, wt("due", 3) - 0.05, 0.25, 0.7);
+    const rows = [...$("drows").children];
+    rows.forEach((r, i) => {
+      slide(r, t, wt("due", 4) + i * 0.14, 0.25);
+      const hl = i < 2 && t >= wt("bet", 1) - 0.1;
+      r.firstChild.style.color = hl ? "#f4c300" : (t >= wt("bet", 1) - 0.1 ? "rgba(255,255,255,.45)" : "#fff");
+      if (hl) r.style.transform = `scale(${1 + 0.05 * Math.sin(Math.PI * seg(t, wt("bet", 1) - 0.1, wt("bet", 1) + 0.25))})`;
+    });
+    const st = wt("bet", 5) - 0.05, sxp = seg(t, st, st + 0.22);
+    $("dstamp").style.opacity = sxp > 0 ? 1 : 0; $("dstamp").style.transform = `rotate(-5deg) scale(${lerp(2.3, 1, eOut(sxp))})`;
+    if (sxp >= 1) hit(st + 0.22, 20, 0.25);
+  }
+  // cta
+  const c = L.cta;
+  if (vis("s-cta", c.s0, c.s1)) {
+    const lx = seg(t, c.s0, c.s0 + 0.35);
+    $("logo").style.transform = `scale(${lerp(0.6, 1, eBack(lx))})`; $("logo").style.opacity = lx > 0 ? 1 : 0;
+    pop($("fbtn"), t, c.s0 + 0.2, 0.3, 0.5);
+    const tapT = wt("cta", 0) + 0.25, tx = seg(t, tapT, tapT + 0.45);
+    $("tap").style.opacity = tx > 0 && tx < 1 ? (1 - tx) : 0; $("tap").style.transform = `scale(${lerp(0.3, 1.6, tx)})`;
+    const on = t >= tapT + 0.12;
+    $("fbtn").textContent = on ? "Following ✓" : "Follow"; $("fbtn").style.background = on ? "#262c33" : "#0095f6";
+    pop($("c1"), t, wt("cta", 4) - 0.05, 0.25, 0.7);
+    pop($("c2"), t, wt("cta", 8) - 0.1, 0.3, 0.3);
+    $("bio").style.opacity = seg(t, c.end - 0.2, c.end + 0.3);
+  }
+
+  // header colours follow the scene behind it
+  const dark = DARK.some(id => +$(id).style.opacity > 0.5);
+  $("board").className = dark ? "inv" : ""; $("prog").className = dark ? "inv" : "";
+  $("stage").style.transform = `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px)`;
+  $("flash").style.opacity = flash;
+}
+window.render = render;
+window.ready = document.fonts.ready.then(() => { render(0); return true; });
+</script></body></html>
