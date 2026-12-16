@@ -1,7 +1,7 @@
-"""Narration for the 2026 Wrapped reel: one clip per line, Kokoro voice hf_alpha, Indian English (writes lines.json)."""
+"""Narration for the 2026 Wrapped reel: one clip per line, Kokoro voice af_heart (writes lines.json)."""
 import json, sys, soundfile as sf
 from kokoro_onnx import Kokoro
-VOICE = sys.argv[2] if len(sys.argv) > 2 else "hf_alpha"  # Kokoro voice: hf_alpha is Indian English, female
+VOICE = sys.argv[2] if len(sys.argv) > 2 else "af_heart"  # Kokoro voice: af_heart, as in the intro reel
 V = sys.argv[1] if len(sys.argv) > 1 else "."  # folder holding kokoro-v1.0.onnx and voices-v1.0.bin
 k = Kokoro(f"{V}/kokoro-v1.0.onnx", f"{V}/voices-v1.0.bin")
 LINES = [

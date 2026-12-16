@@ -1,86 +1,86 @@
 {
- "total": 38.839,
+ "total": 35.467,
  "lines": [
   {
    "key": "hook",
    "text": "Mumbai's 2026, wrapped.",
-   "dur": 2.859,
+   "dur": 2.496,
    "start": 0.25,
-   "end": 3.109,
+   "end": 2.746,
    "s0": 0.0,
-   "s1": 3.909
+   "s1": 3.546
   },
   {
    "key": "opened",
    "text": "Six public works opened this year.",
-   "dur": 2.283,
-   "start": 4.109,
-   "end": 6.392,
-   "s0": 3.909,
-   "s1": 6.642
+   "dur": 2.005,
+   "start": 3.746,
+   "end": 5.751,
+   "s0": 3.546,
+   "s1": 6.001
   },
   {
    "key": "bellasis",
    "text": "The Bellasis bridge finished four months early. Yes, early.",
-   "dur": 3.648,
-   "start": 6.842,
-   "end": 10.49,
-   "s0": 6.642,
-   "s1": 11.14
+   "dur": 3.243,
+   "start": 6.201,
+   "end": 9.444,
+   "s0": 6.001,
+   "s1": 10.094
   },
   {
    "key": "vidya",
    "text": "The Vidyavihar bridge opened too. It was first planned in nineteen ninety-one.",
-   "dur": 4.715,
-   "start": 11.34,
-   "end": 16.055,
-   "s0": 11.14,
-   "s1": 16.655
+   "dur": 4.309,
+   "start": 10.294,
+   "end": 14.603,
+   "s0": 10.094,
+   "s1": 15.203
   },
   {
    "key": "missed",
    "text": "Six missed their 2026 deadline.",
-   "dur": 3.072,
-   "start": 16.855,
-   "end": 19.927,
-   "s0": 16.655,
-   "s1": 20.177
+   "dur": 2.581,
+   "start": 15.403,
+   "end": 17.984,
+   "s0": 15.203,
+   "s1": 18.234
   },
   {
    "key": "missed2",
    "text": "Two hospitals. The Monorail restart. And the Byculla bridge, on its fifth deadline.",
-   "dur": 5.184,
-   "start": 20.377,
-   "end": 25.561,
-   "s0": 20.177,
-   "s1": 26.111
+   "dur": 5.035,
+   "start": 18.434,
+   "end": 23.469,
+   "s0": 18.234,
+   "s1": 24.019
   },
   {
    "key": "due",
    "text": "Five more are due by the thirty-first of December.",
-   "dur": 3.328,
-   "start": 26.311,
-   "end": 29.639,
-   "s0": 26.111,
-   "s1": 29.889
+   "dur": 2.773,
+   "start": 24.219,
+   "end": 26.992,
+   "s0": 24.019,
+   "s1": 27.242
   },
   {
    "key": "bet",
    "text": "Including two metro lines. We'll check on New Year's Day.",
-   "dur": 3.52,
-   "start": 30.089,
-   "end": 33.609,
-   "s0": 29.889,
-   "s1": 34.159
+   "dur": 3.136,
+   "start": 27.442,
+   "end": 30.578,
+   "s0": 27.242,
+   "s1": 31.128
   },
   {
    "key": "cta",
    "text": "Follow Mumbai Public Works to see who made it.",
-   "dur": 2.88,
-   "start": 34.359,
-   "end": 37.239,
-   "s0": 34.159,
-   "s1": 38.839
+   "dur": 2.539,
+   "start": 31.328,
+   "end": 33.867,
+   "s0": 31.128,
+   "s1": 35.467
   }
  ]
 }
