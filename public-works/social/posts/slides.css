@@ -198,3 +198,16 @@ h2{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:86px;line
 .cp b{display:block;font:800 26px/1.2 Inter}
 .cp span{display:block;font:500 21px/1.25 Inter;color:#555}
 .who .fine{font:600 22px/1.35 Inter;color:#555;margin-top:20px}
+/* two cost stories (red) */
+.tc .wk{color:#ffd2cc}
+.tc .wt{margin-bottom:30px}
+.cb{background:rgba(0,0,0,.18);border-radius:22px;padding:24px 28px 22px;margin-bottom:22px}
+.cb .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.cb h3{font:800 36px/1.15 Inter}
+.cb .pc2{flex:0 0 auto;background:#fff;color:#c4231b;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:66px;line-height:1;padding:8px 18px 0;border-radius:12px;transform:rotate(-4deg)}
+.cb .mn{display:flex;align-items:baseline;gap:20px;margin:8px 0 6px}
+.cb .mn s{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:96px;line-height:1;color:rgba(255,255,255,.85);text-decoration-color:#111;text-decoration-thickness:5px}
+.cb .mn i{font:800 50px Inter;font-style:normal}
+.cb .mn b{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:130px;line-height:1}
+.cb .mn em{font:800 22px Inter;font-style:normal;letter-spacing:.1em;opacity:.8}
+.cb p{font:500 27px/1.35 Inter;opacity:.92}

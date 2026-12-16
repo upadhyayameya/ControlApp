@@ -76,8 +76,10 @@ const T = {
   acost: (o) => `<div class="cs"><div class="wk">${o.kicker}</div><h2>${o.title}</h2>
     <div class="money"><span class="from">₹${inr(o.from)}</span><span class="arr">→</span><span class="to">₹${inr(o.to)}</span></div><div class="unit">CRORE · ${o.unitNote}</div>
     <div class="stamp2">${o.stamp}</div>
-    <div class="dl"><em>Deadlines missed</em>${o.missed.map((d) => `<b>${d}</b>`).join("")}</div>
+    ${o.missed.length ? `<div class="dl"><em>Deadlines missed</em>${o.missed.map((d) => `<b>${d}</b>`).join("")}</div>` : ""}
     <div class="box"><em>${o.nowLabel}</em><p>${o.now}</p></div></div>`,
+  twocost: (o) => `<div class="tc"><div class="wk">${o.kicker}</div><div class="wt">${o.title}</div>${o.items.map((i) =>
+    `<div class="cb"><div class="hd"><h3>${i.name}</h3><span class="pc2">+${pct(i.from, i.to)}%</span></div><div class="mn"><s>₹${inr(i.from)}</s><i>→</i><b>₹${inr(i.to)}</b><em>CRORE</em></div><p>${i.note}</p></div>`).join("")}</div>`,
   who: (o) => `<div class="who"><div class="wk">${o.kicker}</div><div class="wt">${o.title}</div>
     <div class="big2">${o.top.map((p) => `<div class="pc"><em>${p[0]}</em><b>${p[1]}</b><span>${p[2]}</span></div>`).join("")}</div>
     <div class="sub2">${o.corpLabel}</div><div class="cg">${o.corps.map((c) => `<div class="cp"><i>${c.ward}</i><div><b>${c.name}</b><span>${c.area}</span></div></div>`).join("")}</div>
@@ -102,6 +104,7 @@ const ICO = {
   hospital: ic(`<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M12 8v7M8.5 11.5h7"/>`),
   waste: ic(`<path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/>`),
   fish: ic(`<path d="M3 12c4-6 11-6 15 0-4 6-11 6-15 0zM18 12l3-3v6z"/><circle cx="8" cy="11" r=".9" fill="currentColor"/>`),
+  arch: ic(`<path d="M3 21h18M4 21V9h16v12M4 9l1-3h14l1 3M9 21v-5a3 3 0 0 1 6 0v5M7 12v2M17 12v2"/>`),
   mono: ic(`<path d="M3 5h18M7 5v3M17 5v3"/><rect x="4" y="8" width="16" height="9" rx="3"/><path d="M4 12h16M9 21l3-4 3 4"/>`),
 };
 
@@ -114,7 +117,7 @@ const MAP = (() => {
   const xy = (q) => [+(((q.lng ?? q[0]) - lo) * kx * k + 10).toFixed(1), +((lb - (q.lat ?? q[1])) * k + 10).toFixed(1)];
   const list = W.features.map((f) => ({ ward: f.properties.ward, d: f.geometry.coordinates.map((poly) => poly.map((ring) => "M" + ring.map((c) => xy(c).join(",")).join("L") + "Z").join("")).join("") }));
   const wards = list.map((w) => `<path d="${w.d}"/>`).join("");
-  const highlight = (code) => list.map((w) => `<path class="${w.ward === code ? "hl" : ""}" d="${w.d}"/>`).join("");
+  const highlight = (codes) => list.map((w) => `<path class="${[].concat(codes).includes(w.ward) ? "hl" : ""}" d="${w.d}"/>`).join("");
   return { W: Math.ceil((hi - lo) * kx * k + 20), H: 1020, xy, wards, highlight };
 })();
 const ctaSlide = (title, share) => ({ t: "cta", title, acts: [[ICON.ward, "Find your ward: link in bio"], [ICON.send, share], [ICON.save, "Save this for later"], [ICON.follow, "Follow for more"]] });
@@ -426,6 +429,81 @@ Which area should we do next? 👇
 
 #byculla #mumbai #mumbaikar #bmc #jjhospital #bycullazoo #southmumbai #mumbaiinfrastructure #civictech`,
   });
+}
+
+// Your-area helper: cover, representatives and CTA come from the data; the middle slides are written per area
+function areaPost({ K, slug, deva, wards, mapNote, corpWards, middle, caption }) {
+  const here = D.projects.filter((p) => (p.constituencies || []).includes(K));
+  const st = {}; here.forEach((p) => (st[p.status] = (st[p.status] || 0) + 1));
+  const n = (k) => st[k] || 0;
+  const mla = D.mlas.find((m) => m.constituency === K), mp = ctx.window.PUBLIC_WORKS_MPS.mps.find((m) => m.segments.includes(K));
+  const WAC = ctx.window.PUBLIC_WORKS_WARD_AC;
+  expect(`${K} corporator wards`, corpWards.join(), Object.keys(WAC).filter((w) => WAC[w][0][0] === K).join());
+  const corps = ctx.window.PUBLIC_WORKS_CORPORATORS.corporators.filter((c) => corpWards.includes(c.ward));
+  return { here, st, mla, mp, post: {
+    slug,
+    slides: [
+      [{ t: "acover", theme: "yellow", ward: wards, kicker: "Your area", name: K, deva,
+        lede: "Every public work we track that runs through your constituency, and who answers for it.",
+        rows: [[here.length, "projects", "all"], [n("Completed"), "finished", "ok"], [n("Delayed") + n("Stalled"), n("Stalled") ? "delayed or stalled" : "delayed", "bad"], [n("In progress") + n("Partially open"), "under way", "run"]] },
+        `${K} Assembly constituency. ${mapNote} Status as of our last check (Nov–Dec 2026).`],
+      ...middle,
+      [{ t: "who", theme: "cream", kicker: `Who answers for ${K}`, title: "Your representatives", top: [["MLA", mla.name, `${K}, since ${mla.since}`], ["MP", mp.name, mp.constituency]],
+        corpLabel: `BMC corporators, wards ${corpWards.join(", ")}`, corps: corps.map((c) => ({ ward: c.ward, name: c.name, area: c.area })),
+        fine: "Not sure of your ward? Look it up on the site: link in bio." }, "Sources: ADR/myneta (2024 Assembly and Lok Sabha results); BMC election results (Jan 2026)"],
+      [{ t: "wcta", theme: "yellow", noCal: true, title: `Live in ${K}?`, sub: "Send this to your building group. Which area should we do next? Comment below.",
+        acts: [[ICON.send, "Send to your building group"], [ICON.follow, "Follow for your area"], [ICON.ward, "Find your ward: link in bio"]] }, ""],
+    ],
+    caption,
+  } };
+}
+
+// 7. Your area: Colaba
+{
+  const chk = (id, want) => { const p = P(id); expect(`${id}`, [p.status, p.targetDate, p.revisedTargetDate, p.completedDate, p.cost && p.cost.original, p.cost && p.cost.revised, p.progress].join("|"), want); };
+  chk("MORE-14", "Delayed|2025-02|||7||30"); chk("MORE-17", "In progress|2026-07|||5.63||");
+  chk("STATE-06", "Delayed|2026-05|2027-12||229||"); chk("MORE-20", "Not started||||||"); chk("MORE-19", "Stalled||||69.54||");
+  chk("NEW-11", "Not started||||284.55|588|"); chk("STATE-18", "In progress|2027|||853|1266|20");
+  chk("MUM-001", "Completed|||2025-08-15|12721|14977|100"); chk("MUM-004", "Completed|2022-06||2025-10-08|23136|37276|100"); chk("CENT-25", "Completed|||2025-04|556||100");
+  chk("MUM-024", "Delayed|2026|2028||2450||21.5"); chk("MUM-012", "In progress|2028-12||||8056|"); chk("CENT-26", "In progress|2029-01|||450|470|"); chk("STATE-01", "Not started|2032-08|||23487.51||");
+  const A = areaPost({
+    K: "Colaba", slug: "07-your-area-colaba", deva: "कोलाबा", wards: ["A"], mapNote: "Map shows BMC's A ward, the core of the constituency.", corpWards: [222, 224, 225, 226, 227],
+    middle: [
+      [{ t: "wlist", theme: "black", w3: true, kicker: "Colaba's landmarks", title: "Icons, on hold", items: [
+        { left: "Late", c: "bad", icon: "arch", name: "Gateway of India restoration", note: "₹7 cr, begun 2023. Was due Feb 2025; no completion reported" },
+        { left: "Late", c: "bad", icon: "arch", name: "Asiatic Library repairs", note: "₹5.63 cr. Was due July 2026; no completion reported" },
+        { left: "Late", c: "bad", icon: "fish", name: "Radio Club jetty", note: "Contractor replaced. Now due December 2027" },
+        { left: "Stuck", c: "bad", icon: "road", name: "Hutatma Chowk robotic parking", note: "Ground broken March 2025, in limbo since July 2025" },
+        { left: "Wait", c: "mute", icon: "arch", name: "Kala Ghoda Phase 2", note: "Plaza and parking approved Sep 2025. No work order yet" }] },
+        "Sources: Mumbai Live; Free Press Journal (Mar & Jul 2025, Sep 2025, Feb–Jul 2026)"],
+      [{ t: "twocost", theme: "red", kicker: "Bills that grew", title: "Before a brick was laid", items: [
+        { name: "Nariman Point–Cuffe Parade sea bridge", from: P("NEW-11").cost.original, to: P("NEW-11").cost.revised, note: "Proposed in 2008. Contractor appointed 2022, then stalled. Revived July 2026, still needs fresh coastal clearance." },
+        { name: "Manora MLA hostel, Nariman Point", from: P("STATE-18").cost.original, to: P("STATE-18").cost.revised, note: "Cost rose before construction began in 2023. Two towers, 28 and 35 floors. Due around mid-2027." }] },
+        "Sources: Free Press Journal (Aug 2023, Jun 2025, Jul & Dec 2026)"],
+      [{ t: "wlist", theme: "black", w3: true, kicker: "Done, and coming", title: "What Colaba got, and gets", items: [
+        { left: "Done", c: "ok", icon: "road", name: "Coastal Road (south)", note: "Fully open since August 2025" },
+        { left: "Done", c: "ok", icon: "train", name: "Metro 3 (Aqua line)", note: "Fully open since October 2025, three years late" },
+        { left: "Done", c: "ok", icon: "fish", name: "Cruise terminal, Ballard Pier", note: "₹556 cr. Operating since April 2025" },
+        { left: "2028", c: "wait", icon: "train", name: "CSMT station redevelopment", note: "21.5% done in April 2026; first due 2026" },
+        { left: "2029", c: "wait", icon: "fish", name: "Mumbai Marina, Princes Dock", note: "Yacht marina, about 424 berths in phase one" },
+        { left: "2032", c: "wait", icon: "train", name: "Metro 11 to Gateway", note: "Underground. Construction not yet started" }] },
+        "Target dates as officially given. Sources: Free Press Journal; The Week; Swarajya; Business Today"],
+    ],
+    caption: `Colaba, this one's for you. 📍
+
+The Gateway of India's restoration was due in Feb 2025. The Asiatic Library's repairs were due in July. Neither has been reported done. 🏛️
+
+A 1.6 km bridge to Cuffe Parade has been "coming" since 2008, and its cost has doubled to ₹588 cr without a pillar in the water. 🌉
+
+Swipe for what's on hold, what got done, and who answers for it.
+
+Which area should we do next? 👇
+
+#colaba #mumbai #southmumbai #gatewayofindia #kalaghoda #narimanpoint #cuffeparade #bmc #mumbaikar #civictech`,
+  });
+  expect("Colaba project count", A.here.length, 15);
+  expect("Colaba MLA", A.mla.name, "Rahul Narwekar");
+  posts.push(A.post);
 }
 
 if (problems.length) { console.error("Data no longer matches the post text:\n  " + problems.join("\n  ")); process.exit(1); }
