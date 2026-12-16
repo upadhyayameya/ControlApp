@@ -1,5 +1,5 @@
 {
- "total": 35.221,
+ "total": 35.775,
  "lines": [
   {
    "key": "hook",
@@ -12,48 +12,48 @@
   },
   {
    "key": "score",
-   "text": "Praja scores every MLA on showing up and asking questions. Education is worth one mark out of a hundred.",
-   "dur": 6.827,
+   "text": "Praja Foundation publishes a report card on Mumbai's MLAs. It scores their work in the Assembly: showing up, and asking questions. Education is worth one mark out of a hundred.",
+   "dur": 11.349,
    "start": 3.938,
-   "end": 10.765,
+   "end": 15.287,
    "s0": 3.738,
-   "s1": 11.365
+   "s1": 15.887
   },
   {
    "key": "top",
-   "text": "Amin Patel of Moomba-day-vee topped the list, with eighty-three. Aslam Shaikh, eighth pass, came second.",
-   "dur": 5.995,
-   "start": 11.565,
-   "end": 17.56,
-   "s0": 11.365,
-   "s1": 18.16
+   "text": "The top scorer had eighty-three. The runner-up? Eighth pass.",
+   "dur": 3.392,
+   "start": 16.087,
+   "end": 19.479,
+   "s0": 15.887,
+   "s1": 20.079
   },
   {
    "key": "bottom",
-   "text": "At the bottom: Prakaash Soorvay of Magathane, with twenty-eight. He's a graduate.",
-   "dur": 4.565,
-   "start": 18.36,
-   "end": 22.925,
-   "s0": 18.16,
-   "s1": 23.625
+   "text": "And at the bottom, with twenty-eight: a graduate.",
+   "dur": 2.667,
+   "start": 20.279,
+   "end": 22.946,
+   "s0": 20.079,
+   "s1": 23.646
   },
   {
    "key": "avg",
    "text": "Graduates averaged fifty-four. Non-graduates, fifty-six.",
    "dur": 3.797,
-   "start": 23.825,
-   "end": 27.622,
-   "s0": 23.625,
-   "s1": 28.322
+   "start": 23.846,
+   "end": 27.643,
+   "s0": 23.646,
+   "s1": 28.343
   },
   {
    "key": "cta",
-   "text": "So how did your MLA score? Tag them in the comments, and follow Mumbai Public Works.",
-   "dur": 5.099,
-   "start": 28.522,
-   "end": 33.621,
-   "s0": 28.322,
-   "s1": 35.221
+   "text": "So how did your MLA score? Find out at the link in bio, and follow Mumbai Public Works.",
+   "dur": 5.632,
+   "start": 28.543,
+   "end": 34.175,
+   "s0": 28.343,
+   "s1": 35.775
   }
  ]
 }

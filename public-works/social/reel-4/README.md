@@ -1,12 +1,12 @@
 # Reel 4: "Does a degree make a better MLA?"
 
-A 35-second vertical reel (1080×1920, 30 fps), the video version of the `09-problem-mla-degree` carousel.
+A 36-second vertical reel (1080×1920, 30 fps), the video version of the `09-problem-mla-degree` carousel.
 Same voice as the other reels (Kokoro `af_heart`), no burned-in captions.
 
 `check.cjs` checks every figure the narration states against `data/mla-profiles.js` (Praja's 1 mark of 100 for
-education, Amin Patel #1 with 82.89 and 10th pass, Aslam Shaikh #2 and 8th pass, Prakash Surve #33 with 28.49 and a
-graduate, graduates averaging 53.7 against 56.0) and stops on a mismatch. In `voice.py` two names are spelt by sound
-(Moomba-day-vee, Prakaash Soorvay) so the en-us voice says them right.
+education, #1 at 82.89 and 10th pass, #2 at 80.58 and 8th pass, #3 a postgraduate, #33 at 28.49 and a graduate,
+graduates averaging 53.7 against 56.0) and stops on a mismatch. No MLA is named or shown: the reel is about the
+pattern, not about any one person.
 
 | file | what |
 |---|---|

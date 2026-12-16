@@ -4,14 +4,14 @@ from kokoro_onnx import Kokoro
 VOICE = sys.argv[2] if len(sys.argv) > 2 else "af_heart"
 V = sys.argv[1] if len(sys.argv) > 1 else "."  # folder holding kokoro-v1.0.onnx and voices-v1.0.bin
 k = Kokoro(f"{V}/kokoro-v1.0.onnx", f"{V}/voices-v1.0.bin")
-# Names are spelt by sound so the en-us voice says them right: Mumbadevi, Prakash Surve.
+# No MLA is named: the reel is about scores against education, not about any one person.
 LINES = [
  ("hook",   "Mumbai's top-rated MLA? Tenth pass.", 0.95),
- ("score",  "Praja scores every MLA on showing up and asking questions. Education is worth one mark out of a hundred.", 1.03),
- ("top",    "Amin Patel of Moomba-day-vee topped the list, with eighty-three. Aslam Shaikh, eighth pass, came second.", 1.02),
- ("bottom", "At the bottom: Prakaash Soorvay of Magathane, with twenty-eight. He's a graduate.", 1.00),
+ ("score",  "Praja Foundation publishes a report card on Mumbai's MLAs. It scores their work in the Assembly: showing up, and asking questions. Education is worth one mark out of a hundred.", 1.05),
+ ("top",    "The top scorer had eighty-three. The runner-up? Eighth pass.", 1.00),
+ ("bottom", "And at the bottom, with twenty-eight: a graduate.", 1.00),
  ("avg",    "Graduates averaged fifty-four. Non-graduates, fifty-six.", 0.98),
- ("cta",    "So how did your MLA score? Tag them in the comments, and follow Mumbai Public Works.", 1.00),
+ ("cta",    "So how did your MLA score? Find out at the link in bio, and follow Mumbai Public Works.", 1.00),
 ]
 out = []
 for key, text, sp in LINES:

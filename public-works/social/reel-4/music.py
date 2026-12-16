@@ -69,9 +69,9 @@ CHORDS = [(57, [69, 72, 76]), (53, [65, 69, 72]), (48, [64, 67, 72]), (55, [67, 
 BEAT = 0.5; BAR = 2.0
 
 hook_slam = word_time("hook", 3) - 0.06 + 0.24
-score_hit = word_time("score", 13) - 0.06 + 0.22
-top_hit = word_time("top", 8)
-bottom_hit = word_time("bottom", 8) - 0.08 + 0.24
+score_hit = word_time("score", 24) - 0.06 + 0.22
+top_hit = word_time("top", 4)
+bottom_hit = word_time("bottom", 5) - 0.08 + 0.24
 avg_hit = L["avg"]["end"] + 0.1 + 0.22
 brk0, brk1 = L["top"]["end"] - 0.3, bottom_hit - 0.24   # breakdown + riser into the bottom score
 end_hit = L["cta"]["end"] + 0.1

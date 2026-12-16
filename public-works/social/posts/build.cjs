@@ -118,6 +118,8 @@ const ICO = {
   dam: ic(`<path d="M3 20h18M5 20 7 6h10l2 14M9 10h6M8.5 14h7"/>`),
   cap: ic(`<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/>`),
   mic: ic(`<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/>`),
+  people: ic(`<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c3 .3 5 2.6 5 5.8"/>`),
+  tick: ic(`<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 3 3 5-6"/>`),
   mono: ic(`<path d="M3 5h18M7 5v3M17 5v3"/><rect x="4" y="8" width="16" height="9" rx="3"/><path d="M4 12h16M9 21l3-4 3 4"/>`),
 };
 
@@ -586,14 +588,14 @@ How many hours does your tap run? Comment your area 👇
 { // ---------- 09: Mumbai problems — does a degree make a better MLA? ----------
   const M = ctx.window.PUBLIC_WORKS_MLA;
   const R = Object.entries(M.profiles).map(([no, p]) => { const m = D.mlas.find((x) => String(x.no) === no);
-    return { name: m.name, seat: m.constituency, party: m.party, edu: (p.affidavit.education || "").split("—")[0].trim(), score: p.funds.score, rank: p.funds.rank, cases: p.affidavit.pendingCases, conv: p.affidavit.convictedCases, assets: p.affidavit.totalAssetsCr }; });
+    return { name: m.name, seat: m.constituency, party: m.party, edu: (p.affidavit.education || "").split("—")[0].trim(), score: p.funds.score, rank: p.funds.rank, }; });
   const S = R.filter((r) => r.score != null).sort((a, b) => a.rank - b.rank);
   expect("MLAs profiled", R.length, 36);
   expect("MLAs scored by Praja", S.length, 33);
   expect("Praja source", M.reportSource.url, "https://www.praja.org/praja_docs/praja_downloads/Mumbai%20MLA%20Card_2026.pdf");
   expect("Scoring scheme", /Attendance 17, Number of questions 28 \(group percentile rank\), Quality of questions 37, LAD fund utilisation 5, Education 1, Income tax\/PAN 2, Criminal record 10/.test(M.notes[1]), true);
   const EDU = { "8th Pass": "8th pass", "10th Pass": "10th pass", "12th Pass": "12th pass", "Graduate": "Graduate", "Graduate Professional": "Professional degree", "Post Graduate": "Postgraduate" };
-  const row = (r) => ({ left: r.score.toFixed(1), small: `#${r.rank} OF 33`, icon: "cap", name: `${r.name}, ${r.seat}`, note: `${EDU[r.edu]} · ${r.party}` });
+  const row = (r) => ({ left: r.score.toFixed(1), small: "OUT OF 100", icon: "cap", name: EDU[r.edu], note: `Ranked #${r.rank} of 33` });
   const top = S.slice(0, 5), bottom = S.slice(-5).reverse();
   expect("Top MLA", `${top[0].name} ${top[0].score} ${top[0].edu}`, "Amin Patel 82.89 10th Pass");
   expect("Bottom MLA", `${bottom[0].name} ${bottom[0].score}`, "Prakash Surve 28.49");
@@ -604,29 +606,28 @@ How many hours does your tap run? Comment your area 👇
   const grad = avg(S.filter((r) => isGrad(r.edu)).map((r) => r.score)), non = avg(S.filter((r) => !isGrad(r.edu)).map((r) => r.score));
   expect("Graduate average", grad.toFixed(1), "53.7");
   expect("Non-graduate average", non.toFixed(1), "56.0");
-  const withCases = R.filter((r) => r.cases > 0).length;
-  expect("MLAs declaring pending cases", withCases, 25);
-  const as = R.map((r) => r.assets).sort((a, b) => a - b), med = (as[17] + as[18]) / 2;
-  expect("Median assets (crore)", med.toFixed(1), "12.3");
+  expect("12th Mumbai MLA card, 33 of 36 scored", /12th Mumbai MLA card\. It evaluates 33 of 36 Mumbai MLAs \(those attending at least 2 of 3 sessions\)/.test(M.notes[0]), true);
+  expect("Period and release", /Winter Session 2024 to Monsoon Session 2025/.test(M.reportSource.name) && /^2026-08/.test(M.reportSource.releaseDate), true);
   const src = "Source: Praja Foundation, Mumbai MLA Report Card 2026";
   posts.push({
     slug: "09-problem-mla-degree",
     slides: [
       [{ t: "pcover", theme: "yellow", kicker: "Praja MLA Report Card 2026", big: "10th", title: "pass. Mumbai's<br>top-rated MLA.", icon: "cap",
-        sub: "Amin Patel of Mumbadevi scored 82.9 out of 100. So does a degree make a better MLA? Swipe." }, src],
+        sub: "Praja scored 33 of Mumbai's MLAs in 2026. The highest score, 82.9 out of 100, went to an MLA who passed 10th. So does a degree make a better MLA?" }, src],
+      [{ t: "wlist", theme: "cream", kicker: "First, what is it?", title: "Praja's MLA report card", items: [
+        { left: "12th", small: "EDITION", icon: "cap", name: "Report card on Mumbai's MLAs", note: "By Praja Foundation; this edition came out in August 2026" },
+        { left: "3", small: "SESSIONS", icon: "mic", name: "What it covers", note: "Assembly sessions from winter 2024 to monsoon 2025" },
+        { left: "33", small: "OF 36", icon: "people", name: "MLAs it scores", note: "The Speaker and two ministers aren't scored" },
+        { left: "100", small: "MARKS", icon: "tick", name: "What it scores", note: "Mostly work in the Assembly: attending, and asking questions" }] }, src],
       [{ t: "hbars", theme: "black", kicker: "How Praja scores an MLA", title: "Education: 1 mark of 100", unit: "",
         rows: [["Quality of questions", 37, "high"], ["Number of questions", 28, "high"], ["Attendance", 17, "high"], ["Criminal record", 10, "avg"], ["Using their fund", 5, "avg"], ["Tax and PAN", 2, "avg"], ["Education", 1, "low"]],
         note: "What counts is what they do in the Assembly: showing up and asking questions." }, src + ", pp. 64-65"],
-      [{ t: "wlist", theme: "green", w3: true, kicker: "Top 5 of 33", title: "Most active in the Assembly", items: top.map(row) }, src],
-      [{ t: "wlist", theme: "red", w3: true, kicker: "Bottom 5 of 33", title: "Barely heard in the Assembly", items: bottom.map(row) }, src + ". Not scored: the Speaker and two ministers"],
+      [{ t: "wlist", theme: "green", w3: true, kicker: "The top 5 scores", title: "Their education", items: top.map(row) }, src],
+      [{ t: "wlist", theme: "red", w3: true, kicker: "The bottom 5 scores", title: "Their education", items: bottom.map(row) }, src + ". Not scored: the Speaker and two ministers"],
       [{ t: "hbars", theme: "black", kicker: "Average score, by education", title: "No clear link", unit: "",
         rows: byEdu.map(([k, n, a]) => [`${EDU[k]} <small style="opacity:.6">(${n})</small>`, +a.toFixed(1), isGrad(k) ? "high" : "avg"]),
         note: `Non-graduates average ${non.toFixed(1)}. Graduates average ${grad.toFixed(1)}.` }, src + "; education from 2024 election affidavits (ADR)"],
-      [{ t: "ppair", theme: "cream", kicker: "Also on their affidavits", title: "What else to check", items: [
-        { label: "Pending criminal cases", big: `${withCases}/36`, note: "MLAs declared at least one pending case.", cls: "bad" },
-        { label: "Median declared assets", big: `₹${med.toFixed(1)}`, note: "crore. Half of Mumbai's MLAs declared more than this.", cls: "ok" }],
-        note: "A pending case is not a conviction." }, "Source: 2024 election affidavits, via ADR (myneta.info)"],
-      [{ t: "wcta", theme: "yellow", noCal: true, title: "How did your MLA score?", sub: "Every Mumbai MLA's score, cases and assets: link in bio. Tag your MLA below.",
+      [{ t: "wcta", theme: "yellow", noCal: true, title: "How did your MLA score?", sub: "Every Mumbai MLA's report card, with sources: link in bio. Do you think education matters? Tell us below.",
         acts: [[ICON.follow, "Follow for the next Mumbai problem"], [ICON.send, "Send this to your society group"], [ICON.ward, "Find your MLA: link in bio"]] }, ""],
     ],
     caption: `Mumbai's top-rated MLA passed 10th. 🎓
@@ -635,7 +636,7 @@ Praja scored 33 Mumbai MLAs on attendance and the questions they raise in the As
 
 Non-graduates averaged 56. Graduates averaged 54.
 
-How did your MLA do? Tag them 👇
+Does education matter for an MLA? Tell us below 👇
 
 #mumbai #mla #praja #mumbaikar #maharashtra #mumbaiproblems #civictech`,
   });
