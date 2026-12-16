@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script src="timeline.js"></script>
+<style>
+:root{--y:#f4c300;--red:#ff4545;--ink:#0b0d11;--w:#f5f7fa;--mute:#9aa6b2;--g:#7ee29a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:var(--w)}
+.disp{font-family:"Anek Latin",sans-serif;font-stretch:75%;font-weight:800;line-height:.9;letter-spacing:-.01em}
+.abs{position:absolute}
+.L{left:80px;right:80px}
+.scene{position:absolute;inset:0;opacity:0}
+.kick{font:800 40px Inter;letter-spacing:.14em;text-transform:uppercase}
+.y-bg{background:#f4c300;color:#111}
+.g-bg{background:radial-gradient(1100px 1300px at 80% 15%,#1f7a3a 0%,#0c3a1c 75%)}
+.c-bg{background:#f3eee2;color:#111}
+.r-bg{background:radial-gradient(1100px 1300px at 80% 15%,#ff5a4a 0%,#c4231b 80%)}
+.k-bg{background:radial-gradient(1100px 1300px at 80% 15%,#232a33 0%,#07080a 75%)}
+#board{position:absolute;left:60px;right:60px;top:70px;height:132px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#111;color:var(--y)}
+#board.inv{background:var(--y);color:#111}
+#board .deva{font-family:"Anek Devanagari",sans-serif;font-weight:700;font-size:34px;line-height:1}
+#board .lat{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:66px;line-height:.95;letter-spacing:.02em}
+#prog{position:absolute;left:60px;right:60px;top:218px;height:6px;background:rgba(0,0,0,.18);border-radius:3px;overflow:hidden}
+#prog.inv{background:rgba(255,255,255,.18)}
+#prog i{display:block;height:100%;width:0;background:#111}
+#prog.inv i{background:var(--y)}
+/* hook */
+#map{position:absolute;left:470px;top:440px;width:801px;height:1561px;transform-origin:0 0;transform:scale(.82)}
+#map path{fill:rgba(0,0,0,.06);stroke:rgba(0,0,0,.35);stroke-width:2}
+.tag{display:inline-block;background:#111;color:var(--y);padding:22px 40px 6px;border-radius:16px}
+.row{display:flex;align-items:center;gap:26px;margin-bottom:22px;opacity:0}
+.row .n{flex:0 0 120px;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:74px;line-height:1}
+.row .t{font:800 46px/1.15 Inter}
+.row .s{display:block;font:500 32px Inter;opacity:.75;margin-top:4px}
+.pill{display:flex;align-items:center;gap:30px;border-radius:20px;padding:22px 30px;margin-bottom:20px;opacity:0}
+.pill b{flex:0 0 auto;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:110px;line-height:.85;min-width:120px;text-align:center}
+.pill span{font:800 44px/1.15 Inter}
+.pill em{display:block;font:700 30px Inter;font-style:normal;letter-spacing:.08em;opacity:.8;margin-top:6px}
+.stamp{font-family:"Anek Latin";font-stretch:75%;font-weight:800;background:var(--y);color:#111;border-radius:16px;padding:16px 36px 2px;line-height:1}
+.src{position:absolute;left:80px;right:80px;top:1580px;font:500 28px/1.35 Inter;opacity:.7}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.b-bg{background:radial-gradient(1100px 1300px at 80% 15%,#1d6fd1 0%,#0a2e66 78%)}
+.drop{position:absolute;top:470px;width:220px;height:300px}
+.bar{position:absolute;left:80px;height:120px;border-radius:16px;width:0}
+.lbl{position:absolute;left:80px;font:800 38px Inter;letter-spacing:.1em}
+.num{position:absolute;font-family:"Anek Latin";font-stretch:75%;font-weight:800;line-height:1}
+</style></head>
+<body><div id="stage">
+
+  <!-- 1 hook -->
+  <div class="scene b-bg" id="s-hook">
+    <div class="abs L kick" style="top:330px;color:#9fd0ff">Mumbai's water</div>
+    <svg class="drop" id="d0" style="left:90px" viewBox="0 0 220 300"><path d="M110 10 C110 10 20 140 20 195 A90 90 0 0 0 200 195 C200 140 110 10 110 10Z" fill="#9fd0ff"/></svg>
+    <svg class="drop" id="d1" style="left:430px" viewBox="0 0 220 300"><path d="M110 10 C110 10 20 140 20 195 A90 90 0 0 0 200 195 C200 140 110 10 110 10Z" fill="#9fd0ff"/></svg>
+    <svg class="drop" id="d2" style="left:770px" viewBox="0 0 220 300"><path d="M110 10 C110 10 20 140 20 195 A90 90 0 0 0 200 195 C200 140 110 10 110 10Z" fill="none" stroke="#ff5a4a" stroke-width="10" stroke-dasharray="22 16"/><path id="d2f" d="M110 10 C110 10 20 140 20 195 A90 90 0 0 0 200 195 C200 140 110 10 110 10Z" fill="#9fd0ff"/></svg>
+    <div class="abs disp" id="h1" style="left:64px;top:840px;font-size:400px">1 IN 3</div>
+    <div class="abs L disp" id="h2" style="top:1220px;font-size:140px">LITRES NEVER<br><span style="color:#ff8a7e">REACH A TAP</span></div>
+    <div class="src">BMC figure: about 34% lost to leaks, illegal connections and theft. Source: Free Press Journal, Nov 2026</div>
+  </div>
+
+  <!-- 2 lost vs shortfall -->
+  <div class="scene r-bg" id="s-lost">
+    <div class="abs L kick" style="top:330px">Every single day</div>
+    <div class="lbl" style="top:450px">LOST TO LEAKS AND THEFT</div>
+    <div class="bar" id="lb1" style="top:510px;background:#fff"></div>
+    <div class="num" id="ln1" style="left:80px;top:650px;font-size:230px">0</div>
+    <div class="abs" style="left:80px;top:870px;font:700 36px Inter;opacity:.8">million litres</div>
+    <div class="lbl" id="ll2" style="top:1000px;opacity:0">THE CITY'S ENTIRE SHORTFALL</div>
+    <div class="bar" id="lb2" style="top:1060px;background:#111"></div>
+    <div class="num" id="ln2" style="left:80px;top:1200px;font-size:230px;opacity:0">500</div>
+    <div class="abs" id="lst" style="left:520px;top:1250px;transform:rotate(-6deg);opacity:0"><span class="stamp" style="font-size:150px">2.8×</span></div>
+    <div class="src">Lost = our estimate, 34% of 4,100 million litres supplied. Shortfall: 4,600 needed. Source: Free Press Journal, Sep 2026</div>
+  </div>
+
+  <!-- 3 cut -->
+  <div class="scene y-bg" id="s-cut">
+    <div class="abs L kick" style="top:330px">Water cut since 15 May 2026</div>
+    <div class="abs disp" id="c10" style="left:60px;top:390px;font-size:560px;transform-origin:20% 60%">10%</div>
+    <div class="abs L disp" id="cwc" style="top:890px;font-size:130px">WATER CUT</div>
+    <div class="abs" id="cst" style="left:110px;top:1040px;transform:rotate(-5deg);opacity:0"><span class="stamp" style="font-size:170px;background:#111;color:var(--y)">STILL ON.</span></div>
+    <div class="abs" id="clk" style="left:80px;right:80px;top:1300px;opacity:0">
+      <div style="font:800 36px Inter;letter-spacing:.1em;margin-bottom:16px">LAKES ON 29 SEP</div>
+      <div style="height:90px;border-radius:14px;border:5px solid #111;overflow:hidden"><i id="clf" style="display:block;height:100%;width:0;background:#1d6fd1"></i></div>
+      <div class="disp" id="clp" style="font-size:110px;margin-top:14px">96.54% FULL</div>
+    </div>
+    <div class="src">Still in force on 29 Nov 2026. Sources: Lokmat Times; Free Press Journal</div>
+  </div>
+
+  <!-- 4 hours -->
+  <div class="scene k-bg" id="s-hours">
+    <div class="abs L kick" style="top:330px;color:var(--y)">Hours of water a day, 2024</div>
+    <div class="abs L disp" style="top:410px;font-size:120px">YOUR TAP RUNS FOR…</div>
+    <div class="lbl" id="hl1" style="top:640px;color:#ff8a7e;opacity:0">KALBADEVI · C WARD</div>
+    <div class="bar" id="hb1" style="top:700px;background:#ff5a4a"></div>
+    <div class="num" id="hn1" style="left:80px;top:840px;font-size:200px;color:#ff8a7e;opacity:0">1.5 HRS</div>
+    <div class="lbl" id="hl2" style="top:1090px;color:var(--g);opacity:0">MULUND · T WARD</div>
+    <div class="bar" id="hb2" style="top:1150px;background:#3fdc6a"></div>
+    <div class="num" id="hn2" style="left:80px;top:1290px;font-size:200px;color:var(--g);opacity:0">24 HRS</div>
+    <div class="src">City average: 5.37 hours. Source: Praja Foundation (BMC RTI data), 2025</div>
+  </div>
+
+  <!-- 5 tanker -->
+  <div class="scene c-bg" id="s-tank">
+    <div class="abs L kick" style="top:330px;color:#c4231b">Who pays for the gap</div>
+    <div class="abs L disp" style="top:400px;font-size:130px">SAME WATER.</div>
+    <div class="abs" id="tk1" style="left:80px;right:80px;top:600px;height:380px;border-radius:24px;background:#111;color:#fff;padding:40px;opacity:0">
+      <div style="font:800 38px Inter;letter-spacing:.1em;opacity:.8">IN A SLUM · BUYING FROM TANKERS</div>
+      <div class="disp" style="font-size:250px;color:#ff5a4a">₹736<span style="font-size:70px;color:#fff"> /MONTH</span></div></div>
+    <div class="abs" id="tk2" style="left:80px;right:80px;top:1020px;height:380px;border-radius:24px;background:#111;color:#fff;padding:40px;opacity:0">
+      <div style="font:800 38px Inter;letter-spacing:.1em;opacity:.8">IN A BUILDING</div>
+      <div class="disp" style="font-size:250px;color:var(--g)">₹26<span style="font-size:70px;color:#fff"> /MONTH</span></div></div>
+    <div class="abs" id="tst" style="left:330px;top:1440px;transform:rotate(-5deg);opacity:0"><span class="stamp" style="font-size:120px;background:#c4231b;color:#fff">28× MORE</span></div>
+    <div class="src" style="top:1640px">Source: Praja Foundation, 2026</div>
+  </div>
+
+  <!-- 6 cta -->
+  <div class="scene y-bg" id="s-cta">
+    <div class="abs L disp" id="q1" style="top:340px;font-size:150px;text-align:center">HOW LONG DOES<br>YOUR TAP RUN?</div>
+    <div class="abs" id="q2" style="left:0;right:0;text-align:center;top:700px;opacity:0"><span class="tag disp" style="font-size:110px">TELL US BELOW ↓</span></div>
+    <div class="abs" id="logo" style="left:140px;right:140px;top:1000px;height:300px;background:#111;color:var(--y);border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0">
+      <div style="font-family:'Anek Devanagari';font-weight:800;font-size:62px;line-height:1">मुंबई सार्वजनिक कामे</div>
+      <div class="disp" style="font-size:132px;letter-spacing:.02em">MUMBAI</div>
+      <div class="disp" style="font-size:84px;letter-spacing:.04em">PUBLIC WORKS</div>
+    </div>
+    <div class="abs" id="fbtn" style="left:290px;width:500px;top:1360px;height:130px;border-radius:24px;background:#0095f6;color:#fff;font:800 62px/130px Inter;text-align:center;opacity:0">Follow</div>
+    <div class="abs" id="tap" style="left:480px;top:1365px;width:120px;height:120px;border-radius:50%;border:8px solid #111;opacity:0"></div>
+    <div class="abs" id="bio" style="left:0;right:0;text-align:center;top:1560px;font:700 42px Inter;color:rgba(0,0,0,.6)">Your ward's water hours · link in bio</div>
+  </div>
+
+  <div id="board"><div class="deva">मुंबई सार्वजनिक कामे</div><div class="lat">MUMBAI PUBLIC WORKS</div></div>
+  <div id="prog"><i></i></div>
+  <div id="flash"></div>
+</div>
+<script>
+const T = window.TL, L = {};
+T.lines.forEach(l => L[l.key] = l);
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = x => 1 - Math.pow(1 - x, 3);
+const eBack = x => { const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+const W = {};
+T.lines.forEach(l => { const ws = l.text.split(/\s+/), tot = ws.reduce((s, w) => s + w.length + 1, 0); let acc = 0; W[l.key] = ws.map(w => { const a = l.start + (acc / tot) * l.dur; acc += w.length + 1; return a; }); });
+const wt = (k, i) => W[k][i];
+window.HITS = {};
+function vis(id, a, b) {
+  const v = Math.min(seg(t_, a, a + 0.12), 1 - seg(t_, b - 0.1, b));
+  $(id).style.opacity = (t_ >= a && t_ <= b) ? v : 0;
+  return t_ >= a && t_ <= b;
+}
+function pop(el, t, a, d = 0.28, from = 0.4) {
+  const x = seg(t, a, a + d);
+  el.style.opacity = x > 0 ? Math.min(1, x * 3) : 0;
+  el.style.transform = (el.dataset.base || "") + ` scale(${lerp(from, 1, eBack(x))})`;
+}
+function slam(el, t, a, base, from = 2.4, d = 0.22) {
+  const x = seg(t, a, a + d);
+  el.style.opacity = x > 0 ? 1 : 0; el.style.transform = `${base} scale(${lerp(from, 1, eOut(x))})`;
+  return a + d;
+}
+function shake(t, a, amp = 18) { const x = seg(t, a, a + 0.35); if (x <= 0 || x >= 1) return [0, 0]; const k = (1 - x) * amp; return [Math.sin(t * 90) * k, Math.cos(t * 77) * k]; }
+const DARK = ["s-hook", "s-lost", "s-hours"];
+const fmt = n => Math.round(n).toLocaleString("en-IN");
+let t_ = 0;
+function render(t) {
+  t_ = t;
+  let sx = 0, sy = 0, flash = 0;
+  const hit = (a, amp, f) => { const s = shake(t, a, amp); sx += s[0]; sy += s[1]; if (t > a) flash = Math.max(flash, f * (1 - seg(t, a, a + 0.25))); };
+  $("prog").firstChild.style.width = (100 * t / T.total) + "%";
+
+  const h = L.hook;
+  if (vis("s-hook", h.s0, h.s1)) {
+    ["d0", "d1", "d2"].forEach((id, i) => pop($(id), t, wt("hook", i) - 0.08, 0.28, 0.2));
+    const a = slam($("h1"), t, wt("hook", 2) - 0.05, "", 2.4); HITS.hook = a; if (t > a) hit(a, 22, 0.25);
+    const nv = wt("hook", 7) - 0.05, dr = seg(t, nv, nv + 0.6);
+    $("d2f").style.transform = `translateY(${lerp(0, 300, dr * dr)}px)`; $("d2f").style.opacity = 1 - dr;
+    $("h2").style.opacity = seg(t, nv, nv + 0.2); $("h2").style.transform = `translateY(${lerp(40, 0, eOut(seg(t, nv, nv + 0.3)))}px)`;
+  }
+  const l = L.lost;
+  if (vis("s-lost", l.s0, l.s1)) {
+    const g0 = wt("lost", 2) - 0.1, gx = eOut(seg(t, g0, g0 + 1.2));
+    $("lb1").style.width = (920 * gx) + "px"; $("ln1").textContent = fmt(1394 * gx);
+    const s0 = wt("lost", 9) - 0.05, sx2 = eOut(seg(t, s0, s0 + 0.6));
+    $("ll2").style.opacity = seg(t, s0, s0 + 0.2); $("ln2").style.opacity = seg(t, s0, s0 + 0.2);
+    $("lb2").style.width = (920 * 500 / 1394 * sx2) + "px";
+    const st = slam($("lst"), t, wt("lost", 14) - 0.05, "rotate(-6deg)", 2.4); HITS.lost = st; if (t > st) hit(st, 18, 0.2);
+  }
+  const c = L.cut;
+  if (vis("s-cut", c.s0, c.s1)) {
+    const a = slam($("c10"), t, wt("cut", 2) - 0.08, "", 2.2, 0.26); if (t > a) hit(a, 14, 0);
+    $("cwc").style.opacity = seg(t, wt("cut", 4) - 0.05, wt("cut", 4) + 0.15);
+    const st = slam($("cst"), t, wt("cut", 6) - 0.06, "rotate(-5deg)", 2.6); HITS.cut = st; if (t > st) hit(st, 24, 0.3);
+    const lk = wt("cut", 11) - 0.2; $("clk").style.opacity = seg(t, lk, lk + 0.2);
+    const fx = eOut(seg(t, lk, lk + 0.8)); $("clf").style.width = (96.54 * fx) + "%"; $("clp").textContent = (96.54 * fx).toFixed(2) + "% FULL";
+  }
+  const hr = L.hours;
+  if (vis("s-hours", hr.s0, hr.s1)) {
+    const a = wt("hours", 1) - 0.1; $("hl1").style.opacity = seg(t, a, a + 0.2);
+    $("hb1").style.width = (920 * 1.53 / 24 * eOut(seg(t, wt("hours", 6), wt("hours", 6) + 0.4))) + "px";
+    pop($("hn1"), t, wt("hours", 6) - 0.05, 0.28, 0.5);
+    const b = wt("hours", 14) - 0.1; $("hl2").style.opacity = seg(t, b, b + 0.2);
+    const g = wt("hours", 15) - 0.1, gx = eOut(seg(t, g, g + 0.5)); $("hb2").style.width = (920 * gx) + "px";
+    $("hn2").style.opacity = gx > 0 ? 1 : 0; $("hn2").textContent = Math.round(24 * gx) + " HRS";
+    HITS.hours = g + 0.5; if (t > g + 0.5) hit(g + 0.5, 16, 0.15);
+  }
+  const k = L.tank;
+  if (vis("s-tank", k.s0, k.s1)) {
+    $("tk1").dataset.base = ""; pop($("tk1"), t, wt("tank", 7) - 0.1, 0.3, 0.7);
+    $("tk2").dataset.base = ""; pop($("tk2"), t, wt("tank", 17) - 0.1, 0.3, 0.7);
+    const st = slam($("tst"), t, k.end + 0.05, "rotate(-5deg)", 2.4); HITS.tank = st; if (t > st) hit(st, 20, 0.25);
+  }
+  const e = L.cta;
+  if (vis("s-cta", e.s0, e.s1)) {
+    pop($("q1"), t, e.s0 + 0.05, 0.3, 0.7);
+    pop($("q2"), t, wt("cta", 6) - 0.05, 0.28, 0.5);
+    pop($("logo"), t, wt("cta", 12) - 0.2, 0.3, 0.6);
+    pop($("fbtn"), t, wt("cta", 12) - 0.05, 0.28, 0.5);
+    const tapT = wt("cta", 13) + 0.1, tx = seg(t, tapT, tapT + 0.45);
+    $("tap").style.opacity = tx > 0 && tx < 1 ? (1 - tx) : 0; $("tap").style.transform = `scale(${lerp(0.3, 1.6, tx)})`;
+    const on = t >= tapT + 0.12;
+    $("fbtn").textContent = on ? "Following ✓" : "Follow"; $("fbtn").style.background = on ? "#262c33" : "#0095f6";
+    $("bio").style.opacity = seg(t, e.end - 0.2, e.end + 0.3);
+  }
+  const dark = DARK.some(id => +$(id).style.opacity > 0.5);
+  $("board").className = dark ? "inv" : ""; $("prog").className = dark ? "inv" : "";
+  $("stage").style.transform = `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px)`;
+  $("flash").style.opacity = flash;
+}
+window.render = render;
+window.ready = document.fonts.ready.then(() => { render(0); render(T.total); return true; });
+</script></body></html>

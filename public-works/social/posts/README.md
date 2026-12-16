@@ -10,6 +10,8 @@ Seven carousels (1080×1350 slides) in the same look as the intro reel, built fr
 | `04-spotlight-versova-bandra-sea-link` | 7 | One project in depth |
 | `06-your-area-byculla` | 6 | Your-area series: one constituency's projects and representatives |
 | `07-your-area-colaba` | 6 | Your-area series: Colaba (built with `areaPost()`) |
+| `08-problem-water-leaks` | 7 | Mumbai-problems series: water lost to leaks, the water cut, tap hours by ward, tanker costs, BMC fixes |
+| `09-problem-mla-degree` | 7 | Mumbai-problems series: Praja MLA scores against education (no MLA named) |
 | `05-2026-wrapped` | 6 | The year: what opened, what missed a 2026 deadline, what's due by 31 Dec |
 
 ```bash

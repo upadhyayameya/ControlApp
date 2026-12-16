@@ -84,6 +84,12 @@ const T = {
     <div class="big2">${o.top.map((p) => `<div class="pc"><em>${p[0]}</em><b>${p[1]}</b><span>${p[2]}</span></div>`).join("")}</div>
     <div class="sub2">${o.corpLabel}</div><div class="cg">${o.corps.map((c) => `<div class="cp"><i>${c.ward}</i><div><b>${c.name}</b><span>${c.area}</span></div></div>`).join("")}</div>
     <p class="fine">${o.fine}</p></div>`,
+  pcover: (o) => `<div class="pcv"><div class="wk">${o.kicker}</div><div class="pbig">${o.big}</div><div class="ptl">${o.title}</div><p class="psub">${o.sub}</p><span class="pic">${ICO[o.icon]}</span></div>`,
+  pvs: (o) => { const max = Math.max(o.a.value, o.b.value); const bar = (x) => `<div class="vb ${x.cls}"><em>${x.label}</em><div class="vrow"><i style="width:${Math.max(8, Math.round(100 * x.value / max))}%"></i><b>${inr(x.value)}</b></div><span>${x.unit}</span></div>`;
+    return `<div class="pvs"><div class="wk">${o.kicker}</div><div class="wt">${o.title}</div>${bar(o.a)}${bar(o.b)}<div class="stamp3">${o.stamp}</div><p class="pn">${o.note}</p></div>`; },
+  hbars: (o) => { const max = Math.max(...o.rows.map((r) => r[1]));
+    return `<div class="hb"><div class="wk">${o.kicker}</div><div class="wt">${o.title}</div>${o.rows.map((r) => `<div class="hr ${r[2] || ""}"><span class="hl">${r[0]}</span><span class="ht"><i style="width:${Math.round(100 * r[1] / max)}%"></i></span><b>${r[1]}<small>${o.unit}</small></b></div>`).join("")}<p class="pn">${o.note}</p></div>`; },
+  ppair: (o) => `<div class="pp"><div class="wk">${o.kicker}</div><div class="wt">${o.title}</div><div class="pair">${o.items.map((i) => `<div class="pi ${i.cls || ""}"><em>${i.label}</em><b>${i.big}</b><span>${i.note}</span></div>`).join("")}</div><p class="pn">${o.note}</p></div>`,
   cta: (o) => `<div class="cta"><div class="logo"><span class="deva">मुंबई सार्वजनिक कामे</span><span class="l1">MUMBAI</span><span class="l2">PUBLIC WORKS</span></div>
     <h2>${o.title}</h2><div class="acts">${o.acts.map((a) => `<div class="act"><span class="ic">${a[0]}</span><span>${a[1]}</span></div>`).join("")}</div></div>`,
 };
@@ -105,6 +111,15 @@ const ICO = {
   waste: ic(`<path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/>`),
   fish: ic(`<path d="M3 12c4-6 11-6 15 0-4 6-11 6-15 0zM18 12l3-3v6z"/><circle cx="8" cy="11" r=".9" fill="currentColor"/>`),
   arch: ic(`<path d="M3 21h18M4 21V9h16v12M4 9l1-3h14l1 3M9 21v-5a3 3 0 0 1 6 0v5M7 12v2M17 12v2"/>`),
+  drop: ic(`<path d="M12 3c3.5 4.5 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.5 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/>`),
+  tap: ic(`<path d="M3 9h9a3 3 0 0 1 3 3v2M3 6v6M15 14h3M9 9V6h4"/><path d="M16.5 17c.8 1 1.2 1.7 1.2 2.3a1.2 1.2 0 0 1-2.4 0c0-.6.4-1.3 1.2-2.3z"/>`),
+  pipe: ic(`<path d="M3 8h7v8H3M14 8h7v8h-7M10 10h4M10 14h4"/><path d="M6.5 18.5c.5.7.8 1.2.8 1.6a.8.8 0 0 1-1.6 0c0-.4.3-.9.8-1.6z"/>`),
+  rupee: ic(`<path d="M7 5h10M7 9h10M7 5c5 0 7 1.5 7 4s-2 4-7 4l7 7"/>`),
+  dam: ic(`<path d="M3 20h18M5 20 7 6h10l2 14M9 10h6M8.5 14h7"/>`),
+  cap: ic(`<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/>`),
+  mic: ic(`<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/>`),
+  people: ic(`<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c3 .3 5 2.6 5 5.8"/>`),
+  tick: ic(`<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 3 3 5-6"/>`),
   mono: ic(`<path d="M3 5h18M7 5v3M17 5v3"/><rect x="4" y="8" width="16" height="9" rx="3"/><path d="M4 12h16M9 21l3-4 3 4"/>`),
 };
 
@@ -504,6 +519,127 @@ Which area should we do next? 👇
   expect("Colaba project count", A.here.length, 15);
   expect("Colaba MLA", A.mla.name, "Rahul Narwekar");
   posts.push(A.post);
+}
+
+{ // ---------- 08: Mumbai problems — water leaks ----------
+  const WF = (id) => ctx.window.PUBLIC_WORKS_WATER.facts.find((f) => f.id === id);
+  const v = (id) => WF(id).value;
+  expect("Water lost (FPJ Nov)", v("losses-41"), 34);
+  expect("Supply MLD", v("supply-1"), 4100);
+  expect("Shortfall wording", /deficit of about 500 MLD/.test(WF("supply-1").claim), true);
+  expect("May cut", v("cuts-1"), 10);
+  expect("June industrial cut", v("cuts-2"), 20);
+  expect("Sep lake stock", v("cuts-4"), 96.54);
+  expect("Cut still on 29 Nov", WF("cuts-8").period === "as of 2026-11-29" && /still in place/.test(WF("cuts-8").claim), true);
+  expect("Nov lake stock", /74\.48%/.test(WF("stock-24").claim), true);
+  expect("City avg hours", v("supply-38"), 5.37);
+  expect("Zones up to 4 hours", /205 \(71%\)/.test(WF("supply-39").claim), true);
+  expect("Slum lpcd", v("supply-41"), 45);
+  expect("Tanker cost", /Rs 736 a month against Rs 26/.test(WF("supply-10").claim), true);
+  expect("Illegal connections", v("losses-5"), 31683);
+  expect("Illegal cut", /30,302 were cut/.test(WF("losses-5").claim), true);
+  expect("Pipes replaced", v("losses-3"), 182.693);
+  expect("Last dam", v("plans-28"), 2014);
+  expect("Gargai target", /May 2029/.test(WF("plans-18").period), true);
+  const HRS = [["C", "Kalbadevi", "supply-16", "low"], ["B", "Dongri", "supply-15", "low"], ["K/W", "Andheri W", "supply-26", "low"],
+    ["City", "average", "supply-38", "avg"], ["N", "Ghatkopar", "supply-30", "high"], ["S", "Bhandup", "supply-36", "high"], ["T", "Mulund", "supply-37", "high"]];
+  for (const h of HRS) if (h[0] !== "City") expect(`Ward ${h[0]} hours`, new RegExp(`^Ward ${h[0]} had`).test(WF(h[2]).claim), true);
+  const lost = Math.round(0.34 * v("supply-1"));
+  posts.push({
+    slug: "08-problem-water-leaks",
+    slides: [
+      [{ t: "pcover", theme: "blue", kicker: "Mumbai's water", big: "1 in 3", title: "litres never<br>reach a tap", icon: "tap",
+        sub: "BMC says about 34% of the city's daily water is lost to leaks, illegal connections and theft." }, "Source: Free Press Journal, 13 Nov and 29 Sep 2026, citing BMC"],
+      [{ t: "pvs", theme: "red", kicker: "Do the maths", title: "We lose more than<br>we're short of",
+        a: { label: "Lost every day", value: lost, unit: "million litres (34% of 4,100)", cls: "bad" },
+        b: { label: "Daily shortfall", value: 500, unit: "million litres (4,600 needed, 4,100 supplied)", cls: "ok" },
+        stamp: `~${(lost / 500).toFixed(1)}× the shortfall`, note: "Fix the leaks and the gap is covered, on paper." }, "Our calculation from BMC figures in Free Press Journal, 29 Sep and 13 Nov 2026"],
+      [{ t: "wlist", theme: "yellow", kicker: "Meanwhile, at your tap", title: "The cut that never left", items: [
+        { left: "15", small: "MAY", icon: "drop", name: "10% water cut, citywide", note: "Lakes running low, weak monsoon forecast" },
+        { left: "17", small: "JUN", icon: "pipe", name: "20% cut for industry and shops", note: "New construction sites and pools cut off" },
+        { left: "29", small: "SEP", icon: "dam", name: "Lakes 96.54% full", note: "The 10% cut stays" },
+        { left: "29", small: "NOV", icon: "tap", name: "Still in place", note: "Lakes at 74.48%, against 87.76% a year ago" }] }, "Sources: Lokmat Times; Deccan Herald; Free Press Journal"],
+      [{ t: "hbars", theme: "black", kicker: "Hours a day, 2024", title: "How long your tap runs", unit: "h",
+        rows: HRS.map((h) => [`<u>${h[0]}</u>${h[1]}`, v(h[2]), h[3]]),
+        note: "205 of Mumbai's 287 supply zones get 4 hours or less." }, "Source: Praja Foundation (BMC RTI data), May 2025"],
+      [{ t: "ppair", theme: "cream", kicker: "Who pays for the gap", title: "Same water.<br>Different bill.", items: [
+        { label: "In a slum", big: "₹736", note: "a month, buying from tankers · 45 litres a day", cls: "bad" },
+        { label: "In a building", big: "₹26", note: "a month, for the same water · 135 litres a day", cls: "ok" }],
+        note: "About 40% of Mumbai lives in slums." }, "Source: Praja Foundation, 2025 and 2026"],
+      [{ t: "wlist", theme: "green", kicker: "What BMC is doing", title: "Fixes, and how far", items: [
+        { left: "31.7k", icon: "pipe", name: "Illegal connections found", note: "2017–25 · 30,302 cut" },
+        { left: "183", small: "KM", icon: "pipe", name: "Pipes replaced in 2024-25", note: "324 km planned for 2025-26" },
+        { left: "2014", icon: "dam", name: "Last new dam", note: "Gargai is targeted for May 2029" }] }, "Sources: Free Press Journal; BMC environment status report 2024-25"],
+      [{ t: "wcta", theme: "yellow", noCal: true, title: "How long does your tap run?", sub: "Check your ward's water hours: link in bio. Tell us in the comments.",
+        acts: [[ICON.follow, "Follow for the next Mumbai problem"], [ICON.send, "Send this to your society group"], [ICON.save, "Save it for the next water cut"]] }, ""],
+    ],
+    caption: `1 in 3 litres of Mumbai's water never reaches a tap 💧
+
+BMC says ~34% is lost to leaks, illegal connections and theft. That's more than the city's entire shortfall.
+
+And the 10% water cut? Still on. 🚱
+
+How many hours does your tap run? Comment your area 👇
+
+#mumbai #mumbaiwater #watercut #bmc #mumbaikar #mumbaiproblems #civictech`,
+  });
+}
+
+{ // ---------- 09: Mumbai problems — does a degree make a better MLA? ----------
+  const M = ctx.window.PUBLIC_WORKS_MLA;
+  const R = Object.entries(M.profiles).map(([no, p]) => { const m = D.mlas.find((x) => String(x.no) === no);
+    return { name: m.name, seat: m.constituency, party: m.party, edu: (p.affidavit.education || "").split("—")[0].trim(), score: p.funds.score, rank: p.funds.rank, }; });
+  const S = R.filter((r) => r.score != null).sort((a, b) => a.rank - b.rank);
+  expect("MLAs profiled", R.length, 36);
+  expect("MLAs scored by Praja", S.length, 33);
+  expect("Praja source", M.reportSource.url, "https://www.praja.org/praja_docs/praja_downloads/Mumbai%20MLA%20Card_2026.pdf");
+  expect("Scoring scheme", /Attendance 17, Number of questions 28 \(group percentile rank\), Quality of questions 37, LAD fund utilisation 5, Education 1, Income tax\/PAN 2, Criminal record 10/.test(M.notes[1]), true);
+  const EDU = { "8th Pass": "8th pass", "10th Pass": "10th pass", "12th Pass": "12th pass", "Graduate": "Graduate", "Graduate Professional": "Professional degree", "Post Graduate": "Postgraduate" };
+  const row = (r) => ({ left: r.score.toFixed(1), small: "OUT OF 100", icon: "cap", name: EDU[r.edu], note: `Ranked #${r.rank} of 33` });
+  const top = S.slice(0, 5), bottom = S.slice(-5).reverse();
+  expect("Top MLA", `${top[0].name} ${top[0].score} ${top[0].edu}`, "Amin Patel 82.89 10th Pass");
+  expect("Bottom MLA", `${bottom[0].name} ${bottom[0].score}`, "Prakash Surve 28.49");
+  const avg = (xs) => xs.reduce((a, b) => a + b, 0) / xs.length;
+  const byEdu = Object.keys(EDU).map((k) => { const xs = S.filter((r) => r.edu === k).map((r) => r.score); return [k, xs.length, avg(xs)]; });
+  expect("Education groups cover every scored MLA", byEdu.reduce((a, g) => a + g[1], 0), 33);
+  const isGrad = (e) => /Graduate/.test(e);
+  const grad = avg(S.filter((r) => isGrad(r.edu)).map((r) => r.score)), non = avg(S.filter((r) => !isGrad(r.edu)).map((r) => r.score));
+  expect("Graduate average", grad.toFixed(1), "53.7");
+  expect("Non-graduate average", non.toFixed(1), "56.0");
+  expect("12th Mumbai MLA card, 33 of 36 scored", /12th Mumbai MLA card\. It evaluates 33 of 36 Mumbai MLAs \(those attending at least 2 of 3 sessions\)/.test(M.notes[0]), true);
+  expect("Period and release", /Winter Session 2024 to Monsoon Session 2025/.test(M.reportSource.name) && /^2026-08/.test(M.reportSource.releaseDate), true);
+  const src = "Source: Praja Foundation, Mumbai MLA Report Card 2026";
+  posts.push({
+    slug: "09-problem-mla-degree",
+    slides: [
+      [{ t: "pcover", theme: "yellow", kicker: "Praja MLA Report Card 2026", big: "10th", title: "pass. Mumbai's<br>top-rated MLA.", icon: "cap",
+        sub: "Praja scored 33 of Mumbai's MLAs in 2026. The highest score, 82.9 out of 100, went to an MLA who passed 10th. So does a degree make a better MLA?" }, src],
+      [{ t: "wlist", theme: "cream", kicker: "First, what is it?", title: "Praja's MLA report card", items: [
+        { left: "12th", small: "EDITION", icon: "cap", name: "Report card on Mumbai's MLAs", note: "By Praja Foundation; this edition came out in August 2026" },
+        { left: "3", small: "SESSIONS", icon: "mic", name: "What it covers", note: "Assembly sessions from winter 2024 to monsoon 2025" },
+        { left: "33", small: "OF 36", icon: "people", name: "MLAs it scores", note: "The Speaker and two ministers aren't scored" },
+        { left: "100", small: "MARKS", icon: "tick", name: "What it scores", note: "Mostly work in the Assembly: attending, and asking questions" }] }, src],
+      [{ t: "hbars", theme: "black", kicker: "How Praja scores an MLA", title: "Education: 1 mark of 100", unit: "",
+        rows: [["Quality of questions", 37, "high"], ["Number of questions", 28, "high"], ["Attendance", 17, "high"], ["Criminal record", 10, "avg"], ["Using their fund", 5, "avg"], ["Tax and PAN", 2, "avg"], ["Education", 1, "low"]],
+        note: "What counts is what they do in the Assembly: showing up and asking questions." }, src + ", pp. 64-65"],
+      [{ t: "wlist", theme: "green", w3: true, kicker: "The top 5 scores", title: "Their education", items: top.map(row) }, src],
+      [{ t: "wlist", theme: "red", w3: true, kicker: "The bottom 5 scores", title: "Their education", items: bottom.map(row) }, src + ". Not scored: the Speaker and two ministers"],
+      [{ t: "hbars", theme: "black", kicker: "Average score, by education", title: "No clear link", unit: "",
+        rows: byEdu.map(([k, n, a]) => [`${EDU[k]} <small style="opacity:.6">(${n})</small>`, +a.toFixed(1), isGrad(k) ? "high" : "avg"]),
+        note: `Non-graduates average ${non.toFixed(1)}. Graduates average ${grad.toFixed(1)}.` }, src + "; education from 2024 election affidavits (ADR)"],
+      [{ t: "wcta", theme: "yellow", noCal: true, title: "How did your MLA score?", sub: "Every Mumbai MLA's report card, with sources: link in bio. Do you think education matters? Tell us below.",
+        acts: [[ICON.follow, "Follow for the next Mumbai problem"], [ICON.send, "Send this to your society group"], [ICON.ward, "Find your MLA: link in bio"]] }, ""],
+    ],
+    caption: `Mumbai's top-rated MLA passed 10th. 🎓
+
+Praja scored 33 Mumbai MLAs on attendance and the questions they raise in the Assembly. Education is worth 1 mark of 100.
+
+Non-graduates averaged 56. Graduates averaged 54.
+
+Does education matter for an MLA? Tell us below 👇
+
+#mumbai #mla #praja #mumbaikar #maharashtra #mumbaiproblems #civictech`,
+  });
 }
 
 if (problems.length) { console.error("Data no longer matches the post text:\n  " + problems.join("\n  ")); process.exit(1); }
