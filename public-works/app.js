@@ -262,6 +262,7 @@
   // ---------------------------------------------------------------- icons (stroke icons, 20px box)
   var IC = {
     bolt: '<path d="M11 2L4 11h5l-1 7 7-9h-5z"/>',
+    tree: '<path d="M10 18v-5"/><path d="M10 2c-3 0-5 2.5-5 5.5 0 2.5 2 4.5 5 4.5s5-2 5-4.5C15 4.5 13 2 10 2z"/>',
     pin: '<path d="M10 18s6-5.3 6-10a6 6 0 1 0-12 0c0 4.7 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/>',
     crane: '<path d="M4 18V3h1.5M4 3l12 3M5.5 3L4 6M12 6v4M10.5 10h3v3h-3zM2 18h8"/>',
     people: '<circle cx="7" cy="7" r="2.6"/><path d="M2.5 16c.6-2.7 2.3-4 4.5-4s3.9 1.3 4.5 4"/><circle cx="14" cy="8" r="2.1"/><path d="M12.6 12.3c.4-.2.9-.3 1.4-.3 1.8 0 3.2 1.1 3.6 3.4"/>',
@@ -280,6 +281,7 @@
     anchor: '<circle cx="10" cy="4.5" r="1.8"/><path d="M10 6.3V17M6 9h8M3.5 12c.5 3 3.2 5 6.5 5s6-2 6.5-5"/>',
     book: '<path d="M3 4.5C5 3.5 8 3.5 10 5c2-1.5 5-1.5 7-.5V16c-2-1-5-1-7 .5-2-1.5-5-1.5-7-.5z"/><path d="M10 5v11.5"/>',
     bolt: '<path d="M11 2L4 11h5l-1 7 7-9h-5z"/>',
+    tree: '<path d="M10 18v-5"/><path d="M10 2c-3 0-5 2.5-5 5.5 0 2.5 2 4.5 5 4.5s5-2 5-4.5C15 4.5 13 2 10 2z"/>',
     share: '<circle cx="15" cy="4.5" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="15" cy="15.5" r="2"/><path d="M6.8 9l6.4-3.5M6.8 11l6.4 3.5"/>',
     image: '<rect x="2.5" y="4" width="15" height="12" rx="1.5"/><circle cx="7" cy="8.5" r="1.5"/><path d="M3 15l4.5-4 3 2.5 3-3 4 3.5"/>',
     flag: '<path d="M4 18V3M4 3.5h10l-2 3.5 2 3.5H4"/>',
@@ -306,6 +308,7 @@
       ["#next", "scheme", "What next", "Projects and reforms official plans, auditors and courts say Mumbai should take on, and where each stands.", "Recommended, with steps"],
       ["#energy", "bolt", "Energy", "How much electricity Mumbai uses, who supplies and buys it, where it comes from, and the plans.", "Sourced from regulator orders"],
       ["#water", "drop", "Water", "Lake levels, supply hours by ward, water cuts, quality tests, losses, complaints and costs.", "BMC and RTI data, re-checked"],
+      ["#trees", "tree", "Trees", "Trees counted in each ward, trees cut for projects, court orders, replacement planting and tree falls.", "Census, court orders, re-checked"],
       ["#transport", "train", "Transport", "Road and rail deaths, local trains, metro, BEST buses, new roads and plans.", "Police, railway and agency data"],
       ["#services", "ward", "City services", "Complaints and how fast each ward closes them, flooding spots, pumping stations and more.", "By ward, with sources"],
       ["#compare", "compare", "Compare", "Two wards or two MLAs side by side, and a table ranking all 24 wards.", "Wards and MLAs"],
@@ -1692,6 +1695,7 @@
       { name: "Air quality", what: "official monitoring stations", date: AQI.fetchedAt, kind: "fetched", every: 1, href: "#map" },
       { name: "Energy", what: "electricity supply, demand and plans", date: ENERGY.verified, kind: "checked", every: 180, href: "#energy" },
       { name: "Water", what: "water supply, lakes, quality and cuts", date: (window.PUBLIC_WORKS_WATER || {}).verified, kind: "checked", every: 90, href: "#water" },
+      { name: "Trees", what: "tree counts, felling, court orders", date: (window.PUBLIC_WORKS_TREES || {}).verified, kind: "checked", every: 180, href: "#trees" },
       { name: "Transport", what: "road and rail safety, trains, metro, buses", date: (window.PUBLIC_WORKS_TRANSPORT || {}).verified, kind: "checked", every: 180, href: "#transport" },
       { name: "Construction sites", what: "OpenStreetMap", date: CONS.fetchedAt, kind: "fetched", every: 120, href: "#map" },
       { name: "MLA profiles", what: "affidavits, funds, work, news", date: MLA_DATA.workVerified || MLA_DATA.compiled, kind: "checked", every: 120, href: "#mlas" },
