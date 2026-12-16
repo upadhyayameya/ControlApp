@@ -20,10 +20,10 @@ and a 500 MLD shortfall, the 10% cut from 15 May still on in November, lakes at 
 
 ## Rebuild
 
-In a scratch folder holding a copy of this folder, with `kokoro-v1.0.onnx` and `voices-v1.0.bin` in `MODELS`:
+Run `node check.cjs` here in the repo (it reads `../../data/water.js`). Then, in a scratch folder holding a copy of this folder, with `kokoro-v1.0.onnx` and `voices-v1.0.bin` in `MODELS`:
 
 ```bash
-node check.cjs && python3 voice.py MODELS && python3 timeline.py
+python3 voice.py MODELS && python3 timeline.py
 mkdir -p f && node frames.cjs "$PWD" && python3 music.py
 ```
 
