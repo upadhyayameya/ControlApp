@@ -211,3 +211,44 @@ h2{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:86px;line
 .cb .mn b{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:130px;line-height:1}
 .cb .mn em{font:800 22px Inter;font-style:normal;letter-spacing:.1em;opacity:.8}
 .cb p{font:500 27px/1.35 Inter;opacity:.92}
+/* ===== mumbai problems series ===== */
+.slide.t-blue{background:radial-gradient(1000px 1100px at 80% 10%,#1d6fd1 0%,#0a2e66 78%);color:#fff}
+.t-blue header{background:#fff;color:#0a2e66}
+.t-blue .count,.t-blue footer{color:rgba(255,255,255,.72)}.t-blue .swipe{color:#fff}
+.t-blue .wk{color:#9fd0ff}
+.pcv{position:relative;height:100%}
+.pcv .pbig{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:400px;line-height:.78;letter-spacing:-.03em;margin:30px 0 0 -10px}
+.pcv .ptl{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:128px;line-height:.9;margin-top:26px;width:900px}
+.pcv .psub{font:600 34px/1.4 Inter;margin-top:34px;width:820px;opacity:.92}
+.pcv .pic{position:absolute;right:-10px;top:40px;width:250px;height:250px;color:#9fd0ff;opacity:.9}
+.pvs .wt,.hb .wt,.pp .wt{font-size:100px}
+.vb{margin-bottom:34px}
+.vb em{display:block;font:800 26px Inter;font-style:normal;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px;opacity:.9}
+.vrow{display:flex;align-items:center;gap:22px}
+.vrow i{display:block;height:84px;border-radius:12px;background:#fff}
+.vrow b{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:110px;line-height:.9;white-space:nowrap}
+.vb span{display:block;font:600 24px Inter;opacity:.8;margin-top:8px}
+.vb.bad i{background:#111}.vb.bad b{color:#111}.vb.lite i{background:rgba(255,255,255,.55)}
+.t-red .vb.bad i{background:#fff}.t-red .vb.bad b{color:#fff}.t-red .vb.lite i{background:rgba(0,0,0,.28)}
+.stamp3{display:inline-block;background:#f4c300;color:#111;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:88px;line-height:1;padding:14px 28px 2px;border-radius:12px;transform:rotate(-4deg);margin:4px 0 30px}
+.pn{font:600 27px/1.4 Inter;opacity:.88}
+.hr{display:grid;grid-template-columns:330px 1fr 150px;align-items:center;gap:20px;margin-bottom:26px}
+.hr .hl{font:700 30px Inter;white-space:nowrap}
+.hr .hl u{text-decoration:none;display:inline-block;min-width:84px;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:52px;vertical-align:-4px}
+.hr .ht{height:52px;border-radius:10px;background:rgba(255,255,255,.1);overflow:hidden}
+.hr .ht i{display:block;height:100%;background:#9fd0ff;border-radius:10px}
+.hr b{font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:72px;line-height:1;text-align:right}
+.hr b small{font:800 22px Inter;margin-left:6px;opacity:.75}
+.hr.low .ht i{background:#ff5a4a}.hr.low b{color:#ff8a7e}
+.hr.avg .ht i{background:#f4c300}.hr.avg b{color:#f4c300}.hr.avg .hl{color:#f4c300}
+.hr.high .ht i{background:#3fdc6a}
+.hb .pn{margin-top:20px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:30px}
+.pi{background:#111;color:#fff;border-radius:22px;padding:28px 28px 26px}
+.pi em{display:block;font:800 24px Inter;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:#9aa6b2;margin-bottom:14px}
+.pi b{display:block;font-family:"Anek Latin";font-stretch:75%;font-weight:800;font-size:200px;line-height:.82}
+.pi span{display:block;font:600 27px/1.35 Inter;color:#c9d2db;margin-top:14px}
+.pi.bad b{color:#ff5a4a}.pi.ok b{color:#3fdc6a}
+.t-cream .pp .wk{color:#c4231b}
+.t-blue .rx,.t-blue .rx:last-child{border-color:rgba(255,255,255,.22)}
+.t-blue .rx .lft{color:#9fd0ff}
