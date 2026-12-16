@@ -272,6 +272,7 @@
     map: '<path d="M2 5l5-2 6 2 5-2v12l-5 2-6-2-5 2z"/><path d="M7 3v12M13 5v12"/>',
     ward: '<path d="M3 17V8l7-5 7 5v9z"/><path d="M8 17v-5h4v5"/>',
     train: '<rect x="5" y="2.5" width="10" height="12" rx="2.5"/><path d="M5 9h10M8 17.5l1-3M12 17.5l-1-3"/><circle cx="8" cy="12" r=".6"/><circle cx="12" cy="12" r=".6"/>',
+    signal: '<rect x="7" y="2" width="6" height="14" rx="2"/><circle cx="10" cy="5.5" r="1.2"/><circle cx="10" cy="9" r="1.2"/><circle cx="10" cy="12.5" r="1.2"/><path d="M10 16v2.5"/>',
     bridge: '<path d="M2 14h16M3 14V9c2.5 0 4-2 7-2s4.5 2 7 2v5M6 14v-4.5M10 14V7M14 14v-4.5"/>',
     drop: '<path d="M10 2.5s5 5.6 5 9a5 5 0 0 1-10 0c0-3.4 5-9 5-9z"/>',
     house: '<path d="M3 9l7-6 7 6M5 8v9h10V8"/><path d="M8.5 17v-4h3v4"/>',
@@ -310,6 +311,7 @@
       ["#water", "drop", "Water", "Lake levels, supply hours by ward, water cuts, quality tests, losses, complaints and costs.", "BMC and RTI data, re-checked"],
       ["#trees", "tree", "Trees", "Trees counted in each ward, trees cut for projects, court orders, replacement planting and tree falls.", "Census, court orders, re-checked"],
       ["#transport", "train", "Transport", "Road and rail deaths, local trains, metro, BEST buses, new roads and plans.", "Police, railway and agency data"],
+      ["#traffic", "signal", "Traffic", "How slow the roads are, vehicle numbers, parking, fines, traffic police and noise.", "TomTom, BMC, RTO and police data"],
       ["#services", "ward", "City services", "Complaints and how fast each ward closes them, flooding spots, pumping stations and more.", "By ward, with sources"],
       ["#compare", "compare", "Compare", "Two wards or two MLAs side by side, and a table ranking all 24 wards.", "Wards and MLAs"],
     ];
@@ -1697,6 +1699,7 @@
       { name: "Water", what: "water supply, lakes, quality and cuts", date: (window.PUBLIC_WORKS_WATER || {}).verified, kind: "checked", every: 90, href: "#water" },
       { name: "Trees", what: "tree counts, felling, court orders", date: (window.PUBLIC_WORKS_TREES || {}).verified, kind: "checked", every: 180, href: "#trees" },
       { name: "Transport", what: "road and rail safety, trains, metro, buses", date: (window.PUBLIC_WORKS_TRANSPORT || {}).verified, kind: "checked", every: 180, href: "#transport" },
+      { name: "Traffic", what: "congestion, vehicles, parking, fines, traffic police", date: (window.PUBLIC_WORKS_TRAFFIC || {}).verified, kind: "checked", every: 180, href: "#traffic" },
       { name: "Construction sites", what: "OpenStreetMap", date: CONS.fetchedAt, kind: "fetched", every: 120, href: "#map" },
       { name: "MLA profiles", what: "affidavits, funds, work, news", date: MLA_DATA.workVerified || MLA_DATA.compiled, kind: "checked", every: 120, href: "#mlas" },
       { name: "Corporator and MP records", what: "work, issues, controversies, cases", date: maxDate(recs.map(function (r) { return r.verified; })), kind: "checked", every: 120, href: "#mlas" },
@@ -2255,7 +2258,8 @@
     energy: { d: ENERGY, label: "Energy", units: "MU = million units (kWh); MW = megawatts. Figures a company filed with the regulator are labelled as the company’s own." },
     water: { d: window.PUBLIC_WORKS_WATER || { facts: [] }, label: "Water", units: "MLD = million litres a day; ML = million litres. Figures an agency announced itself are labelled as its own." },
     trees: { d: window.PUBLIC_WORKS_TREES || { facts: [] }, label: "Trees", units: "Numbers of trees cut or transplanted are as stated by the authority or court cited." },
-    transport: { d: window.PUBLIC_WORKS_TRANSPORT || { facts: [] }, label: "Transport", units: "Ridership figures are as published by the operator cited; operator claims are labelled as theirs." }
+    transport: { d: window.PUBLIC_WORKS_TRANSPORT || { facts: [] }, label: "Transport", units: "Ridership figures are as published by the operator cited; operator claims are labelled as theirs." },
+    traffic: { d: window.PUBLIC_WORKS_TRAFFIC || { facts: [] }, label: "Traffic", units: "TomTom’s congestion level is the extra travel time compared with free-flowing traffic. Police and agency figures are labelled with the outlet that reported them." }
   };
   var TOPIC_D = ENERGY;
   function enFact(id) { return (TOPIC_D.facts || []).filter(function (f) { return f.id === id; })[0]; }
@@ -2425,7 +2429,7 @@
       '<p class="muted" style="font-size:var(--step--1)">Amounts in ₹ crore (1 crore = 10 million). Per-resident figure uses ' + esc(B.population ? B.population.label : "") + " " + srcLink(B.population && B.population.source) + "; the 2011 Census counted " + (B.census2011 ? B.census2011.value.toLocaleString("en-IN") : "") + ". Official documents: " + (B.officialDocs || []).map(function (d) { return srcLink(d, esc(d.title)); }).join(", ") + ".</p>";
     app.querySelectorAll("[data-byear]").forEach(function (b) { b.addEventListener("click", function () { ui.budgetYear = b.dataset.byear; viewBudget(); app.insertAdjacentHTML("afterbegin", moneyTabs("budget")); pageTabs("budget"); }); });
   }
-  var VIEWS = { energy: function () { viewTopic("energy"); }, water: function () { viewTopic("water"); }, trees: function () { viewTopic("trees"); }, transport: function () { viewTopic("transport"); }, budget: viewBudget, feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
+  var VIEWS = { energy: function () { viewTopic("energy"); }, water: function () { viewTopic("water"); }, trees: function () { viewTopic("trees"); }, transport: function () { viewTopic("transport"); }, traffic: function () { viewTopic("traffic"); }, budget: viewBudget, feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
   var MONEY = { budget: "Budget", contracts: "Contracts", tenders: "Tenders", funding: "Funding", audits: "Audits" };
   // In-page tabs: turn a page's labelled sections into tabs that switch in place (no scrolling).
   // Used on the Money pages; the Energy page builds its own.
@@ -2445,7 +2449,7 @@
     show(cur);
     app.querySelectorAll(".page-tabs [data-ptab]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); ui.pageTab[key] = a.dataset.ptab; show(a.dataset.ptab); }); });
   }
-  var CITY = { services: "Services", energy: "Energy", water: "Water", trees: "Trees", transport: "Transport" };
+  var CITY = { services: "Services", energy: "Energy", water: "Water", trees: "Trees", transport: "Transport", traffic: "Traffic" };
   function cityTabs(active) {
     return '<nav class="subtabs" aria-label="City">' + Object.keys(CITY).filter(function (k) { return k === "services" || (TOPICS[k] && (TOPICS[k].d.facts || []).length); }).map(function (k) { return '<a href="#' + k + '"' + (k === active ? ' aria-current="page" class="on"' : "") + ">" + CITY[k] + "</a>"; }).join("") + "</nav>";
   }
@@ -2530,7 +2534,7 @@
 
   document.getElementById("footer").innerHTML =
     '<div class="f-col f-about"><div class="board board-sm"><span class="deva" lang="mr">मुंबई सार्वजनिक कामे</span><span class="latin">Mumbai Public Works</span></div><p>An independent public record of government projects in Mumbai, the people responsible and the money involved. Built from official records and news reports; every fact is re-checked by a second reviewer. Compiled with AI assistance; <a href="#about">how</a>.</p><p class="muted">Data updated ' + esc(fmtDate(dataUpdated())) + ". Costs in ₹ crore (1 crore = 10 million).</p></div>" +
-    '<div class="f-col"><h4>Explore</h4><a href="#area">Your area</a><a href="#overview">Projects</a><a href="#map">Map</a><a href="#wards">BMC wards</a><a href="#mlas">Representatives</a><a href="#latest">Latest updates</a><a href="#services">City services</a><a href="#energy">Energy</a>' + ["water", "trees", "transport"].filter(function (k) { return (TOPICS[k].d.facts || []).length; }).map(function (k) { return '<a href="#' + k + '">' + TOPICS[k].label + "</a>"; }).join("") + '<a href="#pulse">City pulse</a><a href="#next">What next</a><a href="#compare">Compare</a></div>' +
+    '<div class="f-col"><h4>Explore</h4><a href="#area">Your area</a><a href="#overview">Projects</a><a href="#map">Map</a><a href="#wards">BMC wards</a><a href="#mlas">Representatives</a><a href="#latest">Latest updates</a><a href="#services">City services</a><a href="#energy">Energy</a>' + ["water", "trees", "transport", "traffic"].filter(function (k) { return (TOPICS[k].d.facts || []).length; }).map(function (k) { return '<a href="#' + k + '">' + TOPICS[k].label + "</a>"; }).join("") + '<a href="#pulse">City pulse</a><a href="#next">What next</a><a href="#compare">Compare</a></div>' +
     '<div class="f-col"><h4>Money</h4><a href="#contracts">Contracts</a><a href="#tenders">Tenders</a><a href="#funding">Funding</a><a href="#schemes">Schemes</a></div>' +
     '<div class="f-col"><h4>About</h4><a href="#about">Sources and method</a><a href="#about">How we check</a><a href="#glossary">What the words mean</a><a href="#feedback">Feedback and comments</a><span class="muted">Corrections: send the source link.</span></div>';
   var hq = document.getElementById("site-q");
