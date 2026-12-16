@@ -10,7 +10,7 @@ function loadAll() {
   const ctx = { window: {} };
   vm.createContext(ctx);
   for (const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx, { filename: f });
-  return { files, D: ctx.window.PUBLIC_WORKS_DATA, R: ctx.window.PUBLIC_WORKS_ROUTES || {}, E: ctx.window.PUBLIC_WORKS_ENERGY, TOPICS: { energy: ctx.window.PUBLIC_WORKS_ENERGY, water: ctx.window.PUBLIC_WORKS_WATER, trees: ctx.window.PUBLIC_WORKS_TREES, transport: ctx.window.PUBLIC_WORKS_TRANSPORT } };
+  return { files, D: ctx.window.PUBLIC_WORKS_DATA, R: ctx.window.PUBLIC_WORKS_ROUTES || {}, E: ctx.window.PUBLIC_WORKS_ENERGY, TOPICS: { energy: ctx.window.PUBLIC_WORKS_ENERGY, water: ctx.window.PUBLIC_WORKS_WATER, trees: ctx.window.PUBLIC_WORKS_TREES, transport: ctx.window.PUBLIC_WORKS_TRANSPORT, traffic: ctx.window.PUBLIC_WORKS_TRAFFIC } };
 }
 
 const STATUSES = ["Completed", "Partially open", "In progress", "Delayed", "Stalled", "Not started"];
