@@ -10,7 +10,7 @@ function loadAll() {
   const ctx = { window: {} };
   vm.createContext(ctx);
   for (const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx, { filename: f });
-  return { files, D: ctx.window.PUBLIC_WORKS_DATA, R: ctx.window.PUBLIC_WORKS_ROUTES || {}, E: ctx.window.PUBLIC_WORKS_ENERGY };
+  return { files, D: ctx.window.PUBLIC_WORKS_DATA, R: ctx.window.PUBLIC_WORKS_ROUTES || {}, E: ctx.window.PUBLIC_WORKS_ENERGY, TOPICS: { energy: ctx.window.PUBLIC_WORKS_ENERGY, water: ctx.window.PUBLIC_WORKS_WATER, trees: ctx.window.PUBLIC_WORKS_TREES, transport: ctx.window.PUBLIC_WORKS_TRANSPORT } };
 }
 
 const STATUSES = ["Completed", "Partially open", "In progress", "Delayed", "Stalled", "Not started"];
@@ -23,13 +23,25 @@ function numsIn(text) {
   return [...String(text).matchAll(/\d[\d,]*(?:\.\d+)?/g)].map((m) => parseFloat(m[0].replace(/,/g, "")));
 }
 const same = (a, b) => Math.abs(a - b) < 0.005;
-function validateEnergyCharts(E, errors) {
-  if (!E || !E.charts) return;
+function validateEnergyCharts(E, errors, name) {
+  name = name || "energy";
+  if (!E) return;
+  // facts: unique ids, a claim, a real source link, a topic that has a section
+  const fids = new Set(), secKeys = new Set((E.sections || []).flatMap((s) => [s.key, ...(s.topics || [])]));
+  for (const f of E.facts || []) {
+    const fe = (m) => errors.push(`${name} fact ${f.id || "(no id)"}: ${m}`);
+    if (!f.id) fe("missing id"); else if (fids.has(f.id)) fe("duplicate id"); fids.add(f.id);
+    if (!f.claim) fe("missing claim");
+    if (!/^https?:\/\//.test((f.source || {}).url || "")) fe("bad source url");
+    if (!secKeys.has(f.topic)) fe(`topic "${f.topic}" has no section`);
+  }
+  for (const h of E.headline || []) if (!fids.has(h.id)) errors.push(`${name} headline: unknown fact "${h.id}"`);
+  if (!E.charts) return;
   const byId = Object.fromEntries((E.facts || []).map((f) => [f.id, f]));
   const sections = new Set((E.sections || []).map((s) => s.key));
   const allClaimNums = (E.facts || []).flatMap((f) => numsIn(f.claim));
   E.charts.forEach((c, ci) => {
-    const e = (m) => errors.push(`energy chart ${ci + 1} "${c.title}": ${m}`);
+    const e = (m) => errors.push(`${name} chart ${ci + 1} "${c.title}": ${m}`);
     if (!sections.has(c.section)) e(`unknown section "${c.section}"`);
     if (!["columns", "bars", "stack"].includes(c.kind)) e(`bad kind "${c.kind}"`);
     for (const id of c.facts || []) if (!byId[id]) e(`unknown fact "${id}"`);
@@ -51,7 +63,7 @@ function validateEnergyCharts(E, errors) {
         else derived.push(n);
       }
       const v = r.sum ? r.sum.reduce((a, b) => a + b, 0) : r.total != null ? r.total - r.minus.reduce((a, b) => a + b, 0) : r.value;
-      if (!(v > 0)) e(`"${r.label}" value ${v} not positive`);
+      if (!(v > 0) && !(c.kind === "bars" && v === 0)) e(`"${r.label}" value ${v} not positive`);
       derived.push(Math.round(v * 100) / 100);
     }
     // numbers in titles, labels, tips and notes (years and FY spans ignored)
@@ -62,9 +74,9 @@ function validateEnergyCharts(E, errors) {
   });
 }
 
-function validate({ D, R, E }) {
+function validate({ D, R, E, TOPICS }) {
   const errors = [], warnings = [];
-  validateEnergyCharts(E, errors);
+  if (TOPICS) for (const [k, T] of Object.entries(TOPICS)) validateEnergyCharts(T, errors, k); else validateEnergyCharts(E, errors);
   const consts = new Set(D.mlas.map((m) => m.constituency));
   const ids = new Set();
   for (const p of D.projects) {

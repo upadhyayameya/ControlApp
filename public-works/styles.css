@@ -808,3 +808,5 @@ a.src { font-size: 0.75rem; color: var(--ink-3); text-decoration: underline; tex
 .energy-sec[hidden] { display: none !important; }
 .en-tabs { margin-bottom: 12px; }
 section.panel.tabbed[hidden] { display: none !important; }
+details.en-all > summary.en-sub { cursor: pointer; display: list-item; padding: 6px 0; }
+details.en-all > summary.en-sub:hover { color: var(--ink); }

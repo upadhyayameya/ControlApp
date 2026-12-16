@@ -2252,7 +2252,7 @@ window.PUBLIC_WORKS_ENERGY = {
  ]
  ,
  "charts": [
-  {"section": "consumption", "kind": "columns", "unit": "MW",
+  {"section": "consumption", "kind": "columns", "unit": "MW", "xPrefix": "FY 20",
    "title": "Mumbai's highest demand each year",
    "sub": "Annual peak demand in megawatts, financial years (April to March)",
    "facts": ["peak-2"],

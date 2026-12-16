@@ -305,6 +305,8 @@
       ["#pulse", "people", "City pulse", "How many people live where, how the city moves, vehicles, voting and how Mumbai rates.", "Population, transport, voting"],
       ["#next", "scheme", "What next", "Projects and reforms official plans, auditors and courts say Mumbai should take on, and where each stands.", "Recommended, with steps"],
       ["#energy", "bolt", "Energy", "How much electricity Mumbai uses, who supplies and buys it, where it comes from, and the plans.", "Sourced from regulator orders"],
+      ["#water", "drop", "Water", "Lake levels, supply hours by ward, water cuts, quality tests, losses, complaints and costs.", "BMC and RTI data, re-checked"],
+      ["#transport", "train", "Transport", "Road and rail deaths, local trains, metro, BEST buses, new roads and plans.", "Police, railway and agency data"],
       ["#services", "ward", "City services", "Complaints and how fast each ward closes them, flooding spots, pumping stations and more.", "By ward, with sources"],
       ["#compare", "compare", "Compare", "Two wards or two MLAs side by side, and a table ranking all 24 wards.", "Wards and MLAs"],
     ];
@@ -1689,6 +1691,8 @@
       { name: "Tenders", what: "BMC tender notices", date: TENDERS.fetchedAt, kind: "fetched", every: 3, href: "#tenders" },
       { name: "Air quality", what: "official monitoring stations", date: AQI.fetchedAt, kind: "fetched", every: 1, href: "#map" },
       { name: "Energy", what: "electricity supply, demand and plans", date: ENERGY.verified, kind: "checked", every: 180, href: "#energy" },
+      { name: "Water", what: "water supply, lakes, quality and cuts", date: (window.PUBLIC_WORKS_WATER || {}).verified, kind: "checked", every: 90, href: "#water" },
+      { name: "Transport", what: "road and rail safety, trains, metro, buses", date: (window.PUBLIC_WORKS_TRANSPORT || {}).verified, kind: "checked", every: 180, href: "#transport" },
       { name: "Construction sites", what: "OpenStreetMap", date: CONS.fetchedAt, kind: "fetched", every: 120, href: "#map" },
       { name: "MLA profiles", what: "affidavits, funds, work, news", date: MLA_DATA.workVerified || MLA_DATA.compiled, kind: "checked", every: 120, href: "#mlas" },
       { name: "Corporator and MP records", what: "work, issues, controversies, cases", date: maxDate(recs.map(function (r) { return r.verified; })), kind: "checked", every: 120, href: "#mlas" },
@@ -2231,7 +2235,16 @@
   }
   // ---------------------------------------------------------------- Energy (electricity)
   var ENERGY = window.PUBLIC_WORKS_ENERGY || { facts: [] };
-  function enFact(id) { return (ENERGY.facts || []).filter(function (f) { return f.id === id; })[0]; }
+  // Topic pages (Energy, Water, Trees, Transport) share one renderer. Each data file has
+  // { title, intro, headline[], sections[], charts[], gaps[], glossary[], facts[] }.
+  var TOPICS = {
+    energy: { d: ENERGY, label: "Energy", units: "MU = million units (kWh); MW = megawatts. Figures a company filed with the regulator are labelled as the company’s own." },
+    water: { d: window.PUBLIC_WORKS_WATER || { facts: [] }, label: "Water", units: "MLD = million litres a day; ML = million litres. Figures an agency announced itself are labelled as its own." },
+    trees: { d: window.PUBLIC_WORKS_TREES || { facts: [] }, label: "Trees", units: "Numbers of trees cut or transplanted are as stated by the authority or court cited." },
+    transport: { d: window.PUBLIC_WORKS_TRANSPORT || { facts: [] }, label: "Transport", units: "Ridership figures are as published by the operator cited; operator claims are labelled as theirs." }
+  };
+  var TOPIC_D = ENERGY;
+  function enFact(id) { return (TOPIC_D.facts || []).filter(function (f) { return f.id === id; })[0]; }
   function enNum(f) {
     if (!f || f.value == null) return "—";
     var v = Number(f.value).toLocaleString("en-IN", { maximumFractionDigits: 2 });
@@ -2262,14 +2275,15 @@
     var body = "";
     if (c.kind === "columns") {
       var vals = c.rows.map(enVal), max = Math.max.apply(null, vals), min = Math.min.apply(null, vals);
-      var top = Math.ceil(max / 1000) * 1000, ticks = [];
-      for (var t = 0; t <= top; t += 1000) ticks.push(t);
+      var mag = Math.pow(10, Math.floor(Math.log10(max))), step = [1, 2, 2.5, 5, 10].map(function (k) { return k * mag; }).filter(function (k) { return max / k <= 5; })[0] || mag * 10;
+      var top = Math.ceil(max / step) * step, ticks = [];
+      for (var t = 0; t <= top + 1e-9; t += step) ticks.push(t);
       body = '<div class="vcols" role="list" style="--cols:' + c.rows.length + '">' +
         '<div class="vgrid" aria-hidden="true">' + ticks.map(function (t) { return '<span style="bottom:' + (100 * t / top) + '%"><i>' + t.toLocaleString("en-IN") + "</i></span>"; }).join("") + "</div>" +
         c.rows.map(function (r, i) {
           var v = vals[i], lab = v === max || v === min || i === 0;
-          return '<div class="vcol' + (v === max ? " hi" : "") + '" role="listitem" data-tip="' + esc("<b>FY 20" + esc(r.label) + "</b><br>" + enFmt(v, c.unit)) + '" aria-label="FY ' + esc(r.label) + ": " + esc(enFmt(v, c.unit)) + '">' +
-            '<span class="vbar" style="height:' + (100 * v / top) + '%">' + (lab ? '<b>' + v.toLocaleString("en-IN") + "</b>" : "") + "</span><span class=\"vx\">" + esc(r.label) + "</span></div>";
+          return '<div class="vcol' + (v === max ? " hi" : "") + '" role="listitem" data-tip="' + esc("<b>" + esc(r.tip || (c.xPrefix || "") + r.label) + "</b><br>" + enFmt(v, c.unit)) + '" aria-label="' + esc((c.xPrefix || "") + r.label) + ": " + esc(enFmt(v, c.unit)) + '">' +
+            '<span class="vbar" style="height:' + (100 * v / top) + '%">' + (lab ? '<b>' + v.toLocaleString("en-IN", { maximumFractionDigits: 2 }) + "</b>" : "") + "</span><span class=\"vx\">" + esc(r.label) + "</span></div>";
         }).join("") + "</div>";
     } else if (c.kind === "bars") {
       var bmax = Math.max.apply(null, c.rows.map(enVal));
@@ -2294,9 +2308,10 @@
     return '<figure class="en-chart"><figcaption><b>' + esc(c.title) + "</b>" + (c.sub ? "<span>" + esc(c.sub) + "</span>" : "") + "</figcaption>" + body +
       '<p class="axis-note">' + (c.note ? esc(c.note) + " " : "") + "Source: " + enSrcs(c.facts || []) + "</p></figure>";
   }
-  function viewEnergy() {
-    var E = ENERGY, facts = E.facts || [];
-    if (!facts.length) { app.innerHTML = '<section class="lead"><h2>Energy</h2><p>No energy data yet.</p></section>'; return; }
+  function viewTopic(key) {
+    var T = TOPICS[key], E = T.d, facts = E.facts || [];
+    TOPIC_D = E; ui.topicTab = ui.topicTab || {};
+    if (!facts.length) { app.innerHTML = '<section class="lead"><h2>' + esc(T.label) + '</h2><p>No data yet.</p></section>'; return; }
     var heads = (E.headline || []).map(function (h) { var f = enFact(h.id); return f ? '<div class="stat"><span class="label">' + esc(h.label) + '</span><span class="value">' + esc(h.display || enNum(f)) + '</span><span class="sub">' + esc(h.sub || f.period || "") + " " + srcLink(f.source) + "</span></div>" : ""; }).join("");
     function enTabs() {
       return (E.sections || []).filter(function (sec) { return facts.some(function (f) { return f.topic === sec.key || (sec.topics || []).indexOf(f.topic) !== -1; }); })
@@ -2304,31 +2319,33 @@
     }
     function enCur() {
       var ok = enTabs();
-      return ok.some(function (sec) { return sec.key === ui.energyTab; }) ? ui.energyTab : (ok[0] || {}).key;
+      return ok.some(function (sec) { return sec.key === ui.topicTab[key]; }) ? ui.topicTab[key] : (ok[0] || {}).key;
     }
     var secs = (E.sections || []).map(function (sec) {
       var fs = facts.filter(function (f) { return f.topic === sec.key || (sec.topics || []).indexOf(f.topic) !== -1; });
       if (!fs.length) return "";
       var charts = (E.charts || []).filter(function (c) { return c.section === sec.key; });
-      return '<section class="panel energy-sec" role="tabpanel" aria-labelledby="en-tab-' + esc(sec.key) + '" id="en-' + esc(sec.key) + '"' + (sec.key === enCur() ? "" : " hidden") + '><div class="section-head"><div><div class="eyebrow">' + esc(sec.eyebrow || "Energy") + "</div><h3>" + esc(sec.title) + "</h3></div>" + (sec.lede ? "<p>" + esc(sec.lede) + "</p>" : "") + "</div>" +
-        (charts.length ? '<div class="en-charts">' + charts.map(enChart).join("") + "</div>" + '<h4 class="en-sub">All figures, with sources</h4>' : "") +
+      return '<section class="panel energy-sec" role="tabpanel" aria-labelledby="en-tab-' + esc(sec.key) + '" id="en-' + esc(sec.key) + '"' + (sec.key === enCur() ? "" : " hidden") + '><div class="section-head"><div><div class="eyebrow">' + esc(sec.eyebrow || T.label) + "</div><h3>" + esc(sec.title) + "</h3></div>" + (sec.lede ? "<p>" + esc(sec.lede) + "</p>" : "") + "</div>" +
+        (charts.length ? '<div class="en-charts">' + charts.map(enChart).join("") + "</div>" : "") +
+        // Long lists behind charts start folded, so the charts come first.
+        (charts.length && fs.length > 12 ? '<details class="en-all"><summary class="en-sub">All ' + fs.length + " figures, with sources</summary>" : charts.length ? '<h4 class="en-sub">All figures, with sources</h4>' : "") +
         '<ul class="en-list">' + fs.map(function (f) {
           return '<li><span class="en-claim">' + esc(f.claim) + '</span><span class="en-meta">' + (f.entity ? esc(f.entity) + " · " : "") + (f.period ? esc(f.period) + " · " : "") + srcLink(f.source, esc(f.source && f.source.publisher || "source")) + "</span></li>";
-        }).join("") + "</ul>" + (sec.note ? '<p class="axis-note">' + esc(sec.note) + "</p>" : "") + "</section>";
+        }).join("") + "</ul>" + (charts.length && fs.length > 12 ? "</details>" : "") + (sec.note ? '<p class="axis-note">' + esc(sec.note) + "</p>" : "") + "</section>";
     }).join("");
     var shown = enTabs();
     var cur = enCur();
-    var jump = '<nav class="subtabs en-tabs" role="tablist" aria-label="Energy sections">' + shown.map(function (sec) { var on = sec.key === cur; return '<a href="#energy" role="tab" id="en-tab-' + esc(sec.key) + '" aria-controls="en-' + esc(sec.key) + '" aria-selected="' + on + '"' + (on ? ' class="on"' : "") + ' data-enjump="' + esc(sec.key) + '">' + esc(sec.short || sec.title) + "</a>"; }).join("") + "</nav>";
-    app.innerHTML = '<section class="lead"><div class="eyebrow">Energy</div><h2>' + esc(E.title || "Where Mumbai’s electricity comes from") + "</h2><p>" + esc(E.intro || "") + "</p></section>" +
+    var jump = '<nav class="subtabs en-tabs" role="tablist" aria-label="' + esc(T.label) + ' sections">' + shown.map(function (sec) { var on = sec.key === cur; return '<a href="#' + key + '" role="tab" id="en-tab-' + esc(sec.key) + '" aria-controls="en-' + esc(sec.key) + '" aria-selected="' + on + '"' + (on ? ' class="on"' : "") + ' data-enjump="' + esc(sec.key) + '">' + esc(sec.short || sec.title) + "</a>"; }).join("") + "</nav>";
+    app.innerHTML = '<section class="lead"><div class="eyebrow">' + esc(T.label) + "</div><h2>" + esc(E.title || T.label) + "</h2><p>" + esc(E.intro || "") + "</p></section>" +
       (heads ? '<section class="stats">' + heads + "</section>" : "") + jump + secs +
       ((E.gaps || []).length ? '<section class="panel energy-sec" role="tabpanel" aria-labelledby="en-tab-gaps" id="en-gaps"' + (enCur() === "gaps" ? "" : " hidden") + '><div class="section-head"><div><div class="eyebrow">Not published</div><h3>What we could not find</h3></div><p>Left out rather than estimated.</p></div><ul class="en-list">' + E.gaps.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></section>" : "") +
-      '<p class="axis-note">Every figure was researched and then re-checked against its source by a second reviewer' + (E.verified ? " (" + esc(fmtDate(E.verified)) + ")" : "") + ". MU = million units (kWh); MW = megawatts. Figures a company filed with the regulator are labelled as the company’s own.</p>" +
+      '<p class="axis-note">Every figure was researched and then re-checked against its source by a second reviewer' + (E.verified ? " (" + esc(fmtDate(E.verified)) + ")" : "") + ". " + esc(T.units) + "</p>" +
       ((E.glossary || []).length ? '<section class="panel energy-sec" role="tabpanel" aria-labelledby="en-tab-terms" id="en-terms"' + (enCur() === "terms" ? "" : " hidden") + '><div class="section-head"><div><div class="eyebrow">Key</div><h3>Terms used above</h3></div></div><dl class="facts-list">' + E.glossary.map(function (g) { return "<dt>" + esc(g[0]) + "</dt><dd>" + esc(g[1]) + "</dd>"; }).join("") + "</dl></section>" : "");
     // Tabs switch the section in place, without scrolling the page.
     app.querySelectorAll("[data-enjump]").forEach(function (a) {
       a.addEventListener("click", function (e) {
         e.preventDefault();
-        ui.energyTab = a.dataset.enjump;
+        ui.topicTab[key] = a.dataset.enjump;
         app.querySelectorAll("[data-enjump]").forEach(function (b) { var on = b === a; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
         app.querySelectorAll(".energy-sec").forEach(function (sec) { sec.hidden = sec.id !== "en-" + a.dataset.enjump; });
       });
@@ -2394,7 +2411,7 @@
       '<p class="muted" style="font-size:var(--step--1)">Amounts in ₹ crore (1 crore = 10 million). Per-resident figure uses ' + esc(B.population ? B.population.label : "") + " " + srcLink(B.population && B.population.source) + "; the 2011 Census counted " + (B.census2011 ? B.census2011.value.toLocaleString("en-IN") : "") + ". Official documents: " + (B.officialDocs || []).map(function (d) { return srcLink(d, esc(d.title)); }).join(", ") + ".</p>";
     app.querySelectorAll("[data-byear]").forEach(function (b) { b.addEventListener("click", function () { ui.budgetYear = b.dataset.byear; viewBudget(); app.insertAdjacentHTML("afterbegin", moneyTabs("budget")); pageTabs("budget"); }); });
   }
-  var VIEWS = { energy: viewEnergy, budget: viewBudget, feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
+  var VIEWS = { energy: function () { viewTopic("energy"); }, water: function () { viewTopic("water"); }, trees: function () { viewTopic("trees"); }, transport: function () { viewTopic("transport"); }, budget: viewBudget, feedback: viewFeedback, area: viewAreaPicker, overview: viewOverview, map: viewMap, wards: viewWards, tenders: viewTenders, mlas: viewReps, contracts: viewContracts, schemes: viewSchemes, funding: viewFunding, about: viewAbout, latest: viewLatest, compare: viewCompare, services: viewServices, audits: viewAudits, pulse: viewPulse, next: viewNext };
   var MONEY = { budget: "Budget", contracts: "Contracts", tenders: "Tenders", funding: "Funding", audits: "Audits" };
   // In-page tabs: turn a page's labelled sections into tabs that switch in place (no scrolling).
   // Used on the Money pages; the Energy page builds its own.
@@ -2414,11 +2431,16 @@
     show(cur);
     app.querySelectorAll(".page-tabs [data-ptab]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); ui.pageTab[key] = a.dataset.ptab; show(a.dataset.ptab); }); });
   }
+  var CITY = { services: "Services", energy: "Energy", water: "Water", trees: "Trees", transport: "Transport" };
+  function cityTabs(active) {
+    return '<nav class="subtabs" aria-label="City">' + Object.keys(CITY).filter(function (k) { return k === "services" || (TOPICS[k] && (TOPICS[k].d.facts || []).length); }).map(function (k) { return '<a href="#' + k + '"' + (k === active ? ' aria-current="page" class="on"' : "") + ">" + CITY[k] + "</a>"; }).join("") + "</nav>";
+  }
   function moneyTabs(active) {
     return '<nav class="subtabs" aria-label="Money">' + Object.keys(MONEY).map(function (k) { return '<a href="#' + k + '"' + (k === active ? ' aria-current="page" class="on"' : "") + ">" + MONEY[k] + (k === "tenders" ? ' <span class="count">' + OPEN_TENDERS.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
   }
   function setTab(tab) {
     if (MONEY[tab]) tab = "money";
+    if (CITY[tab]) tab = "city";
     document.querySelectorAll("nav.tabs a, nav.bottom-nav a").forEach(function (a) {
       var on = a.dataset.tab === tab;
       a.classList.toggle("active", on);
@@ -2459,6 +2481,7 @@
     if (tab !== "map" && leafletMap) { leafletMap.remove(); leafletMap = null; }
     ui.limit = PAGE_N;
     VIEWS[tab]();
+    if (CITY[tab]) app.insertAdjacentHTML("afterbegin", cityTabs(tab));
     if (MONEY[tab]) { app.insertAdjacentHTML("afterbegin", moneyTabs(tab)); if (tab !== "tenders" && tab !== "audits") pageTabs(tab); }
     window.scrollTo(0, 0);
   }
@@ -2493,7 +2516,7 @@
 
   document.getElementById("footer").innerHTML =
     '<div class="f-col f-about"><div class="board board-sm"><span class="deva" lang="mr">मुंबई सार्वजनिक कामे</span><span class="latin">Mumbai Public Works</span></div><p>An independent public record of government projects in Mumbai, the people responsible and the money involved. Built from official records and news reports; every fact is re-checked by a second reviewer. Compiled with AI assistance; <a href="#about">how</a>.</p><p class="muted">Data updated ' + esc(fmtDate(dataUpdated())) + ". Costs in ₹ crore (1 crore = 10 million).</p></div>" +
-    '<div class="f-col"><h4>Explore</h4><a href="#area">Your area</a><a href="#overview">Projects</a><a href="#map">Map</a><a href="#wards">BMC wards</a><a href="#mlas">Representatives</a><a href="#latest">Latest updates</a><a href="#services">City services</a><a href="#energy">Energy</a><a href="#pulse">City pulse</a><a href="#next">What next</a><a href="#compare">Compare</a></div>' +
+    '<div class="f-col"><h4>Explore</h4><a href="#area">Your area</a><a href="#overview">Projects</a><a href="#map">Map</a><a href="#wards">BMC wards</a><a href="#mlas">Representatives</a><a href="#latest">Latest updates</a><a href="#services">City services</a><a href="#energy">Energy</a><a href="#water">Water</a><a href="#trees">Trees</a><a href="#transport">Transport</a><a href="#pulse">City pulse</a><a href="#next">What next</a><a href="#compare">Compare</a></div>' +
     '<div class="f-col"><h4>Money</h4><a href="#contracts">Contracts</a><a href="#tenders">Tenders</a><a href="#funding">Funding</a><a href="#schemes">Schemes</a></div>' +
     '<div class="f-col"><h4>About</h4><a href="#about">Sources and method</a><a href="#about">How we check</a><a href="#glossary">What the words mean</a><a href="#feedback">Feedback and comments</a><span class="muted">Corrections: send the source link.</span></div>';
   var hq = document.getElementById("site-q");
