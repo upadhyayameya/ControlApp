@@ -70,7 +70,22 @@ def moderate(text, conf):
     padded = " " + n + " "
     if any(" " + norm(p) + " " in padded for p in conf.get("blockedPhrases", [])):
         return "phrase"
+    if nonsense(raw):
+        return "nonsense"
     return ""
+
+
+def nonsense(raw):
+    """Same rule as the site: too few words, mostly symbols, long repeated runs, or shouting."""
+    t = str(raw or "").strip()
+    if not t:
+        return False
+    chars = "".join(t.split())
+    letters = sum(1 for ch in chars if unicodedata.category(ch)[0] in "LM")
+    latin = [ch for ch in t if ch.isascii() and ch.isalpha()]
+    upper = [ch for ch in latin if ch.isupper()]
+    return (len(norm(t).split()) < 3 or letters < 0.6 * len(chars) or re.search(r"(.)\1{5,}", t) is not None
+            or (len(latin) > 20 and len(upper) > 0.7 * len(latin)))
 
 
 def pick(row, *names):
@@ -104,6 +119,11 @@ def self_test(conf):
         ("तो चूतिया आहे", "word"),
         ("तुम्ही भडव्या आहात", "word"),
         ("रस्त्याचे काम अजून सुरू झालेले नाही.", ""),
+        ("asdf", "nonsense"),
+        ("!!!!!! ?????? ###### $$$", "nonsense"),
+        ("goooooooood work bmc", "nonsense"),
+        ("THIS ROAD IS THE WORST IN THE WHOLE CITY", "nonsense"),
+        ("The FOB at Dadar was closed on 3 Dec 2026.", ""),
     ]
     fails = 0
     for text, want in cases:

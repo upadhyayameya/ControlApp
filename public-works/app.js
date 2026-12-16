@@ -2169,7 +2169,17 @@
       return bad.indexOf(w) !== -1 || badSq.indexOf(sq[i]) !== -1 || roots.some(function (r) { return r && (w.indexOf(r) !== -1 || sq[i].indexOf(r) !== -1); });
     }) || (FEEDBACK.blockedPhrases || []).some(function (ph) { return padded.indexOf(" " + modNorm(ph) + " ") !== -1; });
     if (hit) return "This has words we don’t publish: abuse, slurs, threats or personal attacks. Please reword it and criticise the work, not the person.";
+    if (nonsense(raw)) return "This doesn’t read as a comment yet. Please write at least a few words about what you saw and where, without shouting in capitals or repeating characters.";
     return "";
+  }
+  // Same rule as tools/fetch_comments.py: too few words, mostly symbols, long repeated runs, or shouting.
+  function nonsense(raw) {
+    var t = String(raw || "").trim();
+    if (!t) return false;
+    var words = modNorm(t).split(" ").filter(Boolean);
+    var chars = t.replace(/\s/g, ""), letters = (chars.match(/\p{L}|\p{M}/gu) || []).length;
+    var latin = t.match(/[A-Za-z]/g) || [], upper = t.match(/[A-Z]/g) || [];
+    return words.length < 3 || letters < 0.6 * chars.length || /(.)\1{5,}/u.test(t) || (latin.length > 20 && upper.length > 0.7 * latin.length);
   }
   var fbOn = !!(FEEDBACK.formAction && FEEDBACK.fields && FEEDBACK.fields.message);
   function viewFeedback() {
@@ -2200,7 +2210,7 @@
     }).join("") + "</ul>" : '<p class="muted">No comments yet. Be the first.</p>';
     app.innerHTML = '<section class="lead"><div class="eyebrow">Feedback</div><h2>Tell us what you see</h2><p>Spotted a wrong number, a project we missed, or work that has stopped near you? Send it here. Public comments appear below once they’ve been read.</p></section>' +
       '<div class="grid-2 fb-grid"><section class="panel">' + form + "</section>" + rules + "</div>" +
-      '<section class="panel"><div class="section-head"><div><div class="eyebrow">Comments</div><h3>What people are saying</h3></div><p>' + items.length + " published" + (COMMENTS.fetchedAt ? " · checked " + esc(fmtDate(String(COMMENTS.fetchedAt).slice(0, 10))) : "") + "</p></div>" + list + "</section>";
+      '<section class="panel"><div class="section-head"><div><div class="eyebrow">Comments</div><h3>What people are saying</h3></div><p>These are readers’ own views. They are read before they appear, but not fact-checked like the rest of the site. ' + items.length + " published" + (COMMENTS.fetchedAt ? " · checked " + esc(fmtDate(String(COMMENTS.fetchedAt).slice(0, 10))) : "") + "</p></div>" + list + "</section>";
     var f = document.getElementById("fb-form");
     var err = document.getElementById("fb-err");
     function showErr(m) { err.textContent = m; err.hidden = !m; }
