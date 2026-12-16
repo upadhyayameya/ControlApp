@@ -1,7 +1,7 @@
 # Reel 2: "Mumbai's 2026, wrapped"
 
 A 35-second vertical reel (1080×1920, 30 fps), the video version of the `05-2026-wrapped` carousel.
-Same voice (Kokoro `af_heart`), the same colour-blocked look as the carousel, no burned-in captions.
+Indian English voice (Kokoro `hf_alpha`), the same colour-blocked look as the carousel, no burned-in captions.
 
 `geo.cjs` checks every fact the narration states against the dashboard data before anything is drawn
 (the six 2026 openings, the six missed deadlines, the five due by 31 December, Bellasis's four spare months,
