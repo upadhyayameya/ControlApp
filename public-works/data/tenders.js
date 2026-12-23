@@ -3,8 +3,21 @@ window.PUBLIC_WORKS_TENDERS = {
 "source": "BMC tender notices (portal.mcgm.gov.in); earlier entries from Mahatenders (mahatenders.gov.in)",
 "sourceUrl": "https://portal.mcgm.gov.in/irj/portal/anonymous/qletenders_new",
 "searchUrl": "https://mahatenders.gov.in/nicgep/app",
-"fetchedAt": "2026-12-22T08:54Z",
+"fetchedAt": "2026-12-23T08:47Z",
 "items": [
+{
+"id": "GEM/2026/B/8422609",
+"title": "Comprehensive servicing and maintenance contract of various types of AC units at LTMG Hospital for the period of three years.Tender Document ID No GEM/2026/B/8422609",
+"org": "BMC",
+"dept": "Chief Engineer (Mechanical & Electrical)",
+"unit": "Chief Engineer (Mechanical & Electrical)",
+"closing": "2027-01-11",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121498_110127.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-23",
+"lastSeen": "2026-12-23",
+"status": "Open"
+},
 {
 "id": "GEM/2026/B/8396403",
 "title": "Manning, operating and maintaining Life Guard services for Girgaon Beach in Mumbai under Mumbai fire Brigade BMC for 2 years",
@@ -15,7 +28,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121109_080127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -28,7 +41,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121109_1_080127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -41,7 +54,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121109_2_080127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -54,7 +67,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121109_3_080127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -67,7 +80,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121109_4_080127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -80,7 +93,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121109_5_080127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -93,7 +106,20 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121237_080127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-22",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
+"status": "Open"
+},
+{
+"id": "2026_MCGM_1367411_1",
+"title": "Triennial works contract for repairing , rewinding and allied work of water pump sets at various municipal properties in city area of BMC . Tender Document ID No 2026_MCGM_1367411_1",
+"org": "BMC",
+"dept": "Chief Engineer (Mechanical & Electrical)",
+"unit": "Chief Engineer (Mechanical & Electrical)",
+"closing": "2027-01-08",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121472_080127.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-23",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -106,7 +132,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121153_070127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -119,7 +145,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121154_070127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -132,7 +158,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121164_070127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -146,7 +172,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121173_070127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -159,7 +185,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120919_060127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-17",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -172,7 +198,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121030_050127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -186,7 +212,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121264_050127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-22",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -199,7 +225,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120835_040127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -213,7 +239,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120855_040127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -227,7 +253,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119043_091226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -262,7 +288,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118613_271126.pdf"
@@ -277,7 +303,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121110_010127.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-19",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -290,7 +316,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119975_181226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -304,7 +330,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121049_301226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-19",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -317,7 +343,20 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121295_301226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-22",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
+"status": "Open"
+},
+{
+"id": "GEM/2026/B/8341731",
+"title": "Refilling And Servicing Of Fire Extinguishers Installed In Various Department Of BMC. Dy. Ch E / CPD/TDR/ 32/AE-02 of 2026-27",
+"org": "BMC",
+"dept": "Central Purchase Department",
+"unit": "Central Purchase Department",
+"closing": "2026-12-30",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119975_241226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-10",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -330,7 +369,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120424_291226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -343,7 +382,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121004_291226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -356,7 +395,21 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120884_2_211226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
+"status": "Open"
+},
+{
+"id": "2026_MCGM_1367465_1",
+"title": "Provision and Installation of Additional Sound and Lighting Equipment at Annabhau Sathe Auditorium, Byculla, E Ward.Tender Document ID No 2026_MCGM_1367465_1",
+"org": "BMC",
+"ward": "E",
+"dept": "Chief Engineer (Mechanical & Electrical)",
+"unit": "Chief Engineer (Mechanical & Electrical)",
+"closing": "2026-12-29",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121562_211226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-23",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -369,7 +422,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120968_281226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -382,7 +435,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120761_211226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-14",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -395,7 +448,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120761_1_211226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-14",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -408,7 +461,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120761_2_211226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-14",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -421,7 +474,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121405_301226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-22",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -434,7 +487,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120983_261226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-18",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -447,20 +500,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119966_241226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
-"status": "Open"
-},
-{
-"id": "GEM/2026/B/8341731",
-"title": "Providing cleaning and mechanized Housekeeping Work at Hinduhridaysamrat Balasaheb Thackeray Medical College , Dr. R. N. Cooper Hospital and at Hinduhridaysamrat Balasaheb Thackeray Trauma Care Hospital Jogeshwari",
-"org": "BMC",
-"dept": "H.B.T. Medical College & Dr. R.N. Cooper Hospital",
-"unit": "H.B.T. Medical College & Dr. R.N. Cooper Hospital",
-"closing": "2026-12-24",
-"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120296_241226.pdf",
-"via": "bmc",
-"firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -495,7 +535,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000112121_270726.pdf"
@@ -510,7 +550,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118767_031226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -523,7 +563,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121132_241226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-19",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open",
 "ward": "A"
 },
@@ -539,7 +579,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121171_241226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -554,7 +594,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121172_241226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -569,7 +609,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121175_241226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -583,7 +623,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121176_241226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -597,7 +637,34 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121177_241226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-20",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
+"status": "Open"
+},
+{
+"id": "BMC-NOTICE-8000120296",
+"title": "Providing cleaning and mechanized Housekeeping Work at Hinduhridaysamrat Balasaheb Thackeray Medical College , Dr. R. N. Cooper Hospital and at Hinduhridaysamrat Balasaheb Thackeray Trauma Care Hospital Jogeshwari",
+"org": "BMC",
+"dept": "H.B.T. Medical College & Dr. R.N. Cooper Hospital",
+"unit": "H.B.T. Medical College & Dr. R.N. Cooper Hospital",
+"closing": "2026-12-24",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120296_241226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-23",
+"lastSeen": "2026-12-23",
+"status": "Open"
+},
+{
+"id": "BMC-NOTICE-8000121409",
+"title": "Temporary Provision of Various Types of Necessary Arrangements at Gateway of India & Marine Drive for New Years Celebration from 31st December 2026 to 1st January 2027 in 'A' Ward",
+"org": "BMC",
+"ward": "A",
+"dept": "Assistant Commissioner A Ward",
+"unit": "Assistant Commissioner A Ward",
+"closing": "2026-12-24",
+"notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121409_241226.pdf",
+"via": "bmc",
+"firstSeen": "2026-12-23",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -610,7 +677,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120611_231226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-11",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -623,7 +690,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121094_231226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-19",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Open"
 },
 {
@@ -636,8 +703,8 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120431_221226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
-"status": "Open"
+"lastSeen": "2026-12-23",
+"status": "Closed"
 },
 {
 "id": "2026_MCGM_1361480_1",
@@ -649,8 +716,8 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120829_221226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
-"status": "Open"
+"lastSeen": "2026-12-23",
+"status": "Closed"
 },
 {
 "id": "2026_MCGM_1365475_1",
@@ -663,8 +730,8 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121017_221226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
-"status": "Open"
+"lastSeen": "2026-12-23",
+"status": "Closed"
 },
 {
 "id": "2026_MCGM_1365087_1",
@@ -676,8 +743,8 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000121082_221226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-19",
-"lastSeen": "2026-12-22",
-"status": "Open"
+"lastSeen": "2026-12-23",
+"status": "Closed"
 },
 {
 "id": "GEM/2026/B/8322791",
@@ -689,7 +756,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120273_211226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -702,7 +769,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120832_1_211226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -715,7 +782,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120884_211226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -728,7 +795,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120884_1_211226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -741,7 +808,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120436_181226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -754,7 +821,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120770_181226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-14",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -767,7 +834,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120770_181226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-14",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -780,7 +847,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119468_171226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -793,7 +860,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119446_031226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -820,7 +887,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120084_171226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -833,7 +900,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120085_171226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -846,7 +913,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120090_171226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -859,7 +926,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120507_171226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -872,7 +939,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120920_171226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-11",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -886,7 +953,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120507_1_171226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-11",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -899,7 +966,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120507_2_171226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-11",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -912,7 +979,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119566_161226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -926,7 +993,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000120549_161226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-11",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -939,7 +1006,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119216_151226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -952,7 +1019,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116907_221026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -966,7 +1033,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119763_021226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -979,7 +1046,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119029_011226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -992,7 +1059,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119209_111226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1005,7 +1072,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119411_111226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1018,7 +1085,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119413_111226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1031,7 +1098,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119416_111226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1044,7 +1111,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119417_111226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1094,7 +1161,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119045_091226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1107,7 +1174,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119236_091226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1228,7 +1295,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119660_081226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1241,7 +1308,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119660_081226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1254,7 +1321,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119660_081226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1447,7 +1514,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119112_071226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1460,7 +1527,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119439_071226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1473,7 +1540,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119529_071226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1486,7 +1553,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119127_021226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1521,7 +1588,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118837_031226.pdf"
@@ -1536,7 +1603,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118997_031226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1550,7 +1617,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119339_031226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1585,7 +1652,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-17",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118651_161126.pdf"
@@ -1600,7 +1667,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119061_021226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1613,7 +1680,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119237_021226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1626,7 +1693,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119245_021226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1733,7 +1800,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118055_161126.pdf"
@@ -1749,7 +1816,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119039_011226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -1762,7 +1829,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119171_011226.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -2387,7 +2454,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116907_211026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -3264,7 +3331,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119208_271126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -3277,7 +3344,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119208_1_271126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -3420,7 +3487,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118235_261126.pdf"
@@ -3435,7 +3502,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119090_261126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -3449,7 +3516,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119322_261126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -4024,7 +4091,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118385_191126.pdf"
@@ -4039,7 +4106,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000119020_251126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -6054,7 +6121,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-17",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118992_231126.pdf"
@@ -6069,7 +6136,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116638_151026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -7184,7 +7251,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118350_201126.pdf"
@@ -7199,7 +7266,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118679_201126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -8062,7 +8129,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118779_191126.pdf"
@@ -9179,7 +9246,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118306_181126.pdf"
@@ -9216,7 +9283,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118295_181126.pdf"
@@ -9253,7 +9320,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118207_181126.pdf"
@@ -9524,7 +9591,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118304_161126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9537,7 +9604,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118537_161126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9550,7 +9617,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118440_091126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9564,7 +9631,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118597_1_131126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9577,7 +9644,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118052_121126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9590,7 +9657,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118201_121126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9603,7 +9670,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118223_121126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9616,7 +9683,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118486_121126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9629,7 +9696,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118319_121126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9642,7 +9709,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118657_121126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9655,7 +9722,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118588_111126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9668,7 +9735,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118588_111126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9681,7 +9748,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118588_111126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9694,7 +9761,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118588_111126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9708,7 +9775,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118453_091126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9721,7 +9788,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117996_291026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9756,7 +9823,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117867_051126.pdf"
@@ -9772,7 +9839,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117657_051126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9785,7 +9852,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118402_051126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9798,7 +9865,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118403_051126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9811,7 +9878,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117463_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9824,7 +9891,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117439_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9838,7 +9905,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118307_071126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9851,7 +9918,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118318_041126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9864,7 +9931,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117420_031126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9877,7 +9944,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118227_031126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9890,7 +9957,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118227_1_031126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -9925,7 +9992,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117320_021126.pdf"
@@ -9962,7 +10029,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117330_021126.pdf"
@@ -9999,7 +10066,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117333_021126.pdf"
@@ -10036,7 +10103,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117327_021126.pdf"
@@ -10073,7 +10140,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117326_021126.pdf"
@@ -10110,7 +10177,7 @@ window.PUBLIC_WORKS_TENDERS = {
 }
 },
 "firstSeen": "2026-11-16",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed",
 "via": "bmc",
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117332_021126.pdf"
@@ -10125,7 +10192,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117346_1_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10139,7 +10206,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117423_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10152,7 +10219,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117744_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10167,7 +10234,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118044_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10182,7 +10249,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118045_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10197,7 +10264,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118046_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10210,7 +10277,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118107_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10223,7 +10290,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117109_021126.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10237,7 +10304,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000118077_311026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10250,7 +10317,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117505_301026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10263,7 +10330,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117620_291026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10276,7 +10343,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117620_1_291026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10289,7 +10356,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117776_291026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10302,7 +10369,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116361_091026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10315,7 +10382,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117542_281026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10329,7 +10396,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117813_281026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10342,7 +10409,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117927_281026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10356,7 +10423,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117835_271026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10369,7 +10436,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117777_261026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10383,7 +10450,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117777_1_261026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10396,7 +10463,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116722_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10409,7 +10476,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117666_241026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10422,7 +10489,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117764_231026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10435,7 +10502,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117517_221026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10448,7 +10515,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116710_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10461,7 +10528,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116989_211026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10474,7 +10541,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117268_211026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10487,7 +10554,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117329_211026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10500,7 +10567,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117329_1_211026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10513,7 +10580,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117599_211026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10526,7 +10593,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116149_300926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10539,7 +10606,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117073_201026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10552,7 +10619,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116842_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10565,7 +10632,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116994_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10578,7 +10645,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117107_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10591,7 +10658,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117108_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10604,7 +10671,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117346_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10617,7 +10684,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117444_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10630,7 +10697,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117477_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10643,7 +10710,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117477_1_191026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10656,7 +10723,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116858_210926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10669,7 +10736,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117081_161026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10682,7 +10749,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116498_131026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10695,7 +10762,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117380_171026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10708,7 +10775,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117380_1_171026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10721,7 +10788,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117380_2_171026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10734,7 +10801,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116987_151026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10747,7 +10814,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000108299_080526.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10760,7 +10827,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116793_141026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10773,7 +10840,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116768_131026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10786,7 +10853,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116085_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10799,7 +10866,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117091_131026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10812,7 +10879,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117091_1_131026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10825,7 +10892,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117091_2_131026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10838,7 +10905,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116369_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10851,7 +10918,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116378_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10864,7 +10931,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116716_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10877,7 +10944,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116725_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10890,7 +10957,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116726_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10903,7 +10970,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116881_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10916,7 +10983,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116994_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10929,7 +10996,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000117113_121026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10942,7 +11009,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116892_101026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10955,7 +11022,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116773_091026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10968,7 +11035,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116965_091026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10981,7 +11048,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116836_071026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -10994,7 +11061,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116264_011026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11007,7 +11074,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116583_061026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11020,7 +11087,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116586_061026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11033,7 +11100,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116681_061026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11046,7 +11113,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116785_061026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11059,7 +11126,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116785_061026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11072,7 +11139,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116785_061026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11085,7 +11152,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115911_051026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11098,7 +11165,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116677_051026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11111,7 +11178,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116772_051026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11124,7 +11191,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116127_031026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11138,7 +11205,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116599_011026.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11151,7 +11218,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114416_270826.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11164,7 +11231,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116149_1_300926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11178,7 +11245,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116149_2_300926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11191,7 +11258,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116192_300926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11204,7 +11271,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116193_300926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11217,7 +11284,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116197_300926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11230,7 +11297,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116236_300926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11243,7 +11310,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116450_300926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11256,7 +11323,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115191_230926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11269,7 +11336,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116121_290926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11282,7 +11349,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116073_290926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11295,7 +11362,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116489_290926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11308,7 +11375,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115273_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11321,7 +11388,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115625_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11334,7 +11401,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116130_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11347,7 +11414,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116161_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11360,7 +11427,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116313_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11373,7 +11440,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116316_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11386,7 +11453,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116355_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11399,7 +11466,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116404_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11412,7 +11479,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000113685_210826.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11426,7 +11493,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116645_280926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11439,7 +11506,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116013_250926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11452,7 +11519,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115342_230926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11465,7 +11532,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115342_1_230926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11478,7 +11545,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116175_230926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11491,7 +11558,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115887_230926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11505,7 +11572,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116215_230926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11518,7 +11585,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116371_230926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11531,7 +11598,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116372_230926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11544,7 +11611,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115099_220926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11557,7 +11624,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114807_210926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11570,7 +11637,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115017_210926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11583,7 +11650,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115872_210926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11596,7 +11663,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116103_210926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11609,7 +11676,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114425_180926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11622,7 +11689,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115964_180926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11635,7 +11702,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116086_180926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11648,7 +11715,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116086_1_180926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11661,7 +11728,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116132_180926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11674,7 +11741,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116132_180926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11687,7 +11754,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114871_160926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11701,7 +11768,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115948_160926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11715,7 +11782,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116050_160926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11728,7 +11795,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114497_150926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11742,7 +11809,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115059_150926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11756,7 +11823,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115623_150926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11770,7 +11837,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115689_140926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11784,7 +11851,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000116150_140926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11799,7 +11866,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115471_110926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11814,7 +11881,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115472_110926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11827,7 +11894,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115479_110926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11840,7 +11907,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115479_1_110926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11853,7 +11920,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115479_2_110926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11866,7 +11933,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115034_100926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11879,7 +11946,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115087_100926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11892,7 +11959,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115089_100926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11905,7 +11972,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115281_100926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11919,7 +11986,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115281_1_100926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11933,7 +12000,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114173_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11947,7 +12014,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114175_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11961,7 +12028,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114176_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11975,7 +12042,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114178_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -11989,7 +12056,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114187_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12003,7 +12070,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114211_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12017,7 +12084,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114211_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12031,7 +12098,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114211_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12045,7 +12112,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114211_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12059,7 +12126,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114472_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12073,7 +12140,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114472_1_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12087,7 +12154,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114472_2_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12102,7 +12169,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114472_3_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12116,7 +12183,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114348_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12129,7 +12196,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114933_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12143,7 +12210,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115184_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12157,7 +12224,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115184_1_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12170,7 +12237,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115211_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12185,7 +12252,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115373_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12200,7 +12267,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115374_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12215,7 +12282,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115375_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12230,7 +12297,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115376_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12243,7 +12310,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115560_090926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12257,7 +12324,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114180_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12271,7 +12338,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114180_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12285,7 +12352,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114180_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12299,7 +12366,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114180_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12313,7 +12380,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114180_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12327,7 +12394,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114180_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12340,7 +12407,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114217_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12353,7 +12420,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114889_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12366,7 +12433,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115082_080926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12379,7 +12446,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000113338_2_190826.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12392,7 +12459,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114114_070926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12405,7 +12472,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114884_070926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12419,7 +12486,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115084_070926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12433,7 +12500,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115113_070926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12447,7 +12514,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115114_070926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12461,7 +12528,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115271_070926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12475,7 +12542,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115320_070926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12489,7 +12556,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000115323_070926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12502,7 +12569,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114751_050926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12515,7 +12582,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114216_040926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12529,7 +12596,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114806_030926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12542,7 +12609,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114944_030926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12556,7 +12623,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114812_020926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12569,7 +12636,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114812_1_020926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12582,7 +12649,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114812_2_020926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12595,7 +12662,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114821_020926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12608,7 +12675,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114821_1_020926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12621,7 +12688,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114836_020926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12635,7 +12702,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114840_020926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12648,7 +12715,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114662_010926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12662,7 +12729,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114697_010926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 },
 {
@@ -12675,7 +12742,7 @@ window.PUBLIC_WORKS_TENDERS = {
 "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/ETH/ETH_8000114912_010926.pdf",
 "via": "bmc",
 "firstSeen": "2026-12-10",
-"lastSeen": "2026-12-22",
+"lastSeen": "2026-12-23",
 "status": "Closed"
 }
 ]
